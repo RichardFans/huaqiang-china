@@ -9,6 +9,7 @@
 - [原始人，起洞！](https://www.bilibili.com/video/BV1iu4y1f7SZ) ｜ 黑猫的泪水 ｜ 2023-05-30 ｜ 播放 4,435,674 ｜ 热门 ｜ 剧情剪辑
 - [这是我弟弟吴京](https://www.bilibili.com/video/BV1QWaCzBE5Q) ｜ 伊介书生 ｜ 2025-09-03 ｜ 播放 4,161,779 ｜ 热门 ｜ 剧情剪辑
 - [贾斯汀 · 比瓜](https://www.bilibili.com/video/BV1tv41137Th) ｜ 潮汕好男人 ｜ 2021-09-25 ｜ 播放 4,121,092 ｜ 热门 ｜ 剧情剪辑
+- [【头文字F4】德彪~德彪~得意的彪](https://www.bilibili.com/video/BV1rDHw6aE7w) ｜ 树深时见鹿dear ｜ 2026-10-24 ｜ 播放 4,028,459 ｜ 热门 ｜ 剧情剪辑
 - [【梗百科】私人音效是啥梗？](https://www.bilibili.com/video/BV1cw4m1m7uZ) ｜ 梗百科 ｜ 2024-04-22 ｜ 播放 3,396,013 ｜ 热门 ｜ 剧情剪辑
 - [郝 哥 面 馆](https://www.bilibili.com/video/BV1RMGP6iE6E) ｜ 乌贼酱 ｜ 2026-07-31 ｜ 播放 2,625,301 ｜ 热门 ｜ 剧情剪辑
 - [强子刚来啊，等你二十年了【AI MV大赛】](https://www.bilibili.com/video/BV1LcxE61Euj) ｜ Raymondsese ｜ 2026-10-28 ｜ 播放 2,535,746 ｜ 热门 ｜ AI其他
@@ -23,6 +24,7 @@
 - [这是我弟弟大香蕉](https://www.bilibili.com/video/BV1dK421a7gS) ｜ 晴朗宇宙星 ｜ 2024-03-30 ｜ 播放 2,113,138 ｜ 热门 ｜ 剧情剪辑
 - [强子！这间屋子有鬼](https://www.bilibili.com/video/BV1mv411u7PM) ｜ 西海八爪鱼 ｜ 2021-10-29 ｜ 播放 2,089,554 ｜ 热门 ｜ 剧情剪辑
 - [这我弟弟董明珠](https://www.bilibili.com/video/BV1Cz4y1a7xU) ｜ 罪恶岛市 ｜ 2023-04-25 ｜ 播放 2,056,851 ｜ 热门 ｜ 剧情剪辑
+- [一边去！](https://www.bilibili.com/video/BV1bUZEB1Ej3) ｜ 伊介书生 ｜ 2026-02-14 ｜ 播放 1,969,916 ｜ 热门 ｜ 剧情剪辑
 - [「误导向」感人短片 《下 岗 工 人 刘 华 强》](https://www.bilibili.com/video/BV1VX4y1F7Vw) ｜ -胡莱克修斯- ｜ 2021-08-06 ｜ 播放 1,966,117 ｜ 热门 ｜ 剧情剪辑
 - [这是我弟弟干呕男孩](https://www.bilibili.com/video/BV1PZ421t7xw) ｜ 伊介书生 ｜ 2024-03-23 ｜ 播放 1,941,779 ｜ 热门 ｜ 剧情剪辑
 - [⚡这 是 我 管 家⚡就被管家活活打断了双腿！](https://www.bilibili.com/video/BV1xHb8zQE6a) ｜ 快乐阿依 ｜ 2025-08-13 ｜ 播放 1,877,737 ｜ 热门 ｜ 剧情剪辑
@@ -52,4 +54,5 @@
 - [【大肉嘎】一起看：华强见宋老虎 但是唱跳RAP 【多梦综合征】【AI音乐宇宙】（多梦综合征）](https://www.bilibili.com/video/BV1y7Yt6gERs) ｜ 疯狂矿泉水 ｜ 2026-09-09 ｜ 播放 168,146 ｜ 新晋 ｜ AI翻唱/语音克隆
 - [⚡只劈你有感觉⚡](https://www.bilibili.com/video/BV1bibi6xEwS) ｜ 掌控时光之龙 ｜ 2026-08-17 ｜ 播放 159,685 ｜ 新晋 ｜ 剧情剪辑
 - [【年度爽片】“感受下瓜摊最快神枪手的魅力”](https://www.bilibili.com/video/BV1bbWd6PEcH) ｜ 鲲局长 ｜ 2026-11-12 ｜ 播放 144,397 ｜ 新晋 ｜ 剧情剪辑
+- [魂大人测试游龙头，沐冥主开会训话，这波经费是八十万对六十万，优势在我【AI全民制作人】](https://www.bilibili.com/video/BV18hy2zCEHh) ｜ 艾木逼神 ｜ 2026-11-26 ｜ 播放 116,933 ｜ 新晋 ｜ AI其他
 - [振 涛 的 复 仇](https://www.bilibili.com/video/BV1Zuhd6aE8W) ｜ 小鸟游呆毛 ｜ 2026-09-26 ｜ 播放 107,495 ｜ 新晋 ｜ 鬼畜调教

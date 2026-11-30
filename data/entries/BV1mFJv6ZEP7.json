@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1mFJv6ZEP7",
+  "aid": 117454789417834,
+  "title": "华强买瓜，但是恶意剪辑",
+  "owner": {
+    "mid": 3546845007580071,
+    "name": "LuminaSymph"
+  },
+  "pubdate": "2026-10-17T06:20:49Z",
+  "duration_s": 157,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "标题显式命中桥段词（maigua）；检索词『华强买瓜』补全",
+  "scene_status": "confirmed",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "标题命中剪辑类关键词：剪辑",
+  "tier": "rising",
+  "tier_basis": "播放 114,033 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i0.hdslb.com/bfs/archive/8192ffb06902725235bc99e3e7d5c5c5e9d4862a.jpg",
+  "cover_evidence": "mined: api-view@2026-11-30",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "华强买瓜",
+    "order": "click",
+    "captured_at": "2026-11-30T02:38:09.406603Z"
+  },
+  "first_seen": "2026-11-30T02:38:09.406603Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-11-30T02:38:09.406603Z",
+      "endpoint": "api-view",
+      "view": 114033,
+      "like": 4393,
+      "coin": 269,
+      "favorite": 1305,
+      "share": 152,
+      "danmaku": 425,
+      "reply": 131
+    }
+  ],
+  "notes": ""
+}

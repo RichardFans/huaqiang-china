@@ -1,0 +1,127 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1RN1czoEC8",
+    "aid": 117672071137094,
+    "videos": 1,
+    "tid": 236,
+    "tid_v2": 2008,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i2.hdslb.com/bfs/archive/aeb182a434b7028be1ac8d05f5fd21093c0dca2d.jpg",
+    "title": "新三国曹丕爆料卞夫人扮演者是高导媳妇，也是我当时的经纪人！网友:我是新三国贾诩扮演者！曹丕:你好你好，不对啊有贾诩吗？你们又逗我！",
+    "pubdate": 1795533402,
+    "ctime": 1795533402,
+    "desc": "-",
+    "desc_v2": [
+      {
+        "raw_text": "-",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 242,
+    "mission_id": 4071918,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 3546890234759420,
+      "name": "新垣结衣爱吃面",
+      "face": "https://i2.hdslb.com/bfs/face/4c1c3d6e7aa0f800b93df19b03e51a321b451843.jpg"
+    },
+    "stat": {
+      "aid": 117672071137094,
+      "view": 35777,
+      "danmaku": 29,
+      "reply": 319,
+      "favorite": 221,
+      "coin": 6,
+      "share": 41,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 418,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 43892409965,
+    "dimension": {
+      "width": 960,
+      "height": 720,
+      "rotate": 0
+    },
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 43892409965,
+        "page": 1,
+        "from": "vupload",
+        "part": "1795533160268",
+        "duration": 242,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 960,
+          "height": 720,
+          "rotate": 0
+        },
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/_00002bjjb7c3m5m9a1zy0b81xz8wbmb_firsti.jpg",
+        "ctime": 1795533402,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "is_season_display": false,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

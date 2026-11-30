@@ -1,0 +1,1209 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1vodtBVE9q",
+    "aid": 116412722975191,
+    "videos": 1,
+    "tid": 138,
+    "tid_v2": 2207,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i2.hdslb.com/bfs/archive/d300c05d48956e680b9202e54915527e23c46eee.jpg",
+    "title": "假如《征服》是高希希导演的",
+    "pubdate": 1776317447,
+    "ctime": 1776317447,
+    "desc": "",
+    "desc_v2": null,
+    "state": 0,
+    "duration": 107,
+    "mission_id": 4064619,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 417360884,
+      "name": "帅哥宇宙",
+      "face": "https://i2.hdslb.com/bfs/face/71e6ee9f0977e1c2e99bdeac8c49c53df1bde577.jpg"
+    },
+    "stat": {
+      "aid": 116412722975191,
+      "view": 491854,
+      "danmaku": 698,
+      "reply": 712,
+      "favorite": 2684,
+      "coin": 594,
+      "share": 1199,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 10800,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 37546428412,
+    "dimension": {
+      "width": 1676,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 7914136,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 37546428412,
+        "page": 1,
+        "from": "vupload",
+        "part": "假如《征服》是高希希导演的",
+        "duration": 107,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1676,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/_00001nc8k0xp7t6ep2tzvhp5wijaikb_firsti.jpg",
+        "ctime": 1776317447,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 7914136,
+      "title": "孙乾宇宙",
+      "cover": "https://s1.hdslb.com/bfs/templar/york-static/viedeo_material_default.png",
+      "mid": 417360884,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 7914136,
+        "view": 1008672,
+        "danmaku": 1719,
+        "reply": 2461,
+        "fav": 4650,
+        "coin": 1050,
+        "share": 3188,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 22017,
+        "vt": 0,
+        "vv": 1008672
+      },
+      "ep_count": 10,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 7914136,
+          "id": 8792087,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 7914136,
+              "section_id": 8792087,
+              "id": 189346349,
+              "aid": 116412722975191,
+              "cid": 37546428412,
+              "title": "假如《征服》是高希希导演的",
+              "attribute": 0,
+              "arc": {
+                "aid": 116412722975191,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/d300c05d48956e680b9202e54915527e23c46eee.jpg",
+                "title": "假如《征服》是高希希导演的",
+                "pubdate": 1776317447,
+                "ctime": 1776317447,
+                "desc": "",
+                "state": 0,
+                "duration": 107,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 417360884,
+                  "name": "帅哥宇宙",
+                  "face": "https://i2.hdslb.com/bfs/face/71e6ee9f0977e1c2e99bdeac8c49c53df1bde577.jpg"
+                },
+                "stat": {
+                  "aid": 116412722975191,
+                  "view": 491854,
+                  "danmaku": 698,
+                  "reply": 712,
+                  "fav": 2684,
+                  "coin": 594,
+                  "share": 1199,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 10800,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 491854
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37546428412,
+                "page": 1,
+                "from": "vupload",
+                "part": "假如《征服》是高希希导演的",
+                "duration": 107,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1676,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1vodtBVE9q",
+              "pages": [
+                {
+                  "cid": 37546428412,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "假如《征服》是高希希导演的",
+                  "duration": 107,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1676,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7914136,
+              "section_id": 8792087,
+              "id": 189346350,
+              "aid": 116412722978169,
+              "cid": 37546426743,
+              "title": "假如高希希导演征服，并且经费有限",
+              "attribute": 0,
+              "arc": {
+                "aid": 116412722978169,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/f1f5aa2afee3afc78a50b5b71ce9e12caea8d045.jpg",
+                "title": "假如高希希导演征服，并且经费有限",
+                "pubdate": 1776317349,
+                "ctime": 1776317349,
+                "desc": "",
+                "state": 0,
+                "duration": 107,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 417360884,
+                  "name": "帅哥宇宙",
+                  "face": "https://i2.hdslb.com/bfs/face/71e6ee9f0977e1c2e99bdeac8c49c53df1bde577.jpg"
+                },
+                "stat": {
+                  "aid": 116412722978169,
+                  "view": 105815,
+                  "danmaku": 47,
+                  "reply": 91,
+                  "fav": 146,
+                  "coin": 28,
+                  "share": 89,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1075,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 105815
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37546426743,
+                "page": 1,
+                "from": "vupload",
+                "part": "假如高希希导演征服，并且经费有限",
+                "duration": 107,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1676,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1vodtBVEw5",
+              "pages": [
+                {
+                  "cid": 37546426743,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "假如高希希导演征服，并且经费有限",
+                  "duration": 107,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1676,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7914136,
+              "section_id": 8792087,
+              "id": 189346497,
+              "aid": 116317814267774,
+              "cid": 37098292265,
+              "title": "假如高希希补拍逐玉",
+              "attribute": 0,
+              "arc": {
+                "aid": 116317814267774,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/b4644208641f1c221104ebc39ae308f9082b6cd2.jpg",
+                "title": "假如高希希补拍逐玉",
+                "pubdate": 1774869197,
+                "ctime": 1774869197,
+                "desc": "",
+                "state": 0,
+                "duration": 115,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 417360884,
+                  "name": "帅哥宇宙",
+                  "face": "https://i2.hdslb.com/bfs/face/71e6ee9f0977e1c2e99bdeac8c49c53df1bde577.jpg"
+                },
+                "stat": {
+                  "aid": 116317814267774,
+                  "view": 47699,
+                  "danmaku": 42,
+                  "reply": 216,
+                  "fav": 197,
+                  "coin": 11,
+                  "share": 141,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 946,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 47699
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37098292265,
+                "page": 1,
+                "from": "vupload",
+                "part": "假如高希希补拍逐玉",
+                "duration": 115,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1676,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV18QXYB3EwN",
+              "pages": [
+                {
+                  "cid": 37098292265,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "假如高希希补拍逐玉",
+                  "duration": 115,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1676,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7914136,
+              "section_id": 8792087,
+              "id": 189346498,
+              "aid": 116313435414320,
+              "cid": 37079744654,
+              "title": "假如高希希导演北京欢迎你MV完整版",
+              "attribute": 0,
+              "arc": {
+                "aid": 116313435414320,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/90a57aaecf955e90994a5b2be49f230eb455713a.jpg",
+                "title": "假如高希希导演北京欢迎你MV完整版",
+                "pubdate": 1774802316,
+                "ctime": 1774802316,
+                "desc": "",
+                "state": 0,
+                "duration": 290,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 417360884,
+                  "name": "帅哥宇宙",
+                  "face": "https://i2.hdslb.com/bfs/face/71e6ee9f0977e1c2e99bdeac8c49c53df1bde577.jpg"
+                },
+                "stat": {
+                  "aid": 116313435414320,
+                  "view": 14694,
+                  "danmaku": 46,
+                  "reply": 65,
+                  "fav": 37,
+                  "coin": 9,
+                  "share": 59,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 214,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 14694
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37079744654,
+                "page": 1,
+                "from": "vupload",
+                "part": "假如高希希导演北京欢迎你MV群像",
+                "duration": 290,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1792,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1gKX9BYE5o",
+              "pages": [
+                {
+                  "cid": 37079744654,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "假如高希希导演北京欢迎你MV群像",
+                  "duration": 290,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1792,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7914136,
+              "section_id": 8792087,
+              "id": 189346499,
+              "aid": 116308419088400,
+              "cid": 37056613821,
+              "title": "假如高希希导演北京欢迎你MV",
+              "attribute": 0,
+              "arc": {
+                "aid": 116308419088400,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/ea050c69bac6e8898e24bd58f4bd69b38d2a4f0b.jpg",
+                "title": "假如高希希导演北京欢迎你MV",
+                "pubdate": 1774725719,
+                "ctime": 1774725719,
+                "desc": "",
+                "state": 0,
+                "duration": 411,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 417360884,
+                  "name": "帅哥宇宙",
+                  "face": "https://i2.hdslb.com/bfs/face/71e6ee9f0977e1c2e99bdeac8c49c53df1bde577.jpg"
+                },
+                "stat": {
+                  "aid": 116308419088400,
+                  "view": 97615,
+                  "danmaku": 610,
+                  "reply": 473,
+                  "fav": 546,
+                  "coin": 178,
+                  "share": 678,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1825,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 97615
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37056613821,
+                "page": 1,
+                "from": "vupload",
+                "part": "假如高希希导演北京欢迎你MV",
+                "duration": 411,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1792,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1b9XyBzEoH",
+              "pages": [
+                {
+                  "cid": 37056613821,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "假如高希希导演北京欢迎你MV",
+                  "duration": 411,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1792,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7914136,
+              "section_id": 8792087,
+              "id": 189346500,
+              "aid": 116300114302031,
+              "cid": 37017486191,
+              "title": "假如高希希导演北京欢迎你MV",
+              "attribute": 0,
+              "arc": {
+                "aid": 116300114302031,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/27dde0d08a2839f3ad2d0a78549f4113bad7dbf5.jpg",
+                "title": "假如高希希导演北京欢迎你MV",
+                "pubdate": 1774599040,
+                "ctime": 1774599040,
+                "desc": "",
+                "state": 0,
+                "duration": 71,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 417360884,
+                  "name": "帅哥宇宙",
+                  "face": "https://i2.hdslb.com/bfs/face/71e6ee9f0977e1c2e99bdeac8c49c53df1bde577.jpg"
+                },
+                "stat": {
+                  "aid": 116300114302031,
+                  "view": 117516,
+                  "danmaku": 188,
+                  "reply": 475,
+                  "fav": 564,
+                  "coin": 161,
+                  "share": 735,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 3655,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 117516
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37017486191,
+                "page": 1,
+                "from": "vupload",
+                "part": "假如高希希导演北京欢迎你MV",
+                "duration": 71,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1482,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1pGXPBLE8E",
+              "pages": [
+                {
+                  "cid": 37017486191,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "假如高希希导演北京欢迎你MV",
+                  "duration": 71,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1482,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7914136,
+              "section_id": 8792087,
+              "id": 189346501,
+              "aid": 116254815951637,
+              "cid": 36811573617,
+              "title": "啊？是替身王来了",
+              "attribute": 0,
+              "arc": {
+                "aid": 116254815951637,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/c2f03611252e49367df3f40fb0ecb830cffe6235.jpg",
+                "title": "啊？是替身王来了",
+                "pubdate": 1773907769,
+                "ctime": 1773907769,
+                "desc": "",
+                "state": 0,
+                "duration": 34,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 417360884,
+                  "name": "帅哥宇宙",
+                  "face": "https://i2.hdslb.com/bfs/face/71e6ee9f0977e1c2e99bdeac8c49c53df1bde577.jpg"
+                },
+                "stat": {
+                  "aid": 116254815951637,
+                  "view": 50832,
+                  "danmaku": 16,
+                  "reply": 147,
+                  "fav": 159,
+                  "coin": 9,
+                  "share": 46,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1509,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 50832
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 36811573617,
+                "page": 1,
+                "from": "vupload",
+                "part": "啊？是替身王来了",
+                "duration": 34,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1878,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1QFwCzFEfb",
+              "pages": [
+                {
+                  "cid": 36811573617,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "啊？是替身王来了",
+                  "duration": 34,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1878,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7914136,
+              "section_id": 8792087,
+              "id": 189346502,
+              "aid": 116249178674980,
+              "cid": 36787324459,
+              "title": "孙乾演义，我本以为孙乾已经天下无敌了，没想到还有人比他更猛，这是谁的部将！哦，还是孙乾",
+              "attribute": 0,
+              "arc": {
+                "aid": 116249178674980,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/4838ce974242a2d9f49f52ab48ca52afc4d32acc.jpg",
+                "title": "孙乾演义，我本以为孙乾已经天下无敌了，没想到还有人比他更猛，这是谁的部将！哦，还是孙乾",
+                "pubdate": 1773821826,
+                "ctime": 1773821826,
+                "desc": "",
+                "state": 0,
+                "duration": 253,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 417360884,
+                  "name": "帅哥宇宙",
+                  "face": "https://i2.hdslb.com/bfs/face/71e6ee9f0977e1c2e99bdeac8c49c53df1bde577.jpg"
+                },
+                "stat": {
+                  "aid": 116249178674980,
+                  "view": 13044,
+                  "danmaku": 18,
+                  "reply": 30,
+                  "fav": 46,
+                  "coin": 6,
+                  "share": 24,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 223,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 13044
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 36787324459,
+                "page": 1,
+                "from": "vupload",
+                "part": "孙乾演义，我本以为孙乾已经天下无敌了，没想到还有人比他更猛，这是谁的部将！哦，还是孙乾",
+                "duration": 253,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1676,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1ZVwvz7E67",
+              "pages": [
+                {
+                  "cid": 36787324459,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "孙乾演义，我本以为孙乾已经天下无敌了，没想到还有人比他更猛，这是谁的部将！哦，还是孙乾",
+                  "duration": 253,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1676,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7914136,
+              "section_id": 8792087,
+              "id": 189346535,
+              "aid": 116238273614925,
+              "cid": 36740139539,
+              "title": "新三孙乾换脸关羽。《一个人的三国》",
+              "attribute": 2,
+              "arc": {
+                "aid": 116238273614925,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/2f4547525d14d9791f4523c19f43995830d88dfa.jpg",
+                "title": "新三孙乾换脸关羽。《一个人的三国》",
+                "pubdate": 1773655444,
+                "ctime": 1773655444,
+                "desc": "",
+                "state": 0,
+                "duration": 164,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 417360884,
+                  "name": "帅哥宇宙",
+                  "face": "https://i2.hdslb.com/bfs/face/71e6ee9f0977e1c2e99bdeac8c49c53df1bde577.jpg"
+                },
+                "stat": {
+                  "aid": 116238273614925,
+                  "view": 41329,
+                  "danmaku": 30,
+                  "reply": 158,
+                  "fav": 125,
+                  "coin": 18,
+                  "share": 126,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1000,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 41329
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 36740139539,
+                "page": 1,
+                "from": "vupload",
+                "part": "新三孙乾换脸关羽。那好啊，他演关羽，我也演关羽",
+                "duration": 164,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1676,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1riw7zzE3Z",
+              "pages": [
+                {
+                  "cid": 36740139539,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "新三孙乾换脸关羽。那好啊，他演关羽，我也演关羽",
+                  "duration": 164,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1676,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7914136,
+              "section_id": 8792087,
+              "id": 189346536,
+              "aid": 116226512723361,
+              "cid": 36690592872,
+              "title": "《孙乾演义》",
+              "attribute": 2,
+              "arc": {
+                "aid": 116226512723361,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/bace6aaf535232da36051e8c32fa0c69de6cae39.jpg",
+                "title": "《孙乾演义》",
+                "pubdate": 1773476084,
+                "ctime": 1773476084,
+                "desc": "",
+                "state": 0,
+                "duration": 143,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 417360884,
+                  "name": "帅哥宇宙",
+                  "face": "https://i2.hdslb.com/bfs/face/71e6ee9f0977e1c2e99bdeac8c49c53df1bde577.jpg"
+                },
+                "stat": {
+                  "aid": 116226512723361,
+                  "view": 28274,
+                  "danmaku": 24,
+                  "reply": 94,
+                  "fav": 146,
+                  "coin": 36,
+                  "share": 91,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 770,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 28274
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 36690592872,
+                "page": 1,
+                "from": "vupload",
+                "part": "其实新三国只有一个演员",
+                "duration": 143,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1906,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1VTw4znEcb",
+              "pages": [
+                {
+                  "cid": 36690592872,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "其实新三国只有一个演员",
+                  "duration": 143,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1906,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

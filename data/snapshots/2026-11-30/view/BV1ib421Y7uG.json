@@ -1,0 +1,479 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1ib421Y7uG",
+    "aid": 1803682745,
+    "videos": 1,
+    "tid": 216,
+    "tid_v2": 2060,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i1.hdslb.com/bfs/archive/e0b3b6fd01d0d379373c497fa027dc8dc41f666a.jpg",
+    "title": "你TM劈我瓜 该罚",
+    "pubdate": 1714197840,
+    "ctime": 1714186430,
+    "desc": "本视频纯属虚构，如有冒犯，请联系删除",
+    "desc_v2": [
+      {
+        "raw_text": "本视频纯属虚构，如有冒犯，请联系删除",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 68,
+    "mission_id": 1722371,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 1355861207,
+      "name": "变脸怪杰",
+      "face": "https://i2.hdslb.com/bfs/face/e9bd4a82507c0f2a6409d6459a941b871cc4d346.jpg"
+    },
+    "stat": {
+      "aid": 1803682745,
+      "view": 114542,
+      "danmaku": 144,
+      "reply": 112,
+      "favorite": 1076,
+      "coin": 126,
+      "share": 158,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 3066,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 1521554083,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 2087825,
+    "premiere": null,
+    "teenage_mode": 0,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 1521554083,
+        "page": 1,
+        "from": "vupload",
+        "part": "studio_video_1714186154622.mp4",
+        "duration": 68,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i0.hdslb.com/bfs/storyff/n240427sa2dt65d5v7rysq24yhgq53cb_firsti.jpg",
+        "ctime": 1714186430
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 2087825,
+      "title": "鬼畜小剧场",
+      "cover": "https://archive.biliimg.com/bfs/archive/eb152a94cdf809e261cd2ad9d7c271c878085f8e.jpg",
+      "mid": 1355861207,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 2087825,
+        "view": 189361,
+        "danmaku": 229,
+        "reply": 182,
+        "fav": 1726,
+        "coin": 256,
+        "share": 296,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 5783,
+        "vt": 0,
+        "vv": 189361
+      },
+      "ep_count": 3,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 2087825,
+          "id": 2395476,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 2087825,
+              "section_id": 2395476,
+              "id": 54573645,
+              "aid": 729521920,
+              "cid": 803917190,
+              "title": "你这复联太假了",
+              "attribute": 0,
+              "arc": {
+                "aid": 729521920,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/459d3d196b0994e96f833bbe24514a5caf676267.jpg",
+                "title": "你这复联太假了",
+                "pubdate": 1660526145,
+                "ctime": 1660526145,
+                "desc": "",
+                "state": 0,
+                "duration": 84,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1355861207,
+                  "name": "变脸怪杰",
+                  "face": "https://i2.hdslb.com/bfs/face/e9bd4a82507c0f2a6409d6459a941b871cc4d346.jpg"
+                },
+                "stat": {
+                  "aid": 729521920,
+                  "view": 16397,
+                  "danmaku": 9,
+                  "reply": 18,
+                  "fav": 73,
+                  "coin": 54,
+                  "share": 20,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1089,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 16397
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 803917190,
+                "page": 1,
+                "from": "vupload",
+                "part": "你这复联太假了",
+                "duration": 84,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1nS4y1x7z6",
+              "pages": [
+                {
+                  "cid": 803917190,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "你这复联太假了",
+                  "duration": 84,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 2087825,
+              "section_id": 2395476,
+              "id": 63209679,
+              "aid": 1803720609,
+              "cid": 1521550361,
+              "title": "开水果摊，该罚",
+              "attribute": 0,
+              "arc": {
+                "aid": 1803720609,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/9251c3d60a78180143718acf314f0dc3c363ea64.jpg",
+                "title": "开水果摊，该罚",
+                "pubdate": 1714186196,
+                "ctime": 1714186196,
+                "desc": "",
+                "state": 0,
+                "duration": 62,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1355861207,
+                  "name": "变脸怪杰",
+                  "face": "https://i2.hdslb.com/bfs/face/e9bd4a82507c0f2a6409d6459a941b871cc4d346.jpg"
+                },
+                "stat": {
+                  "aid": 1803720609,
+                  "view": 58422,
+                  "danmaku": 76,
+                  "reply": 52,
+                  "fav": 577,
+                  "coin": 76,
+                  "share": 118,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1628,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 58422
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 1521550361,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1714185808758.mp4",
+                "duration": 62,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV12b421Y7UY",
+              "pages": [
+                {
+                  "cid": 1521550361,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1714185808758.mp4",
+                  "duration": 62,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 2087825,
+              "section_id": 2395476,
+              "id": 63209678,
+              "aid": 1803682745,
+              "cid": 1521554083,
+              "title": "你TM劈我瓜 该罚",
+              "attribute": 0,
+              "arc": {
+                "aid": 1803682745,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/e0b3b6fd01d0d379373c497fa027dc8dc41f666a.jpg",
+                "title": "你TM劈我瓜 该罚",
+                "pubdate": 1714197840,
+                "ctime": 1714197840,
+                "desc": "",
+                "state": 0,
+                "duration": 68,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1355861207,
+                  "name": "变脸怪杰",
+                  "face": "https://i2.hdslb.com/bfs/face/e9bd4a82507c0f2a6409d6459a941b871cc4d346.jpg"
+                },
+                "stat": {
+                  "aid": 1803682745,
+                  "view": 114542,
+                  "danmaku": 144,
+                  "reply": 112,
+                  "fav": 1076,
+                  "coin": 126,
+                  "share": 158,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 3066,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 114542
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 1521554083,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1714186154622.mp4",
+                "duration": 68,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1ib421Y7uG",
+              "pages": [
+                {
+                  "cid": 1521554083,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1714186154622.mp4",
+                  "duration": 68,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

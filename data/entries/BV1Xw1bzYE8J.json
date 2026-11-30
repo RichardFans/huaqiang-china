@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1Xw1bzYE8J",
+  "aid": 117688680585642,
+  "title": "司凤文明第27集： 司凤大叔一人战千人【AI全民制作人】",
+  "owner": {
+    "mid": 498892398,
+    "name": "抽象工程"
+  },
+  "pubdate": "2026-11-27T13:43:13Z",
+  "duration_s": 1115,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "zhengfu-other"
+  ],
+  "scene_evidence": "仅检索词『征服 鬼畜』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "ai-other",
+  "form_status": "auto",
+  "form_evidence": "标题命中 AI 关键词：AI",
+  "tier": "rising",
+  "tier_basis": "播放 107,102 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i0.hdslb.com/bfs/archive/94f70aa096d796d7cc5bcc18c5f88a9d1cfbb6a4.jpg",
+  "cover_evidence": "mined: api-view@2026-11-30",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "征服 鬼畜",
+    "order": "click",
+    "captured_at": "2026-11-30T02:38:09.406603Z"
+  },
+  "first_seen": "2026-11-30T02:38:09.406603Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-11-30T02:38:09.406603Z",
+      "endpoint": "api-view",
+      "view": 107102,
+      "like": 8852,
+      "coin": 2780,
+      "favorite": 2230,
+      "share": 331,
+      "danmaku": 824,
+      "reply": 421
+    }
+  ],
+  "notes": ""
+}
