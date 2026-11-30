@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1xuto6rEkL",
+  "aid": 117207493385110,
+  "title": "吴 京 内 战",
+  "owner": {
+    "mid": 2047074,
+    "name": "卑鄙的南瓜骨头"
+  },
+  "pubdate": "2026-09-04T03:30:00Z",
+  "duration_s": 102,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "zhengfu-other"
+  ],
+  "scene_evidence": "仅检索词『征服 鬼畜』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 332,518 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i0.hdslb.com/bfs/archive/aa38bba10d1a2c2c8da7ae36fa55f5aae49aa1f0.jpg",
+  "cover_evidence": "mined: api-view@2026-11-30",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "征服 鬼畜",
+    "order": "click",
+    "captured_at": "2026-11-30T02:38:09.406603Z"
+  },
+  "first_seen": "2026-11-30T02:38:09.406603Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-11-30T02:38:09.406603Z",
+      "endpoint": "api-view",
+      "view": 332518,
+      "like": 16346,
+      "coin": 453,
+      "favorite": 2559,
+      "share": 838,
+      "danmaku": 249,
+      "reply": 214
+    }
+  ],
+  "notes": ""
+}

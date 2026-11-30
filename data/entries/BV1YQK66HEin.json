@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1YQK66HEin",
+  "aid": 116947194812305,
+  "title": "华强买瓜，但全员拿错剧本",
+  "owner": {
+    "mid": 500722494,
+    "name": "华强爱郝哥"
+  },
+  "pubdate": "2026-07-19T14:54:58Z",
+  "duration_s": 148,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "标题显式命中桥段词（maigua）；检索词『华强买瓜』补全",
+  "scene_status": "confirmed",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 360,229 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i0.hdslb.com/bfs/archive/dea291cd4bf92157a99b21037b2a07b028a21c52.jpg",
+  "cover_evidence": "mined: api-view@2026-11-30",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "华强买瓜",
+    "order": "click",
+    "captured_at": "2026-11-30T02:38:09.406603Z"
+  },
+  "first_seen": "2026-11-30T02:38:09.406603Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-11-30T02:38:09.406603Z",
+      "endpoint": "api-view",
+      "view": 360229,
+      "like": 8845,
+      "coin": 507,
+      "favorite": 2633,
+      "share": 399,
+      "danmaku": 647,
+      "reply": 332
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,51 @@
+{
+  "bvid": "BV18hy2zCEHh",
+  "aid": 117680912728991,
+  "title": "魂大人测试游龙头，沐冥主开会训话，这波经费是八十万对六十万，优势在我【AI全民制作人】",
+  "owner": {
+    "mid": 381830506,
+    "name": "艾木逼神"
+  },
+  "pubdate": "2026-11-26T04:57:45Z",
+  "duration_s": 253,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "song-laohu-banquet"
+  ],
+  "scene_evidence": "仅检索词『宋老虎』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "ai-other",
+  "form_status": "auto",
+  "form_evidence": "标题命中 AI 关键词：AI",
+  "tier": "rising",
+  "tier_basis": "播放 116,933 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i2.hdslb.com/bfs/archive/75da3d94051614f7f825914ee51817844085d72e.jpg",
+  "cover_evidence": "mined: api-view@2026-11-30",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "宋老虎",
+    "order": "click",
+    "captured_at": "2026-11-30T02:38:09.406603Z"
+  },
+  "first_seen": "2026-11-30T02:38:09.406603Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-11-30T02:38:09.406603Z",
+      "endpoint": "api-view",
+      "view": 116933,
+      "like": 6198,
+      "coin": 579,
+      "favorite": 576,
+      "share": 189,
+      "danmaku": 213,
+      "reply": 185
+    }
+  ],
+  "notes": ""
+}

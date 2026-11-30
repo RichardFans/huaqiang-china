@@ -1,0 +1,126 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1JjxQ6CE78",
+    "aid": 117557080102632,
+    "videos": 1,
+    "tid": 21,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 3,
+    "pic": "http://i0.hdslb.com/bfs/archive/1922e1bed2768c5ac5715813fea8175c19cd95d6.jpg",
+    "title": "《征服》里面最搞笑的一幕",
+    "pubdate": 1793779174,
+    "ctime": 1793779174,
+    "desc": "华强：…",
+    "desc_v2": [
+      {
+        "raw_text": "华强：…",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 134,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 299665897,
+      "name": "软软哒魔仙",
+      "face": "https://i1.hdslb.com/bfs/face/e1cc4a52bd96875e049e1877a4d9dedec7106796.jpg"
+    },
+    "stat": {
+      "aid": 117557080102632,
+      "view": 32672,
+      "danmaku": 32,
+      "reply": 72,
+      "favorite": 136,
+      "coin": 2,
+      "share": 9,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 370,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 43317791721,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 43317791721,
+        "page": 1,
+        "from": "vupload",
+        "part": "《征服》里面最搞笑的一幕——华强：你比徐国庆还吓人",
+        "duration": 134,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/_00002hm2v9e32z1rc23m4ctyaxbskab_firsti.jpg",
+        "ctime": 1793779174,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "is_season_display": false,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

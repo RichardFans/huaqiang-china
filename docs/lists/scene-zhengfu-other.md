@@ -35,7 +35,14 @@
 - [买吸铁石](https://www.bilibili.com/video/BV1Dg411T7Q6) ｜ 虹十尃 ｜ 2021-07-18 ｜ 播放 2,018,223 ｜ 热门 ｜ 剧情剪辑
 - [嘉 豪 买 瓜](https://www.bilibili.com/video/BV1zD5a6bEyT) ｜ 青时晚 ｜ 2026-05-15 ｜ 播放 1,157,112 ｜ 热门 ｜ 剧情剪辑
 - [点开之前没想到这么逆天](https://www.bilibili.com/video/BV16xWe6dEfU) ｜ 树深时见鹿dear ｜ 2026-11-13 ｜ 播放 754,456 ｜ 新晋 ｜ 剧情剪辑
+- [领域展开！『六七餐厅』](https://www.bilibili.com/video/BV1PBsT6oEgf) ｜ 氢氧化氢h0h ｜ 2026-11-16 ｜ 播放 728,173 ｜ 新晋 ｜ 剧情剪辑
+- [吴 京 内 战](https://www.bilibili.com/video/BV1xuto6rEkL) ｜ 卑鄙的南瓜骨头 ｜ 2026-09-04 ｜ 播放 332,518 ｜ 新晋 ｜ 剧情剪辑
 - [那 个 傲 慢 的 郝 哥 想 弄 伤 华 强 的 鳞 片！](https://www.bilibili.com/video/BV1td8C6UEGj) ｜ Crazy-face ｜ 2026-08-22 ｜ 播放 283,383 ｜ 新晋 ｜ 鬼畜调教
+- [喂，你肘人肘的很开心嘛](https://www.bilibili.com/video/BV1TynR6WEZe) ｜ 神马的忧伤 ｜ 2026-10-26 ｜ 播放 247,205 ｜ 新晋 ｜ 剧情剪辑
 - [华强买瓜之咏叹调《萨日朗》 瓜之交响乐团经典曲目](https://www.bilibili.com/video/BV133Vb6vEx2) ｜ 虚拟凯特 ｜ 2026-05-29 ｜ 播放 215,456 ｜ 新晋 ｜ 剧情剪辑
 - [“郝 门 的 世 界”](https://www.bilibili.com/video/BV1tYau6WE4k) ｜ 阿毛带你买橘子 ｜ 2026-10-01 ｜ 播放 156,288 ｜ 新晋 ｜ 鬼畜调教
+- [杰过婚我也认😍😍😍](https://www.bilibili.com/video/BV1JUpb6kEse) ｜ 鸡鸡·夫斯基 ｜ 2026-10-09 ｜ 播放 152,795 ｜ 新晋 ｜ 剧情剪辑
+- [每说一个“瓜”字，衣服少一件](https://www.bilibili.com/video/BV1eMt96yEgb) ｜ 华强爱郝哥 ｜ 2026-09-03 ｜ 播放 140,598 ｜ 新晋 ｜ 剧情剪辑
+- [🍉郝 哥 的 瓜🍉](https://www.bilibili.com/video/BV1cCtt6RE9G) ｜ 对号与x ｜ 2026-08-31 ｜ 播放 114,469 ｜ 新晋 ｜ 剧情剪辑
 - [【能畜没】⚡️忘情牛肉面争夺战⚡️](https://www.bilibili.com/video/BV11W8C66EgF) ｜ -郊区图鉴- ｜ 2026-08-22 ｜ 播放 110,999 ｜ 新晋 ｜ 剧情剪辑
+- [司凤文明第27集： 司凤大叔一人战千人【AI全民制作人】](https://www.bilibili.com/video/BV1Xw1bzYE8J) ｜ 抽象工程 ｜ 2026-11-27 ｜ 播放 107,102 ｜ 新晋 ｜ AI其他

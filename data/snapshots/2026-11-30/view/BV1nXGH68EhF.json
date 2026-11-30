@@ -1,0 +1,794 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1nXGH68EhF",
+    "aid": 116631799862831,
+    "videos": 1,
+    "tid": 21,
+    "tid_v2": 2201,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 3,
+    "pic": "http://i1.hdslb.com/bfs/archive/2a5ea2afd494a0bbbef441db3b91b3e6f662dba0.jpg",
+    "title": "积木MOC中式警车“刘华强克星”",
+    "pubdate": 1779660732,
+    "ctime": 1779660080,
+    "desc": "-",
+    "desc_v2": [
+      {
+        "raw_text": "-",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 349,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 2034537078,
+      "name": "暖阳MOC定格",
+      "face": "https://i0.hdslb.com/bfs/face/4d49e8a6518e67e7096f8faac8cbe88a5ec26814.jpg"
+    },
+    "stat": {
+      "aid": 116631799862831,
+      "view": 70461,
+      "danmaku": 48,
+      "reply": 19,
+      "favorite": 1183,
+      "coin": 46,
+      "share": 5,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 1108,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 38590025702,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 7717436,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 38590025702,
+        "page": 1,
+        "from": "vupload",
+        "part": "lv_0_20260525055036",
+        "duration": 349,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i0.hdslb.com/bfs/storyff/_000039ew9m9o1h6fb288bhrhvqjompb_firsti.jpg",
+        "ctime": 1779660080,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 7717436,
+      "title": "MOC作品",
+      "cover": "https://archive.biliimg.com/bfs/archive/b5fa13a51eec4e9b5eb4c29c29e67f9451faaf77.jpg",
+      "mid": 2034537078,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 7717436,
+        "view": 200561,
+        "danmaku": 87,
+        "reply": 64,
+        "fav": 3243,
+        "coin": 118,
+        "share": 23,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 3225,
+        "vt": 0,
+        "vv": 200561
+      },
+      "ep_count": 6,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 7717436,
+          "id": 8569683,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 7717436,
+              "section_id": 8569683,
+              "id": 186039647,
+              "aid": 116301926243042,
+              "cid": 37027712903,
+              "title": "积木原创moc电动车",
+              "attribute": 0,
+              "arc": {
+                "aid": 116301926243042,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/044047296d4359aae17deeef39411af6f9ba1e7c.jpg",
+                "title": "积木原创moc电动车",
+                "pubdate": 1774627006,
+                "ctime": 1774627006,
+                "desc": "",
+                "state": 0,
+                "duration": 327,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 2034537078,
+                  "name": "暖阳MOC定格",
+                  "face": "https://i0.hdslb.com/bfs/face/4d49e8a6518e67e7096f8faac8cbe88a5ec26814.jpg"
+                },
+                "stat": {
+                  "aid": 116301926243042,
+                  "view": 21495,
+                  "danmaku": 2,
+                  "reply": 6,
+                  "fav": 307,
+                  "coin": 9,
+                  "share": 2,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 327,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 21495
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37027712903,
+                "page": 1,
+                "from": "vupload",
+                "part": "video_260327_234645",
+                "duration": 327,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1yeXTBoEhx",
+              "pages": [
+                {
+                  "cid": 37027712903,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "video_260327_234645",
+                  "duration": 327,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7717436,
+              "section_id": 8569683,
+              "id": 187557453,
+              "aid": 116348768229514,
+              "cid": 37247189770,
+              "title": "积木MOC大金杯",
+              "attribute": 0,
+              "arc": {
+                "aid": 116348768229514,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/364842668c3b4f89869b3fe40ee1a5d18d85b98d.jpg",
+                "title": "积木MOC大金杯",
+                "pubdate": 1775341602,
+                "ctime": 1775341602,
+                "desc": "",
+                "state": 0,
+                "duration": 185,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 2034537078,
+                  "name": "暖阳MOC定格",
+                  "face": "https://i0.hdslb.com/bfs/face/4d49e8a6518e67e7096f8faac8cbe88a5ec26814.jpg"
+                },
+                "stat": {
+                  "aid": 116348768229514,
+                  "view": 8458,
+                  "danmaku": 2,
+                  "reply": 9,
+                  "fav": 137,
+                  "coin": 7,
+                  "share": 2,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 173,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 8458
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37247189770,
+                "page": 1,
+                "from": "vupload",
+                "part": "video_260404_080825",
+                "duration": 185,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1MHDVBVEVT",
+              "pages": [
+                {
+                  "cid": 37247189770,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "video_260404_080825",
+                  "duration": 185,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7717436,
+              "section_id": 8569683,
+              "id": 189922505,
+              "aid": 116428661332129,
+              "cid": 37626054236,
+              "title": "积木MOC丰田考斯特中巴车",
+              "attribute": 0,
+              "arc": {
+                "aid": 116428661332129,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/185b8793477e28d23f3f7302e6603e0d60a70f0e.jpg",
+                "title": "积木MOC丰田考斯特中巴车",
+                "pubdate": 1776560612,
+                "ctime": 1776560612,
+                "desc": "",
+                "state": 0,
+                "duration": 205,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 2034537078,
+                  "name": "暖阳MOC定格",
+                  "face": "https://i0.hdslb.com/bfs/face/4d49e8a6518e67e7096f8faac8cbe88a5ec26814.jpg"
+                },
+                "stat": {
+                  "aid": 116428661332129,
+                  "view": 10196,
+                  "danmaku": 5,
+                  "reply": 13,
+                  "fav": 218,
+                  "coin": 13,
+                  "share": 7,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 271,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 10196
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37626054236,
+                "page": 1,
+                "from": "vupload",
+                "part": "lv_0_20260419085815",
+                "duration": 205,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1sAdRBNEfs",
+              "pages": [
+                {
+                  "cid": 37626054236,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "lv_0_20260419085815",
+                  "duration": 205,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7717436,
+              "section_id": 8569683,
+              "id": 202350078,
+              "aid": 116510500591676,
+              "cid": 38063311977,
+              "title": "积木MOC消防站介绍",
+              "attribute": 2,
+              "arc": {
+                "aid": 116510500591676,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/15a4f6bb5164d3cbed41450bd192e3ac85614305.jpg",
+                "title": "积木MOC消防站介绍",
+                "pubdate": 1777809274,
+                "ctime": 1777809274,
+                "desc": "",
+                "state": 0,
+                "duration": 358,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 2034537078,
+                  "name": "暖阳MOC定格",
+                  "face": "https://i0.hdslb.com/bfs/face/4d49e8a6518e67e7096f8faac8cbe88a5ec26814.jpg"
+                },
+                "stat": {
+                  "aid": 116510500591676,
+                  "view": 42121,
+                  "danmaku": 19,
+                  "reply": 9,
+                  "fav": 583,
+                  "coin": 26,
+                  "share": 4,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 579,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 42121
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38063311977,
+                "page": 1,
+                "from": "vupload",
+                "part": "lv_0_20260503194535",
+                "duration": 358,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1BM9fB8ELB",
+              "pages": [
+                {
+                  "cid": 38063311977,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "lv_0_20260503194535",
+                  "duration": 358,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7717436,
+              "section_id": 8569683,
+              "id": 202350080,
+              "aid": 116499612242321,
+              "cid": 38013043017,
+              "title": "积木消防装备大更新！",
+              "attribute": 2,
+              "arc": {
+                "aid": 116499612242321,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/384a648975d250da3ff47534599f767e7c4e78f9.jpg",
+                "title": "积木消防装备大更新！",
+                "pubdate": 1777643257,
+                "ctime": 1777643257,
+                "desc": "",
+                "state": 0,
+                "duration": 292,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 2034537078,
+                  "name": "暖阳MOC定格",
+                  "face": "https://i0.hdslb.com/bfs/face/4d49e8a6518e67e7096f8faac8cbe88a5ec26814.jpg"
+                },
+                "stat": {
+                  "aid": 116499612242321,
+                  "view": 47830,
+                  "danmaku": 11,
+                  "reply": 8,
+                  "fav": 815,
+                  "coin": 17,
+                  "share": 3,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 767,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 47830
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38013043017,
+                "page": 1,
+                "from": "vupload",
+                "part": "lv_0_20260501213751",
+                "duration": 292,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1RvRuBQEBq",
+              "pages": [
+                {
+                  "cid": 38013043017,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "lv_0_20260501213751",
+                  "duration": 292,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7717436,
+              "section_id": 8569683,
+              "id": 202350083,
+              "aid": 116631799862831,
+              "cid": 38590025702,
+              "title": "积木MOC中式警车“刘华强克星”",
+              "attribute": 2,
+              "arc": {
+                "aid": 116631799862831,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/2a5ea2afd494a0bbbef441db3b91b3e6f662dba0.jpg",
+                "title": "积木MOC中式警车“刘华强克星”",
+                "pubdate": 1779660732,
+                "ctime": 1779660732,
+                "desc": "",
+                "state": 0,
+                "duration": 349,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 2034537078,
+                  "name": "暖阳MOC定格",
+                  "face": "https://i0.hdslb.com/bfs/face/4d49e8a6518e67e7096f8faac8cbe88a5ec26814.jpg"
+                },
+                "stat": {
+                  "aid": 116631799862831,
+                  "view": 70461,
+                  "danmaku": 48,
+                  "reply": 19,
+                  "fav": 1183,
+                  "coin": 46,
+                  "share": 5,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1108,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 70461
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38590025702,
+                "page": 1,
+                "from": "vupload",
+                "part": "lv_0_20260525055036",
+                "duration": 349,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1nXGH68EhF",
+              "pages": [
+                {
+                  "cid": 38590025702,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "lv_0_20260525055036",
+                  "duration": 349,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

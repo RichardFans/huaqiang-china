@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1rN1EzDE6V",
+  "aid": 117682322021984,
+  "title": "刘华强最致命的弱点是什么？机关算尽，却被命运狠狠打脸？！【一千零一部】",
+  "owner": {
+    "mid": 927587,
+    "name": "木鱼水心"
+  },
+  "pubdate": "2026-11-26T10:49:17Z",
+  "duration_s": 1302,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "仅检索词『刘华强』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 456,536 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i1.hdslb.com/bfs/archive/421fea72c8ca5be1282d061325f65b5db2d14582.jpg",
+  "cover_evidence": "mined: api-view@2026-11-30",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "刘华强",
+    "order": "click",
+    "captured_at": "2026-11-30T02:38:09.406603Z"
+  },
+  "first_seen": "2026-11-30T02:38:09.406603Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-11-30T02:38:09.406603Z",
+      "endpoint": "api-view",
+      "view": 456536,
+      "like": 25566,
+      "coin": 9531,
+      "favorite": 5007,
+      "share": 269,
+      "danmaku": 1363,
+      "reply": 668
+    }
+  ],
+  "notes": ""
+}

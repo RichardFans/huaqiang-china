@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1M14y1Z7xm",
+  "aid": 783058179,
+  "title": "强式来袭！都给我听好了！我刘华强入驻B站了！",
+  "owner": {
+    "mid": 1262008090,
+    "name": "征服刘华强"
+  },
+  "pubdate": "2023-04-30T09:35:23Z",
+  "duration_s": 32,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "仅检索词『刘华强』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "hot",
+  "tier_basis": "播放 1,646,951 ≥ 100万（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i1.hdslb.com/bfs/archive/229fce0137612c08641ad2ae84f5914980ad4661.jpg",
+  "cover_evidence": "mined: api-view@2026-11-30",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "刘华强",
+    "order": "click",
+    "captured_at": "2026-11-30T02:38:09.406603Z"
+  },
+  "first_seen": "2026-11-30T02:38:09.406603Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-11-30T02:38:09.406603Z",
+      "endpoint": "api-view",
+      "view": 1646951,
+      "like": 113170,
+      "coin": 5012,
+      "favorite": 19669,
+      "share": 1318,
+      "danmaku": 600,
+      "reply": 2847
+    }
+  ],
+  "notes": ""
+}

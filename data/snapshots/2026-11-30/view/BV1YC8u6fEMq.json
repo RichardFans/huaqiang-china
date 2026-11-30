@@ -1,0 +1,899 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1YC8u6fEMq",
+    "aid": 117115805764999,
+    "videos": 1,
+    "tid": 183,
+    "tid_v2": 2155,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i1.hdslb.com/bfs/archive/101f0e99cca2a9afc53811f3f12e59fe60499253.jpg",
+    "title": "【茶啊二中配音】华强买瓜",
+    "pubdate": 1787045609,
+    "ctime": 1787045511,
+    "desc": "应大家的要求，做了一期华强买瓜",
+    "desc_v2": [
+      {
+        "raw_text": "应大家的要求，做了一期华强买瓜",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 124,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 3707051366680940,
+      "name": "千峰碎",
+      "face": "https://i2.hdslb.com/bfs/face/921a14f94e6d925cb36f9ac67773a4cfaf7e683c.jpg"
+    },
+    "stat": {
+      "aid": 117115805764999,
+      "view": 3732,
+      "danmaku": 10,
+      "reply": 7,
+      "favorite": 123,
+      "coin": 12,
+      "share": 7,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 159,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 41026258919,
+    "dimension": {
+      "width": 1920,
+      "height": 988,
+      "rotate": 0
+    },
+    "season_id": 9062287,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 41026258919,
+        "page": 1,
+        "from": "vupload",
+        "part": "【茶啊二中配音】华强买瓜",
+        "duration": 124,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 988,
+          "rotate": 0
+        },
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/_00003sqjkb4106im12o3ckaegl0vocb_firsti.jpg",
+        "ctime": 1787045511,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 9062287,
+      "title": "茶啊二中配音",
+      "cover": "https://archive.biliimg.com/bfs/archive/1d70641f0e91a3eb963d3326f9f05b616ce00aa2.jpg",
+      "mid": 3707051366680940,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 9062287,
+        "view": 56037,
+        "danmaku": 591,
+        "reply": 68,
+        "fav": 1624,
+        "coin": 143,
+        "share": 65,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 2084,
+        "vt": 0,
+        "vv": 56037
+      },
+      "ep_count": 7,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 9062287,
+          "id": 10119025,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 9062287,
+              "section_id": 10119025,
+              "id": 221651708,
+              "aid": 117101142477054,
+              "cid": 40948598018,
+              "title": "【茶啊二中配音】你好知道犯什么事了吗",
+              "attribute": 0,
+              "arc": {
+                "aid": 117101142477054,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/e274cd733f000aaa775fd67f74204639b528dd20.jpg",
+                "title": "【茶啊二中配音】你好知道犯什么事了吗",
+                "pubdate": 1786821938,
+                "ctime": 1786821938,
+                "desc": "",
+                "state": 0,
+                "duration": 153,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707051366680940,
+                  "name": "千峰碎",
+                  "face": "https://i2.hdslb.com/bfs/face/921a14f94e6d925cb36f9ac67773a4cfaf7e683c.jpg"
+                },
+                "stat": {
+                  "aid": 117101142477054,
+                  "view": 42309,
+                  "danmaku": 435,
+                  "reply": 43,
+                  "fav": 1242,
+                  "coin": 101,
+                  "share": 46,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1612,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 42309
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40948598018,
+                "page": 1,
+                "from": "vupload",
+                "part": "【茶啊二中配音】你好知道犯什么事了吗",
+                "duration": 153,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 888,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV12eb16mEw8",
+              "pages": [
+                {
+                  "cid": 40948598018,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "【茶啊二中配音】你好知道犯什么事了吗",
+                  "duration": 153,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 888,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9062287,
+              "section_id": 10119025,
+              "id": 221651710,
+              "aid": 117115805764999,
+              "cid": 41026258919,
+              "title": "【茶啊二中配音】华强买瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 117115805764999,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/101f0e99cca2a9afc53811f3f12e59fe60499253.jpg",
+                "title": "【茶啊二中配音】华强买瓜",
+                "pubdate": 1787045609,
+                "ctime": 1787045609,
+                "desc": "",
+                "state": 0,
+                "duration": 124,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707051366680940,
+                  "name": "千峰碎",
+                  "face": "https://i2.hdslb.com/bfs/face/921a14f94e6d925cb36f9ac67773a4cfaf7e683c.jpg"
+                },
+                "stat": {
+                  "aid": 117115805764999,
+                  "view": 3732,
+                  "danmaku": 10,
+                  "reply": 7,
+                  "fav": 123,
+                  "coin": 12,
+                  "share": 7,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 159,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 3732
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 41026258919,
+                "page": 1,
+                "from": "vupload",
+                "part": "【茶啊二中配音】华强买瓜",
+                "duration": 124,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 988,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1YC8u6fEMq",
+              "pages": [
+                {
+                  "cid": 41026258919,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "【茶啊二中配音】华强买瓜",
+                  "duration": 124,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 988,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9062287,
+              "section_id": 10119025,
+              "id": 222020498,
+              "aid": 117259670390213,
+              "cid": 41838119628,
+              "title": "元首因为陈楠在第六季被削而愤怒",
+              "attribute": 0,
+              "arc": {
+                "aid": 117259670390213,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/6ba9be3c932838cc79e2f8eb3a92cb5e3c2da587.jpg",
+                "title": "元首因为陈楠在第六季被削而愤怒",
+                "pubdate": 1789240786,
+                "ctime": 1789240786,
+                "desc": "",
+                "state": 0,
+                "duration": 281,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707051366680940,
+                  "name": "千峰碎",
+                  "face": "https://i2.hdslb.com/bfs/face/921a14f94e6d925cb36f9ac67773a4cfaf7e683c.jpg"
+                },
+                "stat": {
+                  "aid": 117259670390213,
+                  "view": 843,
+                  "danmaku": 15,
+                  "reply": 3,
+                  "fav": 7,
+                  "coin": 2,
+                  "share": 2,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 19,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 843
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 41838119628,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1789238978327",
+                "duration": 281,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1732,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1WQYd6DE6P",
+              "pages": [
+                {
+                  "cid": 41838119628,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1789238978327",
+                  "duration": 281,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1732,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9062287,
+              "section_id": 10119025,
+              "id": 223377663,
+              "aid": 117303945464604,
+              "cid": 42060351148,
+              "title": "【茶啊二中配音】扣税国王",
+              "attribute": 0,
+              "arc": {
+                "aid": 117303945464604,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/d3205a126b34e2f5fdeb4fdb43ae69031249e951.jpg",
+                "title": "【茶啊二中配音】扣税国王",
+                "pubdate": 1789916204,
+                "ctime": 1789916204,
+                "desc": "",
+                "state": 0,
+                "duration": 42,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707051366680940,
+                  "name": "千峰碎",
+                  "face": "https://i2.hdslb.com/bfs/face/921a14f94e6d925cb36f9ac67773a4cfaf7e683c.jpg"
+                },
+                "stat": {
+                  "aid": 117303945464604,
+                  "view": 3102,
+                  "danmaku": 7,
+                  "reply": 7,
+                  "fav": 103,
+                  "coin": 7,
+                  "share": 5,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 117,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 3102
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 42060351148,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1789915214537",
+                "duration": 42,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1728,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV12peB66EVk",
+              "pages": [
+                {
+                  "cid": 42060351148,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1789915214537",
+                  "duration": 42,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1728,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9062287,
+              "section_id": 10119025,
+              "id": 224520332,
+              "aid": 117341291547660,
+              "cid": 42240115514,
+              "title": "【茶啊二中配音】法国赌神",
+              "attribute": 0,
+              "arc": {
+                "aid": 117341291547660,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/1ba005f6811e43692f0d5ce88db1feccfeb052c0.jpg",
+                "title": "【茶啊二中配音】法国赌神",
+                "pubdate": 1790486043,
+                "ctime": 1790486043,
+                "desc": "",
+                "state": 0,
+                "duration": 278,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707051366680940,
+                  "name": "千峰碎",
+                  "face": "https://i2.hdslb.com/bfs/face/921a14f94e6d925cb36f9ac67773a4cfaf7e683c.jpg"
+                },
+                "stat": {
+                  "aid": 117341291547660,
+                  "view": 5045,
+                  "danmaku": 121,
+                  "reply": 5,
+                  "fav": 129,
+                  "coin": 13,
+                  "share": 5,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 159,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 5045
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 42240115514,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1790484130816",
+                "duration": 278,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1732,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1eXat6pEcf",
+              "pages": [
+                {
+                  "cid": 42240115514,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1790484130816",
+                  "duration": 278,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1732,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9062287,
+              "section_id": 10119025,
+              "id": 229064078,
+              "aid": 117480022346187,
+              "cid": 42936436701,
+              "title": "【茶啊二中配音】老叟戏顽童",
+              "attribute": 0,
+              "arc": {
+                "aid": 117480022346187,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/9f9edae5c8b5330ff277969935d38e4e406ea9d8.jpg",
+                "title": "【茶啊二中配音】老叟戏顽童",
+                "pubdate": 1792603138,
+                "ctime": 1792603138,
+                "desc": "",
+                "state": 0,
+                "duration": 110,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707051366680940,
+                  "name": "千峰碎",
+                  "face": "https://i2.hdslb.com/bfs/face/921a14f94e6d925cb36f9ac67773a4cfaf7e683c.jpg"
+                },
+                "stat": {
+                  "aid": 117480022346187,
+                  "view": 586,
+                  "danmaku": 0,
+                  "reply": 1,
+                  "fav": 12,
+                  "coin": 4,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 14,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 586
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 42936436701,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1792436904431",
+                "duration": 110,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1728,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1Lfnz6ZEcC",
+              "pages": [
+                {
+                  "cid": 42936436701,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1792436904431",
+                  "duration": 110,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1728,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9062287,
+              "section_id": 10119025,
+              "id": 229830603,
+              "aid": 117502990418126,
+              "cid": 43053483955,
+              "title": "黑暗领主VS受害者，但是茶啊二中音效",
+              "attribute": 0,
+              "arc": {
+                "aid": 117502990418126,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/e2e7e248e76b793e29a458f9eecd62fe907fedae.jpg",
+                "title": "黑暗领主VS受害者，但是茶啊二中音效",
+                "pubdate": 1792953585,
+                "ctime": 1792953585,
+                "desc": "",
+                "state": 0,
+                "duration": 200,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707051366680940,
+                  "name": "千峰碎",
+                  "face": "https://i2.hdslb.com/bfs/face/921a14f94e6d925cb36f9ac67773a4cfaf7e683c.jpg"
+                },
+                "stat": {
+                  "aid": 117502990418126,
+                  "view": 421,
+                  "danmaku": 3,
+                  "reply": 2,
+                  "fav": 8,
+                  "coin": 4,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 4,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 421
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 43053483955,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1792952013270",
+                "duration": 200,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1728,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1GKnQ6XEqB",
+              "pages": [
+                {
+                  "cid": 43053483955,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1792952013270",
+                  "duration": 200,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1728,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

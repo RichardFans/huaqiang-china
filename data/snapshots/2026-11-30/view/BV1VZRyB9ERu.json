@@ -1,0 +1,690 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1VZRyB9ERu",
+    "aid": 116522076932804,
+    "videos": 1,
+    "tid": 21,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i0.hdslb.com/bfs/archive/b1d3ee1aa58d42f13deec0ac80296ceec4481c97.jpg",
+    "title": "华强买瓜遇到了交警",
+    "pubdate": 1777986708,
+    "ctime": 1777986708,
+    "desc": "-内容为ai合成",
+    "desc_v2": [
+      {
+        "raw_text": "-内容为ai合成",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 57,
+    "mission_id": 4062378,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 198346865,
+      "name": "WQkyc大脑洞",
+      "face": "https://i2.hdslb.com/bfs/face/c0191c13e77894bd599f98f2283435818401d4ff.jpg"
+    },
+    "stat": {
+      "aid": 116522076932804,
+      "view": 18420,
+      "danmaku": 10,
+      "reply": 24,
+      "favorite": 124,
+      "coin": 2,
+      "share": 10,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 260,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "该内容疑似使用AI技术合成，请谨慎甄别",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 38157156395,
+    "dimension": {
+      "width": 3840,
+      "height": 2160,
+      "rotate": 0
+    },
+    "season_id": 8121607,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 38157156395,
+        "page": 1,
+        "from": "vupload",
+        "part": "studio_video_1777985802830.mp4",
+        "duration": 57,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 3840,
+          "height": 2160,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/_00003gx6m6d2sv03n29irsg7i3yb5ub_firsti.jpg",
+        "ctime": 1778140956,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 8121607,
+      "title": "华强买瓜合集",
+      "cover": "https://archive.biliimg.com/bfs/archive/b6e4a18fa898511023fcb2f716eddf38f9797e5f.jpg",
+      "mid": 198346865,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 8121607,
+        "view": 26511,
+        "danmaku": 18,
+        "reply": 42,
+        "fav": 191,
+        "coin": 11,
+        "share": 25,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 435,
+        "vt": 0,
+        "vv": 26511
+      },
+      "ep_count": 5,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 8121607,
+          "id": 9025123,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 8121607,
+              "section_id": 9025123,
+              "id": 195390701,
+              "aid": 116522076932804,
+              "cid": 38157156395,
+              "title": "华强买瓜遇到了交警",
+              "attribute": 0,
+              "arc": {
+                "aid": 116522076932804,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/b1d3ee1aa58d42f13deec0ac80296ceec4481c97.jpg",
+                "title": "华强买瓜遇到了交警",
+                "pubdate": 1777986708,
+                "ctime": 1777986708,
+                "desc": "",
+                "state": 0,
+                "duration": 57,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 198346865,
+                  "name": "WQkyc大脑洞",
+                  "face": "https://i2.hdslb.com/bfs/face/c0191c13e77894bd599f98f2283435818401d4ff.jpg"
+                },
+                "stat": {
+                  "aid": 116522076932804,
+                  "view": 18420,
+                  "danmaku": 10,
+                  "reply": 24,
+                  "fav": 124,
+                  "coin": 2,
+                  "share": 10,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 260,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 18420
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38157156395,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1777985802830.mp4",
+                "duration": 57,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 2160,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1VZRyB9ERu",
+              "pages": [
+                {
+                  "cid": 38157156395,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1777985802830.mp4",
+                  "duration": 57,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 2160,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8121607,
+              "section_id": 9025123,
+              "id": 195390762,
+              "aid": 116533367996571,
+              "cid": 38169610240,
+              "title": "宇智波·华强",
+              "attribute": 0,
+              "arc": {
+                "aid": 116533367996571,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/ed9af50fe15fb686baa5a5a02f18c6a0645aaacd.jpg",
+                "title": "宇智波·华强",
+                "pubdate": 1778158573,
+                "ctime": 1778158573,
+                "desc": "",
+                "state": 0,
+                "duration": 167,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 198346865,
+                  "name": "WQkyc大脑洞",
+                  "face": "https://i2.hdslb.com/bfs/face/c0191c13e77894bd599f98f2283435818401d4ff.jpg"
+                },
+                "stat": {
+                  "aid": 116533367996571,
+                  "view": 2728,
+                  "danmaku": 0,
+                  "reply": 0,
+                  "fav": 9,
+                  "coin": 2,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 22,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 2728
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38169610240,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1778157977134.mp4",
+                "duration": 167,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 1742,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1NQdPB8EBw",
+              "pages": [
+                {
+                  "cid": 38169610240,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1778157977134.mp4",
+                  "duration": 167,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 1742,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8121607,
+              "section_id": 9025123,
+              "id": 195390782,
+              "aid": 116544826836921,
+              "cid": 38217450782,
+              "title": "华强赌棋",
+              "attribute": 0,
+              "arc": {
+                "aid": 116544826836921,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/8f5928ab9516426a77325193d021ea8f1d815662.jpg",
+                "title": "华强赌棋",
+                "pubdate": 1778333247,
+                "ctime": 1778333247,
+                "desc": "",
+                "state": 0,
+                "duration": 105,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 198346865,
+                  "name": "WQkyc大脑洞",
+                  "face": "https://i2.hdslb.com/bfs/face/c0191c13e77894bd599f98f2283435818401d4ff.jpg"
+                },
+                "stat": {
+                  "aid": 116544826836921,
+                  "view": 1140,
+                  "danmaku": 1,
+                  "reply": 4,
+                  "fav": 12,
+                  "coin": 1,
+                  "share": 3,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 28,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1140
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38217450782,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1778332846648.mp4",
+                "duration": 105,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 1742,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1qxRXBmEiP",
+              "pages": [
+                {
+                  "cid": 38217450782,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1778332846648.mp4",
+                  "duration": 105,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 1742,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8121607,
+              "section_id": 9025123,
+              "id": 195390813,
+              "aid": 116555916509678,
+              "cid": 38263981272,
+              "title": "蜡瓜🍉小新",
+              "attribute": 0,
+              "arc": {
+                "aid": 116555916509678,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/f7dfe4ec786a103f54d0136038b16772c65ad3d8.jpg",
+                "title": "蜡瓜🍉小新",
+                "pubdate": 1778502469,
+                "ctime": 1778502469,
+                "desc": "",
+                "state": 0,
+                "duration": 52,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 198346865,
+                  "name": "WQkyc大脑洞",
+                  "face": "https://i2.hdslb.com/bfs/face/c0191c13e77894bd599f98f2283435818401d4ff.jpg"
+                },
+                "stat": {
+                  "aid": 116555916509678,
+                  "view": 3010,
+                  "danmaku": 7,
+                  "reply": 14,
+                  "fav": 39,
+                  "coin": 5,
+                  "share": 10,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 100,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 3010
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38263981272,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1778502061277.mp4",
+                "duration": 52,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3838,
+                  "height": 1744,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV19Y5b6VEQu",
+              "pages": [
+                {
+                  "cid": 38263981272,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1778502061277.mp4",
+                  "duration": 52,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3838,
+                    "height": 1744,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8121607,
+              "section_id": 9025123,
+              "id": 195571724,
+              "aid": 116578196652343,
+              "cid": 38354485361,
+              "title": "结婚买金遇到无良商贩",
+              "attribute": 2,
+              "arc": {
+                "aid": 116578196652343,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/9f435050d90396f1fe0fb97fb73c003deac0a453.jpg",
+                "title": "结婚买金遇到无良商贩",
+                "pubdate": 1778842434,
+                "ctime": 1778842434,
+                "desc": "",
+                "state": 0,
+                "duration": 137,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 198346865,
+                  "name": "WQkyc大脑洞",
+                  "face": "https://i2.hdslb.com/bfs/face/c0191c13e77894bd599f98f2283435818401d4ff.jpg"
+                },
+                "stat": {
+                  "aid": 116578196652343,
+                  "view": 1213,
+                  "danmaku": 0,
+                  "reply": 0,
+                  "fav": 7,
+                  "coin": 1,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 25,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1213
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38354485361,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1778841762559.mp4",
+                "duration": 137,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3838,
+                  "height": 1644,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1JQ5e6iEaw",
+              "pages": [
+                {
+                  "cid": 38354485361,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1778841762559.mp4",
+                  "duration": 137,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3838,
+                    "height": 1644,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}
