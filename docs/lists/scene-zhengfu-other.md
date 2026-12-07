@@ -9,6 +9,7 @@
 - [「误导向」感人短片《英雄》](https://www.bilibili.com/video/BV1Z64y1z7Ye) ｜ 唐大师の超鬼畜大冒险 ｜ 2021-07-19 ｜ 播放 4,640,148 ｜ 热门 ｜ 剧情剪辑
 - [华强买瓜，但过于学术](https://www.bilibili.com/video/BV1rAQqBqE6A) ｜ 一起座谈会 ｜ 2026-03-24 ｜ 播放 4,627,150 ｜ 热门 ｜ 剧情剪辑
 - [他说的全是我的词儿啊！！！](https://www.bilibili.com/video/BV149ocBsEH1) ｜ 怪盗剧场 ｜ 2026-04-20 ｜ 播放 4,622,359 ｜ 热门 ｜ 剧情剪辑
+- [N P D 表 演 型 人 格](https://www.bilibili.com/video/BV1fvdHBPE6q) ｜ 大聪明一羞 ｜ 2026-04-18 ｜ 播放 4,306,988 ｜ 热门 ｜ 鬼畜调教
 - [找 茬 专 家](https://www.bilibili.com/video/BV17h411W7QX) ｜ 天天买瓜 ｜ 2021-08-28 ｜ 播放 4,051,990 ｜ 热门 ｜ 剧情剪辑
 - [百万英镑买瓜（国语版）](https://www.bilibili.com/video/BV1TzRUBpEP1) ｜ 司马拆迁 ｜ 2026-05-09 ｜ 播放 3,791,039 ｜ 热门 ｜ 剧情剪辑
 - [二 战 导 火 索](https://www.bilibili.com/video/BV1EL4y1a7Gk) ｜ 快乐阿依 ｜ 2021-09-12 ｜ 播放 3,642,106 ｜ 热门 ｜ 鬼畜调教
@@ -33,9 +34,17 @@
 - [氪金买瓜](https://www.bilibili.com/video/BV1Fid2B6Eo6) ｜ 一起座谈会 ｜ 2026-04-21 ｜ 播放 2,131,668 ｜ 热门 ｜ 剧情剪辑
 - [【郝哥穿越】不要把瓜卖给他！](https://www.bilibili.com/video/BV1H9V86dEH6) ｜ 阿游Kidding ｜ 2026-05-29 ｜ 播放 2,100,105 ｜ 热门 ｜ 剧情剪辑
 - [买吸铁石](https://www.bilibili.com/video/BV1Dg411T7Q6) ｜ 虹十尃 ｜ 2021-07-18 ｜ 播放 2,018,223 ｜ 热门 ｜ 剧情剪辑
+- [华强买瓜但说的话都变成真的](https://www.bilibili.com/video/BV1nYRPBUE5M) ｜ 抽象工程 ｜ 2026-05-04 ｜ 播放 1,461,182 ｜ 热门 ｜ 剧情剪辑
 - [嘉 豪 买 瓜](https://www.bilibili.com/video/BV1zD5a6bEyT) ｜ 青时晚 ｜ 2026-05-15 ｜ 播放 1,157,112 ｜ 热门 ｜ 剧情剪辑
+- [当铜人千方百计想让你过关](https://www.bilibili.com/video/BV11jhV6oExG) ｜ LuminaSymph ｜ 2026-08-25 ｜ 播放 830,232 ｜ 新晋 ｜ 剧情剪辑
 - [点开之前没想到这么逆天](https://www.bilibili.com/video/BV16xWe6dEfU) ｜ 树深时见鹿dear ｜ 2026-11-13 ｜ 播放 754,456 ｜ 新晋 ｜ 剧情剪辑
+- [朕肘了你](https://www.bilibili.com/video/BV1LgTt6REA7) ｜ 神马的忧伤 ｜ 2026-07-03 ｜ 播放 475,997 ｜ 新晋 ｜ 剧情剪辑
+- [化 学 攻 击](https://www.bilibili.com/video/BV149bH6mECo) ｜ 不抽象的真菌零_Jack ｜ 2026-09-06 ｜ 播放 301,474 ｜ 新晋 ｜ 剧情剪辑
 - [那 个 傲 慢 的 郝 哥 想 弄 伤 华 强 的 鳞 片！](https://www.bilibili.com/video/BV1td8C6UEGj) ｜ Crazy-face ｜ 2026-08-22 ｜ 播放 283,383 ｜ 新晋 ｜ 鬼畜调教
 - [华强买瓜之咏叹调《萨日朗》 瓜之交响乐团经典曲目](https://www.bilibili.com/video/BV133Vb6vEx2) ｜ 虚拟凯特 ｜ 2026-05-29 ｜ 播放 215,456 ｜ 新晋 ｜ 剧情剪辑
+- [[音乐改编] 蒋王博士的复仇](https://www.bilibili.com/video/BV18t8b6rExH) ｜ FRAindrop ｜ 2026-08-23 ｜ 播放 211,895 ｜ 新晋 ｜ 剧情剪辑
+- [【新三国】朝天意爷捏一把](https://www.bilibili.com/video/BV1uY4H65E3o) ｜ 橙某 ｜ 2026-11-08 ｜ 播放 191,200 ｜ 新晋 ｜ 剧情剪辑
 - [“郝 门 的 世 界”](https://www.bilibili.com/video/BV1tYau6WE4k) ｜ 阿毛带你买橘子 ｜ 2026-10-01 ｜ 播放 156,288 ｜ 新晋 ｜ 鬼畜调教
+- [⚡征服有嘻瓜⚡这曲保好听吗？](https://www.bilibili.com/video/BV1ngjZ6zETc) ｜ 韩历飞羽666 ｜ 2026-06-24 ｜ 播放 136,832 ｜ 新晋 ｜ 剧情剪辑
+- [华强买瓜，但所有的东西都会自爆](https://www.bilibili.com/video/BV1iUu66NEbn) ｜ 威廉不败 ｜ 2026-08-12 ｜ 播放 121,822 ｜ 新晋 ｜ 剧情剪辑
 - [【能畜没】⚡️忘情牛肉面争夺战⚡️](https://www.bilibili.com/video/BV11W8C66EgF) ｜ -郊区图鉴- ｜ 2026-08-22 ｜ 播放 110,999 ｜ 新晋 ｜ 剧情剪辑

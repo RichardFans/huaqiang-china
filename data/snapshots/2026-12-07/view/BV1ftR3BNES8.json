@@ -1,0 +1,121 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1ftR3BNES8",
+    "aid": 116500199442370,
+    "videos": 1,
+    "tid": 216,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i0.hdslb.com/bfs/archive/8b7edd9785d2c826594cf6f41f462fd8bab57044.jpg",
+    "title": "外卖给我拿着！",
+    "pubdate": 1777687500,
+    "ctime": 1777652175,
+    "desc": "",
+    "desc_v2": null,
+    "state": 0,
+    "duration": 90,
+    "mission_id": 4062378,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 34305628,
+      "name": "伊洛Zero",
+      "face": "https://i1.hdslb.com/bfs/face/e22c59f88ae8df240aa365ad2bc677e96d819141.jpg"
+    },
+    "stat": {
+      "aid": 116500199442370,
+      "view": 500703,
+      "danmaku": 353,
+      "reply": 506,
+      "favorite": 3533,
+      "coin": 934,
+      "share": 959,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 11421,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "作者声明：该视频使用人工智能合成技术",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 38016845936,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 38016845936,
+        "page": 1,
+        "from": "vupload",
+        "part": "外卖给我拿着！",
+        "duration": 90,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/_00000v0jvonfoxvn62i75zsgixhft8b_firsti.jpg",
+        "ctime": 1777652175,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "is_season_display": false,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

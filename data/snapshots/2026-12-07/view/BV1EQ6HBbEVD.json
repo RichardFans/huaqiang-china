@@ -1,0 +1,683 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1EQ6HBbEVD",
+    "aid": 115991245817168,
+    "videos": 1,
+    "tid": 24,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i1.hdslb.com/bfs/archive/a2cca0f73d7564d81da8a2090de5a046a0fd95e3.jpg",
+    "title": "主 播 买 瓜",
+    "pubdate": 1769886044,
+    "ctime": 1769886044,
+    "desc": "",
+    "desc_v2": null,
+    "state": 0,
+    "duration": 360,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 1,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 1763806124,
+      "name": "住口别再吃了",
+      "face": "https://i2.hdslb.com/bfs/face/6ad37b4c0b090d5f9079bc70e49cfe8c3552a4a8.jpg"
+    },
+    "stat": {
+      "aid": 115991245817168,
+      "view": 241108,
+      "danmaku": 740,
+      "reply": 355,
+      "favorite": 3075,
+      "coin": 1739,
+      "share": 648,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 10600,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "作者声明：该视频使用人工智能合成技术",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 35739797290,
+    "dimension": {
+      "width": 2560,
+      "height": 1440,
+      "rotate": 0
+    },
+    "season_id": 7236968,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 35739797290,
+        "page": 1,
+        "from": "vupload",
+        "part": "主 播 买 瓜",
+        "duration": 360,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 2560,
+          "height": 1440,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/_00000a1dsg116nl2y2rxwahlu78962b_firsti.jpg",
+        "ctime": 1769886044,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 7236968,
+      "title": "我的鬼畜之路",
+      "cover": "https://archive.biliimg.com/bfs/archive/50e1f6625b7d7793e7612c27b4ba5f8cd81eb086.jpg",
+      "mid": 1763806124,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 7236968,
+        "view": 441893,
+        "danmaku": 1718,
+        "reply": 829,
+        "fav": 5335,
+        "coin": 2865,
+        "share": 1059,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 18072,
+        "vt": 0,
+        "vv": 441893
+      },
+      "ep_count": 5,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 7236968,
+          "id": 7986960,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 7236968,
+              "section_id": 7986960,
+              "id": 173632121,
+              "aid": 115991245817168,
+              "cid": 35739797290,
+              "title": "主 播 买 瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 115991245817168,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/a2cca0f73d7564d81da8a2090de5a046a0fd95e3.jpg",
+                "title": "主 播 买 瓜",
+                "pubdate": 1769886044,
+                "ctime": 1769886044,
+                "desc": "",
+                "state": 0,
+                "duration": 360,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1763806124,
+                  "name": "住口别再吃了",
+                  "face": "https://i2.hdslb.com/bfs/face/6ad37b4c0b090d5f9079bc70e49cfe8c3552a4a8.jpg"
+                },
+                "stat": {
+                  "aid": 115991245817168,
+                  "view": 241108,
+                  "danmaku": 740,
+                  "reply": 355,
+                  "fav": 3075,
+                  "coin": 1739,
+                  "share": 648,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 10600,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 241108
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 35739797290,
+                "page": 1,
+                "from": "vupload",
+                "part": "主 播 买 瓜",
+                "duration": 360,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2560,
+                  "height": 1440,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1EQ6HBbEVD",
+              "pages": [
+                {
+                  "cid": 35739797290,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "主 播 买 瓜",
+                  "duration": 360,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2560,
+                    "height": 1440,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7236968,
+              "section_id": 7986960,
+              "id": 173827422,
+              "aid": 115996195030155,
+              "cid": 35790916152,
+              "title": "返 乡 买 瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 115996195030155,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/fe8afd70a1ebc203e349625f3fafa50925008db6.jpg",
+                "title": "返 乡 买 瓜",
+                "pubdate": 1769961627,
+                "ctime": 1769961627,
+                "desc": "",
+                "state": 0,
+                "duration": 192,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1763806124,
+                  "name": "住口别再吃了",
+                  "face": "https://i2.hdslb.com/bfs/face/6ad37b4c0b090d5f9079bc70e49cfe8c3552a4a8.jpg"
+                },
+                "stat": {
+                  "aid": 115996195030155,
+                  "view": 46327,
+                  "danmaku": 232,
+                  "reply": 118,
+                  "fav": 404,
+                  "coin": 125,
+                  "share": 68,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1520,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 46327
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 35790916152,
+                "page": 1,
+                "from": "vupload",
+                "part": "2月1日(13)",
+                "duration": 192,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2560,
+                  "height": 1440,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1NU6tBREES",
+              "pages": [
+                {
+                  "cid": 35790916152,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "2月1日(13)",
+                  "duration": 192,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2560,
+                    "height": 1440,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7236968,
+              "section_id": 7986960,
+              "id": 172018082,
+              "aid": 115946584801403,
+              "cid": 35574255506,
+              "title": "华 强 出 道",
+              "attribute": 0,
+              "arc": {
+                "aid": 115946584801403,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/a2c874eb60f74f4551cdde46a3c786fb9646d1f4.jpg",
+                "title": "华 强 出 道",
+                "pubdate": 1769204612,
+                "ctime": 1769204612,
+                "desc": "",
+                "state": 0,
+                "duration": 135,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1763806124,
+                  "name": "住口别再吃了",
+                  "face": "https://i2.hdslb.com/bfs/face/6ad37b4c0b090d5f9079bc70e49cfe8c3552a4a8.jpg"
+                },
+                "stat": {
+                  "aid": 115946584801403,
+                  "view": 11041,
+                  "danmaku": 8,
+                  "reply": 18,
+                  "fav": 65,
+                  "coin": 28,
+                  "share": 5,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 238,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 11041
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 35574255506,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但男团出道MV",
+                "duration": 135,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2552,
+                  "height": 1440,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1JFz3B8EmY",
+              "pages": [
+                {
+                  "cid": 35574255506,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但男团出道MV",
+                  "duration": 135,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2552,
+                    "height": 1440,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7236968,
+              "section_id": 7986960,
+              "id": 171769466,
+              "aid": 115938917615514,
+              "cid": 35547253725,
+              "title": "内 娱 顶 流",
+              "attribute": 0,
+              "arc": {
+                "aid": 115938917615514,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/a44f720c3dff844d5aa333f2c4bb9854b22aaa57.jpg",
+                "title": "内 娱 顶 流",
+                "pubdate": 1769087681,
+                "ctime": 1769087681,
+                "desc": "",
+                "state": 0,
+                "duration": 239,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1763806124,
+                  "name": "住口别再吃了",
+                  "face": "https://i2.hdslb.com/bfs/face/6ad37b4c0b090d5f9079bc70e49cfe8c3552a4a8.jpg"
+                },
+                "stat": {
+                  "aid": 115938917615514,
+                  "view": 24662,
+                  "danmaku": 108,
+                  "reply": 93,
+                  "fav": 327,
+                  "coin": 127,
+                  "share": 54,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1254,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 24662
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 35547253725,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜但内娱“顶流”版",
+                "duration": 239,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 2160,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1ZHBfBdEti",
+              "pages": [
+                {
+                  "cid": 35547253725,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜但内娱“顶流”版",
+                  "duration": 239,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 2160,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7236968,
+              "section_id": 7986960,
+              "id": 176904775,
+              "aid": 116079158365386,
+              "cid": 36100049882,
+              "title": "⚡️大 城 市 买 瓜⚡️",
+              "attribute": 0,
+              "arc": {
+                "aid": 116079158365386,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/f32395ad5fca9acf49ba9f7a20b17214b0b51c54.jpg",
+                "title": "⚡️大 城 市 买 瓜⚡️",
+                "pubdate": 1771227650,
+                "ctime": 1771227650,
+                "desc": "",
+                "state": 0,
+                "duration": 796,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1763806124,
+                  "name": "住口别再吃了",
+                  "face": "https://i2.hdslb.com/bfs/face/6ad37b4c0b090d5f9079bc70e49cfe8c3552a4a8.jpg"
+                },
+                "stat": {
+                  "aid": 116079158365386,
+                  "view": 118755,
+                  "danmaku": 630,
+                  "reply": 245,
+                  "fav": 1464,
+                  "coin": 846,
+                  "share": 284,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 4460,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 118755
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 36100049882,
+                "page": 1,
+                "from": "vupload",
+                "part": "⚡️大 城 市 买 瓜⚡️",
+                "duration": 796,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2560,
+                  "height": 1440,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1RGZMBbEfJ",
+              "pages": [
+                {
+                  "cid": 36100049882,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "⚡️大 城 市 买 瓜⚡️",
+                  "duration": 796,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2560,
+                    "height": 1440,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

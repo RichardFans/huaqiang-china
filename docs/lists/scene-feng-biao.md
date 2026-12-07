@@ -7,5 +7,10 @@
 - [奥德修斯，跟我牛来拼你有这个实力吗？！](https://www.bilibili.com/video/BV1ZE8H6eE5W) ｜ 阿游Kidding ｜ 2026-08-19 ｜ 播放 2,629,964 ｜ 热门 ｜ 剧情剪辑
 - [爷料定不中用](https://www.bilibili.com/video/BV1d6421c7uT) ｜ 关节拉伤 ｜ 2024-03-18 ｜ 播放 1,121,610 ｜ 热门 ｜ 剧情剪辑
 - [听说你这段时间一直在找我！](https://www.bilibili.com/video/BV1rxbAzPEWy) ｜ GK影视Cut ｜ 2025-08-10 ｜ 播放 1,085,646 ｜ 热门 ｜ 剧情剪辑
+- [这鹅腿你自己吞进去啊！](https://www.bilibili.com/video/BV1ffE66fEK2) ｜ 伊介书生 ｜ 2026-06-11 ｜ 播放 822,083 ｜ 新晋 ｜ 剧情剪辑
+- [「一场为期三年的严打」1996全国第二次严打！重拳出击一锅端（严打期间侦破的世纪大案）](https://www.bilibili.com/video/BV1nkt26MEjL) ｜ 能打胜仗-作风优良 ｜ 2026-09-06 ｜ 播放 629,594 ｜ 新晋 ｜ 剧情剪辑
+- [历史中存在武器代差的战役](https://www.bilibili.com/video/BV1bV1MzvEpJ) ｜ 杂史漫谈 ｜ 2026-11-29 ｜ 播放 506,094 ｜ 新晋 ｜ 剧情剪辑
 - [各位郝哥 节目叫《非常骚扰》](https://www.bilibili.com/video/BV1VWGJ6kEKo) ｜ 韩历飞羽666 ｜ 2026-05-24 ｜ 播放 301,174 ｜ 新晋 ｜ 剧情剪辑
 - [葫芦恶霸【AI MV大赛】](https://www.bilibili.com/video/BV1QHYP6JEmh) ｜ Raymondsese ｜ 2026-10-01 ｜ 播放 282,082 ｜ 新晋 ｜ AI其他
+- [电视剧《征服》主要人物结局](https://www.bilibili.com/video/BV15Zjg6wEq2) ｜ 脸红学长 ｜ 2026-06-16 ｜ 播放 170,738 ｜ 新晋 ｜ 剧情剪辑
+- [华强买瓜，整治烂梗小鬼](https://www.bilibili.com/video/BV1dCj461Eet) ｜ 小鸟游呆毛 ｜ 2026-06-21 ｜ 播放 160,556 ｜ 新晋 ｜ 剧情剪辑

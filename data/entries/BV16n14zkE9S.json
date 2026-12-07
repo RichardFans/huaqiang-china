@@ -1,0 +1,51 @@
+{
+  "bvid": "BV16n14zkE9S",
+  "aid": 117687707501703,
+  "title": "【大明嘻哈王朝1566】钱从哪来",
+  "owner": {
+    "mid": 2735222,
+    "name": "非桥段"
+  },
+  "pubdate": "2026-11-27T09:35:38Z",
+  "duration_s": 246,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "song-laohu-banquet"
+  ],
+  "scene_evidence": "仅检索词『宋老虎』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 265,485 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i1.hdslb.com/bfs/archive/771b3b959223b8f6bb2d723c7d12579201d47ce7.jpg",
+  "cover_evidence": "mined: api-view@2026-12-07",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "宋老虎",
+    "order": "click",
+    "captured_at": "2026-12-07T02:26:59.816202Z"
+  },
+  "first_seen": "2026-12-07T02:26:59.816202Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T02:26:59.816202Z",
+      "endpoint": "api-view",
+      "view": 265485,
+      "like": 25226,
+      "coin": 15510,
+      "favorite": 9318,
+      "share": 1906,
+      "danmaku": 453,
+      "reply": 1540
+    }
+  ],
+  "notes": ""
+}

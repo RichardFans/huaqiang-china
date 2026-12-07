@@ -1,0 +1,126 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV13mnb6xEqN",
+    "aid": 117488863938906,
+    "videos": 1,
+    "tid": 242,
+    "tid_v2": 2077,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 3,
+    "pic": "http://i1.hdslb.com/bfs/archive/e2d73901629a64627dfb0eab5c5d47bc6f791143.jpg",
+    "title": "有一个僵前来买瓜",
+    "pubdate": 1792737922,
+    "ctime": 1792737922,
+    "desc": "斗蛐蛐看多了肯定会腻吧，那就整点儿抽象放松一下",
+    "desc_v2": [
+      {
+        "raw_text": "斗蛐蛐看多了肯定会腻吧，那就整点儿抽象放松一下",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 124,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 414116207,
+      "name": "滑稽乃生命之源",
+      "face": "https://i2.hdslb.com/bfs/face/302af9dafa6f603f3859ad01e2160545502525b4.jpg"
+    },
+    "stat": {
+      "aid": 117488863938906,
+      "view": 11967,
+      "danmaku": 10,
+      "reply": 9,
+      "favorite": 128,
+      "coin": 45,
+      "share": 7,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 392,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 42978117882,
+    "dimension": {
+      "width": 1280,
+      "height": 720,
+      "rotate": 0
+    },
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 42978117882,
+        "page": 1,
+        "from": "vupload",
+        "part": "有一个僵前来买瓜",
+        "duration": 124,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1280,
+          "height": 720,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/_00002xtnr0tionp5v2j3h1gs2mirmtb_firsti.jpg",
+        "ctime": 1792737922,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "is_season_display": false,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

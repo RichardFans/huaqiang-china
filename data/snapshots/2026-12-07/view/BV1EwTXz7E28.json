@@ -1,0 +1,479 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1EwTXz7E28",
+    "aid": 114647575299556,
+    "videos": 1,
+    "tid": 21,
+    "tid_v2": 2059,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i2.hdslb.com/bfs/archive/59fc8c6f6e68c8cbaf52e31c1ab387753bb5eb29.jpg",
+    "title": "CAPF[画质不详，遇强则强；画质越糊，实力越强]",
+    "pubdate": 1749383784,
+    "ctime": 1749383784,
+    "desc": "-",
+    "desc_v2": [
+      {
+        "raw_text": "-",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 164,
+    "mission_id": 4034775,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 1,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 3546830574980059,
+      "name": "あわてんこねの盘铃鼬",
+      "face": "https://i1.hdslb.com/bfs/face/c8d6d134c8c10a206a73b1f6941d5dbf17505c79.jpg"
+    },
+    "stat": {
+      "aid": 114647575299556,
+      "view": 72402,
+      "danmaku": 196,
+      "reply": 136,
+      "favorite": 2912,
+      "coin": 281,
+      "share": 89,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 4157,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 30460543630,
+    "dimension": {
+      "width": 1878,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 5688947,
+    "premiere": null,
+    "teenage_mode": 0,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 30460543630,
+        "page": 1,
+        "from": "vupload",
+        "part": "studio_video_1749383182739.mp4",
+        "duration": 164,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1878,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/n250612sa3aio1auqxt48e3smlvledbu_firsti.jpg",
+        "ctime": 1749746548
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 5688947,
+      "title": "CAPF. (PAP)",
+      "cover": "https://archive.biliimg.com/bfs/archive/9537ee423cb23cad6217d5e04cf26f7ff57fe320.jpg",
+      "mid": 3546830574980059,
+      "intro": "老一辈武德充沛的武警官兵/混剪",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 5688947,
+        "view": 88796,
+        "danmaku": 218,
+        "reply": 191,
+        "fav": 3613,
+        "coin": 349,
+        "share": 112,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 5240,
+        "vt": 0,
+        "vv": 88796
+      },
+      "ep_count": 3,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 5688947,
+          "id": 6311235,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 5688947,
+              "section_id": 6311235,
+              "id": 131011063,
+              "aid": 114647575299556,
+              "cid": 30460543630,
+              "title": "CAPF[画质不详，遇强则强；画质越糊，实力越强]",
+              "attribute": 0,
+              "arc": {
+                "aid": 114647575299556,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/59fc8c6f6e68c8cbaf52e31c1ab387753bb5eb29.jpg",
+                "title": "CAPF[画质不详，遇强则强；画质越糊，实力越强]",
+                "pubdate": 1749383784,
+                "ctime": 1749383784,
+                "desc": "",
+                "state": 0,
+                "duration": 164,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3546830574980059,
+                  "name": "あわてんこねの盘铃鼬",
+                  "face": "https://i1.hdslb.com/bfs/face/c8d6d134c8c10a206a73b1f6941d5dbf17505c79.jpg"
+                },
+                "stat": {
+                  "aid": 114647575299556,
+                  "view": 72402,
+                  "danmaku": 196,
+                  "reply": 136,
+                  "fav": 2912,
+                  "coin": 281,
+                  "share": 89,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 4157,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 72402
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 30460543630,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1749383182739.mp4",
+                "duration": 164,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1878,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1EwTXz7E28",
+              "pages": [
+                {
+                  "cid": 30460543630,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1749383182739.mp4",
+                  "duration": 164,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1878,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 5688947,
+              "section_id": 6311235,
+              "id": 131011120,
+              "aid": 114721411825880,
+              "cid": 30629759972,
+              "title": "CAPF [二档][画质不详，遇强则强；画质越糊，实力越强]",
+              "attribute": 0,
+              "arc": {
+                "aid": 114721411825880,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/eaea81fa76b10507990e268e8a09a73dfa5efffb.jpg",
+                "title": "CAPF [二档][画质不详，遇强则强；画质越糊，实力越强]",
+                "pubdate": 1750510893,
+                "ctime": 1750510893,
+                "desc": "",
+                "state": 0,
+                "duration": 178,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3546830574980059,
+                  "name": "あわてんこねの盘铃鼬",
+                  "face": "https://i1.hdslb.com/bfs/face/c8d6d134c8c10a206a73b1f6941d5dbf17505c79.jpg"
+                },
+                "stat": {
+                  "aid": 114721411825880,
+                  "view": 5982,
+                  "danmaku": 18,
+                  "reply": 23,
+                  "fav": 270,
+                  "coin": 27,
+                  "share": 9,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 404,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 5982
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 30629759972,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1750509847161.mp4",
+                "duration": 178,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1eCN1zEEak",
+              "pages": [
+                {
+                  "cid": 30629759972,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1750509847161.mp4",
+                  "duration": 178,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 5688947,
+              "section_id": 6311235,
+              "id": 154358725,
+              "aid": 115433269364075,
+              "cid": 33377616135,
+              "title": "『最 後 攻 勢：掃黑除惡，抓捕犯罪嫌疑人刘华强』",
+              "attribute": 2,
+              "arc": {
+                "aid": 115433269364075,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/4181b4cab961e96b5b07eec4221a534954b96974.jpg",
+                "title": "『最 後 攻 勢：掃黑除惡，抓捕犯罪嫌疑人刘华强』",
+                "pubdate": 1761372166,
+                "ctime": 1761372166,
+                "desc": "",
+                "state": 0,
+                "duration": 64,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3546830574980059,
+                  "name": "あわてんこねの盘铃鼬",
+                  "face": "https://i1.hdslb.com/bfs/face/c8d6d134c8c10a206a73b1f6941d5dbf17505c79.jpg"
+                },
+                "stat": {
+                  "aid": 115433269364075,
+                  "view": 10413,
+                  "danmaku": 4,
+                  "reply": 32,
+                  "fav": 431,
+                  "coin": 41,
+                  "share": 14,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 679,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 10413
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 33377616135,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1761371733069.mp4",
+                "duration": 64,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV155sRzoEDK",
+              "pages": [
+                {
+                  "cid": 33377616135,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1761371733069.mp4",
+                  "duration": 64,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1DuLD6AEVW",
+  "aid": 116763903662862,
+  "title": "《华强买瓜，但是郝哥先找的茬》",
+  "owner": {
+    "mid": 3493142735096660,
+    "name": "糯米DOT"
+  },
+  "pubdate": "2026-06-17T05:57:12Z",
+  "duration_s": 112,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "标题显式命中桥段词（maigua）；检索词『华强买瓜』补全",
+  "scene_status": "confirmed",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 100,149 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i0.hdslb.com/bfs/archive/1f826e194a3df9a8e6a03dbda988a387e2944070.jpg",
+  "cover_evidence": "mined: api-view@2026-12-07",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "华强买瓜",
+    "order": "click",
+    "captured_at": "2026-12-07T02:26:59.816202Z"
+  },
+  "first_seen": "2026-12-07T02:26:59.816202Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T02:26:59.816202Z",
+      "endpoint": "api-view",
+      "view": 100149,
+      "like": 3598,
+      "coin": 163,
+      "favorite": 1072,
+      "share": 242,
+      "danmaku": 150,
+      "reply": 128
+    }
+  ],
+  "notes": ""
+}

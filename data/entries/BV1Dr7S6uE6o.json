@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1Dr7S6uE6o",
+  "aid": 116701223979586,
+  "title": "找 不 了 茬 2.0",
+  "owner": {
+    "mid": 3546755912173945,
+    "name": "魈宝好美啊"
+  },
+  "pubdate": "2026-06-06T04:17:30Z",
+  "duration_s": 143,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "仅检索词『刘华强』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "guichu",
+  "form_status": "auto",
+  "form_evidence": "空格标题（鬼畜区命名文化特征，启发式，待复核）",
+  "tier": "hot",
+  "tier_basis": "播放 3,411,782 ≥ 100万（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i2.hdslb.com/bfs/archive/567bf35c2af8afec7324e54a7ba2c12402d25b37.jpg",
+  "cover_evidence": "mined: api-view@2026-12-07",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "刘华强",
+    "order": "click",
+    "captured_at": "2026-12-07T02:26:59.816202Z"
+  },
+  "first_seen": "2026-12-07T02:26:59.816202Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T02:26:59.816202Z",
+      "endpoint": "api-view",
+      "view": 3411782,
+      "like": 211117,
+      "coin": 10198,
+      "favorite": 30527,
+      "share": 9530,
+      "danmaku": 2497,
+      "reply": 2193
+    }
+  ],
+  "notes": ""
+}

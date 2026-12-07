@@ -1,0 +1,51 @@
+{
+  "bvid": "BV149bH6mECo",
+  "aid": 117223196858024,
+  "title": "化 学 攻 击",
+  "owner": {
+    "mid": 1142084989,
+    "name": "不抽象的真菌零_Jack"
+  },
+  "pubdate": "2026-09-06T08:43:36Z",
+  "duration_s": 100,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "zhengfu-other"
+  ],
+  "scene_evidence": "仅检索词『征服 鬼畜』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 301,474 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i1.hdslb.com/bfs/archive/e3a811d61042d38d08f5ed25f01fb76f871cd44c.jpg",
+  "cover_evidence": "mined: api-view@2026-12-07",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "征服 鬼畜",
+    "order": "click",
+    "captured_at": "2026-12-07T02:26:59.816202Z"
+  },
+  "first_seen": "2026-12-07T02:26:59.816202Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T02:26:59.816202Z",
+      "endpoint": "api-view",
+      "view": 301474,
+      "like": 12555,
+      "coin": 246,
+      "favorite": 3992,
+      "share": 338,
+      "danmaku": 279,
+      "reply": 250
+    }
+  ],
+  "notes": ""
+}

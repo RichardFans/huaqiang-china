@@ -1,0 +1,585 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1AmdnBTEHe",
+    "aid": 116424131483676,
+    "videos": 1,
+    "tid": 216,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i2.hdslb.com/bfs/archive/7a2b4e2c54e26349770b4b3ecbcaad8eea6ecdd1.jpg",
+    "title": "华强买瓜，但名人名言",
+    "pubdate": 1776491306,
+    "ctime": 1776491307,
+    "desc": "华强买瓜，但用名人名言！",
+    "desc_v2": [
+      {
+        "raw_text": "华强买瓜，但用名人名言！",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 132,
+    "mission_id": 4062378,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 1,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 2928472,
+      "name": "临渊客Abyss",
+      "face": "https://i1.hdslb.com/bfs/face/dfb6da97c2380f6d81311eaadc6adefa3ad397dd.jpg"
+    },
+    "stat": {
+      "aid": 116424131483676,
+      "view": 122853,
+      "danmaku": 158,
+      "reply": 126,
+      "favorite": 1736,
+      "coin": 272,
+      "share": 232,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 4758,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "作者声明：该视频使用人工智能合成技术",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 37602528619,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 7927520,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 37602528619,
+        "page": 1,
+        "from": "vupload",
+        "part": "华强买瓜，但名人名言",
+        "duration": 132,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i0.hdslb.com/bfs/storyff/_000012i7m99f3fdf91yk7h92byqu7db_firsti.jpg",
+        "ctime": 1776491307,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 7927520,
+      "title": "华强买瓜二创宇宙",
+      "cover": "https://archive.biliimg.com/bfs/archive/c9c1ac0279611e015a93c8b1477944e9b2da3215.jpg",
+      "mid": 2928472,
+      "intro": "华强买瓜二创合集",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 7927520,
+        "view": 843148,
+        "danmaku": 2235,
+        "reply": 1239,
+        "fav": 12418,
+        "coin": 4761,
+        "share": 3015,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 35340,
+        "vt": 0,
+        "vv": 843148
+      },
+      "ep_count": 4,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 7927520,
+          "id": 8807235,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 7927520,
+              "section_id": 8807235,
+              "id": 189751135,
+              "aid": 116424131483676,
+              "cid": 37602528619,
+              "title": "华强买瓜，但名人名言",
+              "attribute": 0,
+              "arc": {
+                "aid": 116424131483676,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/7a2b4e2c54e26349770b4b3ecbcaad8eea6ecdd1.jpg",
+                "title": "华强买瓜，但名人名言",
+                "pubdate": 1776491306,
+                "ctime": 1776491306,
+                "desc": "",
+                "state": 0,
+                "duration": 132,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 2928472,
+                  "name": "临渊客Abyss",
+                  "face": "https://i1.hdslb.com/bfs/face/dfb6da97c2380f6d81311eaadc6adefa3ad397dd.jpg"
+                },
+                "stat": {
+                  "aid": 116424131483676,
+                  "view": 122853,
+                  "danmaku": 158,
+                  "reply": 126,
+                  "fav": 1736,
+                  "coin": 272,
+                  "share": 232,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 4758,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 122853
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37602528619,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但名人名言",
+                "duration": 132,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1AmdnBTEHe",
+              "pages": [
+                {
+                  "cid": 37602528619,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但名人名言",
+                  "duration": 132,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7927520,
+              "section_id": 8807235,
+              "id": 189751136,
+              "aid": 116413175961807,
+              "cid": 37547740493,
+              "title": "华强买瓜，但讲道理",
+              "attribute": 0,
+              "arc": {
+                "aid": 116413175961807,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/4f3294c469b1eed99314515cfb52f346429409c9.jpg",
+                "title": "华强买瓜，但讲道理",
+                "pubdate": 1776324325,
+                "ctime": 1776324325,
+                "desc": "",
+                "state": 0,
+                "duration": 301,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 2928472,
+                  "name": "临渊客Abyss",
+                  "face": "https://i1.hdslb.com/bfs/face/dfb6da97c2380f6d81311eaadc6adefa3ad397dd.jpg"
+                },
+                "stat": {
+                  "aid": 116413175961807,
+                  "view": 553771,
+                  "danmaku": 1774,
+                  "reply": 973,
+                  "fav": 9076,
+                  "coin": 4108,
+                  "share": 2614,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 25674,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 553771
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37547740493,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但讲道理",
+                "duration": 301,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1MddhBrE3p",
+              "pages": [
+                {
+                  "cid": 37547740493,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但讲道理",
+                  "duration": 301,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7927520,
+              "section_id": 8807235,
+              "id": 190839875,
+              "aid": 116452971517390,
+              "cid": 37746902353,
+              "title": "买瓜前传",
+              "attribute": 0,
+              "arc": {
+                "aid": 116452971517390,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/ce8f69d1fc016283511d2a5fe59d5b247e964a4d.jpg",
+                "title": "买瓜前传",
+                "pubdate": 1776931599,
+                "ctime": 1776931599,
+                "desc": "",
+                "state": 0,
+                "duration": 274,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 2928472,
+                  "name": "临渊客Abyss",
+                  "face": "https://i1.hdslb.com/bfs/face/dfb6da97c2380f6d81311eaadc6adefa3ad397dd.jpg"
+                },
+                "stat": {
+                  "aid": 116452971517390,
+                  "view": 142443,
+                  "danmaku": 260,
+                  "reply": 109,
+                  "fav": 1385,
+                  "coin": 341,
+                  "share": 146,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 4406,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 142443
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37746902353,
+                "page": 1,
+                "from": "vupload",
+                "part": "买瓜前传",
+                "duration": 274,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1PooYBkELT",
+              "pages": [
+                {
+                  "cid": 37746902353,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "买瓜前传",
+                  "duration": 274,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7927520,
+              "section_id": 8807235,
+              "id": 195918281,
+              "aid": 116587524853896,
+              "cid": 38391317625,
+              "title": "有一个秤人前来买瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 116587524853896,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/53ab4b672489a893311de0392884a78b66060bfc.jpg",
+                "title": "有一个秤人前来买瓜",
+                "pubdate": 1778984630,
+                "ctime": 1778984630,
+                "desc": "",
+                "state": 0,
+                "duration": 204,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 2928472,
+                  "name": "临渊客Abyss",
+                  "face": "https://i1.hdslb.com/bfs/face/dfb6da97c2380f6d81311eaadc6adefa3ad397dd.jpg"
+                },
+                "stat": {
+                  "aid": 116587524853896,
+                  "view": 24082,
+                  "danmaku": 43,
+                  "reply": 31,
+                  "fav": 221,
+                  "coin": 40,
+                  "share": 23,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 503,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 24082
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38391317625,
+                "page": 1,
+                "from": "vupload",
+                "part": "有一个秤人前来买瓜",
+                "duration": 204,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1SQLj6iETB",
+              "pages": [
+                {
+                  "cid": 38391317625,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "有一个秤人前来买瓜",
+                  "duration": 204,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}
