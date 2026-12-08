@@ -30,6 +30,14 @@ jobs:
           python -m zfq.validate
         env:
           PYTHONPATH: tools
+      - name: cross-check 门禁评估（须在 cpr 之前：cpr 提交后会把工作区切回基线）
+        run: |
+          if jq -e 'map(select(.result == "mismatch")) | length > 0' reports/cross-check.json 2>/dev/null; then
+            echo "CC_MISMATCH=1" >> "$GITHUB_ENV"
+            echo "::notice::cross-check 存在 mismatch，本次数据留人工核对"
+          else
+            echo "CC_MISMATCH=0" >> "$GITHUB_ENV"
+          fi
       - name: 记录日期
         run: echo "TODAY=$(date -u +%F)" >> "$GITHUB_ENV"
       - name: 开 PR（数据变化时）
@@ -50,16 +58,12 @@ jobs:
           branch: auto/track
           labels: data, automated
       - name: 自动合并（无 mismatch 时）
-        if: steps.cpr.outputs.pull-request-number
+        if: steps.cpr.outputs.pull-request-number && env.CC_MISMATCH == '0'
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
         run: |
           pr="${{ steps.cpr.outputs.pull-request-number }}"
-          if jq -e 'map(select(.result == "mismatch")) | length > 0' reports/cross-check.json 2>/dev/null; then
-            echo "::notice::cross-check 存在 mismatch，PR #$pr 留人工核对，不自动合并"
-            exit 0
-          fi
           # 新建 PR 的 mergeable 状态是异步计算的，短暂重试
           for i in 1 2 3 4 5; do
             state=$(gh pr view "$pr" --json state -q .state)
@@ -71,5 +75,8 @@ jobs:
             # GITHUB_TOKEN 的推送不触发 push 事件（防递归），显式派发部署
             gh api "repos/${{ github.repository }}/dispatches" -f event_type=site-deploy
           fi
+      - name: mismatch 留人工（通知）
+        if: steps.cpr.outputs.pull-request-number && env.CC_MISMATCH == '1'
+        run: echo "::notice::cross-check 有 mismatch，不自动合并，请人工核对：${{ steps.cpr.outputs.pull-request-url }}"
       - name: 结果
         run: echo "${{ steps.cpr.outputs.pull-request-url || '无变化，未开 PR' }}"
