@@ -39,14 +39,37 @@ jobs:
           commit-message: "track: 每日数据刷新（自动）"
           title: "track: 数据快照刷新 ${{ env.TODAY }}"
           body: |
-            自动跟踪 PR（每日 20:30 UTC）。
+            自动跟踪 PR（每日 20:30 UTC），validate 已在本工作流内通过。
 
             - 刷新条目计数快照（同日幂等替换）
             - 双面交叉验证 8 条（reports/cross-check.json）
             - 涨幅榜与视图/订阅源重建
 
-            合并前请扫一眼 cross-check 是否有 mismatch、validate 是否 PASS。
+            自动合并策略：cross-check 无 mismatch 即自动合并；
+            出现 mismatch 时留人工核对（双面取数不一致需人眼判断哪面可信）。
           branch: auto/track
           labels: data, automated
+      - name: 自动合并（无 mismatch 时）
+        if: steps.cpr.outputs.pull-request-number
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          pr="${{ steps.cpr.outputs.pull-request-number }}"
+          if jq -e 'map(select(.result == "mismatch")) | length > 0' reports/cross-check.json 2>/dev/null; then
+            echo "::notice::cross-check 存在 mismatch，PR #$pr 留人工核对，不自动合并"
+            exit 0
+          fi
+          # 新建 PR 的 mergeable 状态是异步计算的，短暂重试
+          for i in 1 2 3 4 5; do
+            state=$(gh pr view "$pr" --json state -q .state)
+            [ "$state" != "OPEN" ] && { echo "PR #$pr 状态 $state，不再尝试合并"; break; }
+            gh pr merge "$pr" --squash --delete-branch && break
+            sleep 10
+          done
+          if [ "$(gh pr view "$pr" --json state -q .state 2>/dev/null)" = "MERGED" ]; then
+            # GITHUB_TOKEN 的推送不触发 push 事件（防递归），显式派发部署
+            gh api "repos/${{ github.repository }}/dispatches" -f event_type=site-deploy
+          fi
       - name: 结果
         run: echo "${{ steps.cpr.outputs.pull-request-url || '无变化，未开 PR' }}"

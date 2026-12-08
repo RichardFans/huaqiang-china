@@ -124,6 +124,16 @@ def cross_check(client: PoliteClient, entries: list[Entry], n: int) -> list[dict
     return results
 
 
+def fmt_cnt(v: int | None) -> str:
+    """计数列格式化：整数千分位，None → —。
+
+    2026-12-08 事故：`f"{x if x is not None else '—':,}"` 在 x=None 时对 str 用
+    `:,` 格式抛 ValueError（Cannot specify ',' with 's'），项目满 7 天当天
+    （growth_7d 有值、growth_30d 仍 None）必然触发，连续压塌每日 track 八天。
+    """
+    return f"{v:,}" if v is not None else "—"
+
+
 def compute_deltas(entries: list[Entry], now: datetime) -> list[dict]:
     """近 7/30 天播放增量（对照最近一次 ≥N 天前的快照）。"""
     out = []
@@ -211,15 +221,10 @@ def main(argv: list[str] | None = None) -> int:
         "|---|---|---|---|---|---|---|",
     ]
     for i, r in enumerate(deltas[:20], 1):
-        g7 = r.get("growth_7d")
-        g30 = r.get("growth_30d")
+        link = f"[{r['title'][:40]}]({config.URL_VIDEO_PAGE.format(bvid=r['bvid'])})"
         lines.append(
-            f"| {i} | {r['view']:,} | {g7 if g7 is not None else '—':,} "
-            f"| {g30 if g30 is not None else '—':,} | {r['tier']} | {r['form']} "
-            f"| [{r['title'][:40]}]({config.URL_VIDEO_PAGE.format(bvid=r['bvid'])}) |"
-            if g7 is not None else
-            f"| {i} | {r['view']:,} | — | — | {r['tier']} | {r['form']} "
-            f"| [{r['title'][:40]}]({config.URL_VIDEO_PAGE.format(bvid=r['bvid'])}) |")
+            f"| {i} | {r['view']:,} | {fmt_cnt(r.get('growth_7d'))} "
+            f"| {fmt_cnt(r.get('growth_30d'))} | {r['tier']} | {r['form']} | {link} |")
     cc_dir = config.REPORTS_DIR
     cc_dir.mkdir(parents=True, exist_ok=True)
     (cc_dir / "tracking-report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")

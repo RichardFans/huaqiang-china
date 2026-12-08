@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
   pull_request:
+  # track/discover 自动合并后由 GITHUB_TOKEN 派发（其推送不触发 push 事件）
+  repository_dispatch:
+    types: [site-deploy]
 
 concurrency:
   group: ci-${{ github.ref }}
@@ -48,7 +51,7 @@ jobs:
   deploy-pages:
     name: 部署站点（GitHub Pages）
     needs: [data-gate, site-build]
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -82,7 +85,7 @@ jobs:
   deploy-smoke:
     name: 部署后冒烟（样式、脚本、关键页面）
     needs: [data-gate, site-build, deploy-pages]
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     steps:
       # 2026-11-24 教训：站点曾“在线但整页无样式”，HTML 与 CSS 都是 200。

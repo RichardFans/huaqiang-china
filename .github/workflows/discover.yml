@@ -33,6 +33,7 @@ jobs:
       - name: 记录日期
         run: echo "TODAY=$(date -u +%F)" >> "$GITHUB_ENV"
       - name: 开 PR（有新收录时）
+        id: cpr
         uses: peter-evans/create-pull-request@v7
         with:
           commit-message: "discover: 每周发现扫描（自动）"
@@ -40,7 +41,26 @@ jobs:
           body: |
             每周发现扫描（click 序首页 × 词表主组）。
 
-            新条目一律 `review=pending`（ADR-0006）——合并即视为过「量门槛」，
-            **不**视为人工确认；请在 PR 里抽查新条目的 scene 归属是否成立。
+            新条目一律 `review=pending`（ADR-0006）——合并只过「量门槛」，
+            **不**产生人工确认；条目在站点上带「⚠ 待复核」徽标直至人工评审。
+            请在合并后用 `zfq.review` 或 issue 评审抽查 scene 归属。
           branch: auto/discover
           labels: data, curation, automated
+      - name: 自动合并（ADR-0006 门禁在 review 状态而非合并动作）
+        if: steps.cpr.outputs.pull-request-number
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          pr="${{ steps.cpr.outputs.pull-request-number }}"
+          for i in 1 2 3 4 5; do
+            state=$(gh pr view "$pr" --json state -q .state)
+            [ "$state" != "OPEN" ] && { echo "PR #$pr 状态 $state，不再尝试合并"; break; }
+            gh pr merge "$pr" --squash --delete-branch && break
+            sleep 10
+          done
+          if [ "$(gh pr view "$pr" --json state -q .state 2>/dev/null)" = "MERGED" ]; then
+            gh api "repos/${{ github.repository }}/dispatches" -f event_type=site-deploy
+          fi
+      - name: 结果
+        run: echo "${{ steps.cpr.outputs.pull-request-url || '无新收录，未开 PR' }}"

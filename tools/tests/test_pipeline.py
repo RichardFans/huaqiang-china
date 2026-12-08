@@ -385,3 +385,12 @@ def test_site_chart_palette_in_sync():
         for hexv in pair:
             assert hexv.lower() in css.lower(), f"站点样式缺少形态色 {hexv}"
     assert set(G.SCENE_COLOR) == {"maigua", "song-laohu-banquet", "feng-biao"}
+
+
+def test_fmt_cnt_none_and_int():
+    """2026-12-08 回归：涨幅列 None 时曾用 '—' 套 :, 千分位格式压塌每日 track。"""
+    from zfq.track import fmt_cnt
+
+    assert fmt_cnt(None) == "—"
+    assert fmt_cnt(0) == "0"
+    assert fmt_cnt(1234567) == "1,234,567"
