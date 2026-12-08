@@ -1,0 +1,375 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1Zc4i6aENu",
+    "aid": 117567951804168,
+    "videos": 1,
+    "tid": 216,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i1.hdslb.com/bfs/archive/0f9f75bbdec27395eb2abd90eb4fad295a71377e.jpg",
+    "title": "【熊畜没】补档：刘华强没有活了",
+    "pubdate": 1793944743,
+    "ctime": 1793944585,
+    "desc": "以前的视频补档",
+    "desc_v2": [
+      {
+        "raw_text": "以前的视频补档",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 561,
+    "mission_id": 4071424,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 157568158,
+      "name": "哇哇叫的青蛙",
+      "face": "https://i1.hdslb.com/bfs/face/0dd3f07825947509addee9adf0d4cf1a14c24f73.jpg"
+    },
+    "stat": {
+      "aid": 117567951804168,
+      "view": 2447,
+      "danmaku": 5,
+      "reply": 6,
+      "favorite": 78,
+      "coin": 14,
+      "share": 3,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 96,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "含虚构演绎内容",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 43373168768,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 1652776,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 43373168768,
+        "page": 1,
+        "from": "vupload",
+        "part": "1793944377901",
+        "duration": 561,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/_00003qzs5xnm53afz2n6i9mliaj103b_firsti.jpg",
+        "ctime": 1793944585,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 1652776,
+      "title": "熊畜没之鬼畜大冒险",
+      "cover": "https://archive.biliimg.com/bfs/archive/5ca143b6e82b6e976daf7bd4a011790c8f4a79db.jpg",
+      "mid": 157568158,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 1652776,
+        "view": 16911,
+        "danmaku": 145,
+        "reply": 21,
+        "fav": 305,
+        "coin": 46,
+        "share": 30,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 398,
+        "vt": 0,
+        "vv": 16911
+      },
+      "ep_count": 2,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 1652776,
+          "id": 1898211,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 1652776,
+              "section_id": 1898211,
+              "id": 225148111,
+              "aid": 117359595493594,
+              "cid": 42339272130,
+              "title": "中国熊能飞",
+              "attribute": 0,
+              "arc": {
+                "aid": 117359595493594,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/80895d7b7c1b13f90451873475afc83c27f51e56.jpg",
+                "title": "中国熊能飞",
+                "pubdate": 1790765597,
+                "ctime": 1790765597,
+                "desc": "",
+                "state": 0,
+                "duration": 269,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 157568158,
+                  "name": "哇哇叫的青蛙",
+                  "face": "https://i1.hdslb.com/bfs/face/0dd3f07825947509addee9adf0d4cf1a14c24f73.jpg"
+                },
+                "stat": {
+                  "aid": 117359595493594,
+                  "view": 14465,
+                  "danmaku": 140,
+                  "reply": 15,
+                  "fav": 227,
+                  "coin": 32,
+                  "share": 27,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 302,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 14465
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 42339272130,
+                "page": 1,
+                "from": "vupload",
+                "part": "中国熊能飞",
+                "duration": 269,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1FRao6yEqD",
+              "pages": [
+                {
+                  "cid": 42339272130,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "中国熊能飞",
+                  "duration": 269,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 1652776,
+              "section_id": 1898211,
+              "id": 232009468,
+              "aid": 117567951804168,
+              "cid": 43373168768,
+              "title": "【熊畜没】补档：刘华强没有活了",
+              "attribute": 0,
+              "arc": {
+                "aid": 117567951804168,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/0f9f75bbdec27395eb2abd90eb4fad295a71377e.jpg",
+                "title": "【熊畜没】补档：刘华强没有活了",
+                "pubdate": 1793944743,
+                "ctime": 1793944743,
+                "desc": "",
+                "state": 0,
+                "duration": 561,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 157568158,
+                  "name": "哇哇叫的青蛙",
+                  "face": "https://i1.hdslb.com/bfs/face/0dd3f07825947509addee9adf0d4cf1a14c24f73.jpg"
+                },
+                "stat": {
+                  "aid": 117567951804168,
+                  "view": 2447,
+                  "danmaku": 5,
+                  "reply": 6,
+                  "fav": 78,
+                  "coin": 14,
+                  "share": 3,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 96,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 2447
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 43373168768,
+                "page": 1,
+                "from": "vupload",
+                "part": "1793944377901",
+                "duration": 561,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1Zc4i6aENu",
+              "pages": [
+                {
+                  "cid": 43373168768,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "1793944377901",
+                  "duration": 561,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

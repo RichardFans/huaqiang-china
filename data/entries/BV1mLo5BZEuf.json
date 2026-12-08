@@ -1,0 +1,62 @@
+{
+  "bvid": "BV1mLo5BZEuf",
+  "aid": 116458994668720,
+  "title": "琼瑶剧  郝烟卖瓜",
+  "owner": {
+    "mid": 5432766,
+    "name": "神威-狗剩"
+  },
+  "pubdate": "2026-04-24T09:37:20Z",
+  "duration_s": 188,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "标题显式命中桥段词（maigua）；检索词『华强买瓜』补全",
+  "scene_status": "confirmed",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "hot",
+  "tier_basis": "播放 2,685,907 ≥ 100万（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i1.hdslb.com/bfs/archive/38f160d63d224418bbb2822b69ff5dd29a7a9d7e.jpg",
+  "cover_evidence": "mined: api-view@2026-12-07",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "华强买瓜",
+    "order": "click",
+    "captured_at": "2026-12-07T02:26:59.816202Z"
+  },
+  "first_seen": "2026-12-07T02:26:59.816202Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T02:26:59.816202Z",
+      "endpoint": "api-view",
+      "view": 2685907,
+      "like": 87548,
+      "coin": 17040,
+      "favorite": 24897,
+      "share": 15125,
+      "danmaku": 5276,
+      "reply": 4306
+    },
+    {
+      "captured_at": "2026-12-08T03:59:31.929196Z",
+      "endpoint": "api-view",
+      "view": 2686223,
+      "like": 87549,
+      "coin": 17040,
+      "favorite": 24901,
+      "share": 15126,
+      "danmaku": 5276,
+      "reply": 4306
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,62 @@
+{
+  "bvid": "BV1kQam6RE4E",
+  "aid": 117369896764665,
+  "title": "华强买瓜，但不知道在伤感什么",
+  "owner": {
+    "mid": 1655611600,
+    "name": "东少Explorer"
+  },
+  "pubdate": "2026-10-02T06:32:53Z",
+  "duration_s": 176,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "标题显式命中桥段词（maigua）；检索词『华强买瓜』补全",
+  "scene_status": "confirmed",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 164,147 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i2.hdslb.com/bfs/archive/f07bc48a203db8f99db2cae44500f154055354df.jpg",
+  "cover_evidence": "mined: api-view@2026-12-07",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "华强买瓜",
+    "order": "click",
+    "captured_at": "2026-12-07T02:26:59.816202Z"
+  },
+  "first_seen": "2026-12-07T02:26:59.816202Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T02:26:59.816202Z",
+      "endpoint": "api-view",
+      "view": 164147,
+      "like": 8226,
+      "coin": 779,
+      "favorite": 3068,
+      "share": 965,
+      "danmaku": 483,
+      "reply": 397
+    },
+    {
+      "captured_at": "2026-12-08T03:59:31.929196Z",
+      "endpoint": "api-view",
+      "view": 164807,
+      "like": 8255,
+      "coin": 780,
+      "favorite": 3078,
+      "share": 969,
+      "danmaku": 483,
+      "reply": 403
+    }
+  ],
+  "notes": ""
+}

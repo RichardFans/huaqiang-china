@@ -1,0 +1,3943 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1GRreYbECt",
+    "aid": 113793531121988,
+    "videos": 1,
+    "tid": 183,
+    "tid_v2": 2060,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i2.hdslb.com/bfs/archive/da024577935003cd7905477ff2d00f357e6fe305.jpg",
+    "title": "白小超 纯享版",
+    "pubdate": 1736352189,
+    "ctime": 1736351556,
+    "desc": "-",
+    "desc_v2": [
+      {
+        "raw_text": "-",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 263,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 1,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 14690285,
+      "name": "建设-堡垒时代",
+      "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+    },
+    "stat": {
+      "aid": 113793531121988,
+      "view": 17429,
+      "danmaku": 161,
+      "reply": 101,
+      "favorite": 95,
+      "coin": 19,
+      "share": 26,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 144,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 27768260008,
+    "dimension": {
+      "width": 3840,
+      "height": 1728,
+      "rotate": 0
+    },
+    "season_id": 4351445,
+    "premiere": null,
+    "teenage_mode": 0,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 27768260008,
+        "page": 1,
+        "from": "vupload",
+        "part": "studio_video_1736351313434",
+        "duration": 263,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 3840,
+          "height": 1728,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/n250108sa3acku7446czef2f3abrsltg_firsti.jpg",
+        "ctime": 1736351556
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 4351445,
+      "title": "《石家庄往事》",
+      "cover": "https://s1.hdslb.com/bfs/templar/york-static/viedeo_material_default.png",
+      "mid": 14690285,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 4351445,
+        "view": 353726,
+        "danmaku": 1979,
+        "reply": 629,
+        "fav": 660,
+        "coin": 211,
+        "share": 139,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 2209,
+        "vt": 0,
+        "vv": 353726
+      },
+      "ep_count": 36,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 4351445,
+          "id": 4841972,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 98054222,
+              "aid": 113665302860476,
+              "cid": 27381139890,
+              "title": "买瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 113665302860476,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/622191abd6756a3a1e5fbca1b15806dc5e229583.jpg",
+                "title": "买瓜",
+                "pubdate": 1734395171,
+                "ctime": 1734395171,
+                "desc": "",
+                "state": 0,
+                "duration": 268,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113665302860476,
+                  "view": 2435,
+                  "danmaku": 11,
+                  "reply": 1,
+                  "fav": 8,
+                  "coin": 2,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 11,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 2435
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27381139890,
+                "page": 1,
+                "from": "vupload",
+                "part": "买瓜",
+                "duration": 268,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1EfkjYdEzA",
+              "pages": [
+                {
+                  "cid": 27381139890,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "买瓜",
+                  "duration": 268,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 98054223,
+              "aid": 113665202197209,
+              "cid": 27381007872,
+              "title": "送水",
+              "attribute": 0,
+              "arc": {
+                "aid": 113665202197209,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/ebc7813af3fe10d02cf125b8cdceb768ffecbf63.jpg",
+                "title": "送水",
+                "pubdate": 1734393732,
+                "ctime": 1734393732,
+                "desc": "",
+                "state": 0,
+                "duration": 352,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113665202197209,
+                  "view": 6243,
+                  "danmaku": 107,
+                  "reply": 4,
+                  "fav": 13,
+                  "coin": 2,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 36,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 6243
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27381007872,
+                "page": 1,
+                "from": "vupload",
+                "part": "送水",
+                "duration": 352,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1epk5YkEXM",
+              "pages": [
+                {
+                  "cid": 27381007872,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "送水",
+                  "duration": 352,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 98054224,
+              "aid": 113665202198074,
+              "cid": 27381006885,
+              "title": "一边去",
+              "attribute": 0,
+              "arc": {
+                "aid": 113665202198074,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/8b5965ff86b555ccec3f9d125b230e1fbd98a778.jpg",
+                "title": "一边去",
+                "pubdate": 1734393541,
+                "ctime": 1734393541,
+                "desc": "",
+                "state": 0,
+                "duration": 384,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113665202198074,
+                  "view": 6383,
+                  "danmaku": 86,
+                  "reply": 2,
+                  "fav": 12,
+                  "coin": 4,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 22,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 6383
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27381006885,
+                "page": 1,
+                "from": "vupload",
+                "part": "一边去",
+                "duration": 384,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1epk5YkEBJ",
+              "pages": [
+                {
+                  "cid": 27381006885,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "一边去",
+                  "duration": 384,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 98054225,
+              "aid": 113665135088929,
+              "cid": 27380940868,
+              "title": "跃平一支烟",
+              "attribute": 0,
+              "arc": {
+                "aid": 113665135088929,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/f89a744c99df3a00a3b97016bf3ad9986d06dd43.jpg",
+                "title": "跃平一支烟",
+                "pubdate": 1734392498,
+                "ctime": 1734392498,
+                "desc": "",
+                "state": 0,
+                "duration": 203,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113665135088929,
+                  "view": 15840,
+                  "danmaku": 118,
+                  "reply": 42,
+                  "fav": 27,
+                  "coin": 9,
+                  "share": 3,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 102,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 15840
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27380940868,
+                "page": 1,
+                "from": "vupload",
+                "part": "跃平一支烟",
+                "duration": 203,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1hbk5YBErC",
+              "pages": [
+                {
+                  "cid": 27380940868,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "跃平一支烟",
+                  "duration": 203,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 98054226,
+              "aid": 113665084756566,
+              "cid": 27380876515,
+              "title": "我数三下",
+              "attribute": 0,
+              "arc": {
+                "aid": 113665084756566,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/c0f4a7c4fceeff75828ec6eb16380705f89c5b06.jpg",
+                "title": "我数三下",
+                "pubdate": 1734391828,
+                "ctime": 1734391828,
+                "desc": "",
+                "state": 0,
+                "duration": 570,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113665084756566,
+                  "view": 3701,
+                  "danmaku": 19,
+                  "reply": 1,
+                  "fav": 3,
+                  "coin": 4,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 12,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 3701
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27380876515,
+                "page": 1,
+                "from": "vupload",
+                "part": "我数三下",
+                "duration": 570,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1ruk5YHEpx",
+              "pages": [
+                {
+                  "cid": 27380876515,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "我数三下",
+                  "duration": 570,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 98054229,
+              "aid": 113656897478070,
+              "cid": 27357938139,
+              "title": "我周国权",
+              "attribute": 0,
+              "arc": {
+                "aid": 113656897478070,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/8acdf9b62e1394b081c5f8759973ad6f9186cb16.jpg",
+                "title": "我周国权",
+                "pubdate": 1734267012,
+                "ctime": 1734267012,
+                "desc": "",
+                "state": 0,
+                "duration": 263,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113656897478070,
+                  "view": 48037,
+                  "danmaku": 151,
+                  "reply": 99,
+                  "fav": 66,
+                  "coin": 10,
+                  "share": 14,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 458,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 48037
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27357938139,
+                "page": 1,
+                "from": "vupload",
+                "part": "我周国权",
+                "duration": 263,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2560,
+                  "height": 1440,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1BeBFYPE2W",
+              "pages": [
+                {
+                  "cid": 27357938139,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "我周国权",
+                  "duration": 263,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2560,
+                    "height": 1440,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 98054230,
+              "aid": 113656763260617,
+              "cid": 27357414664,
+              "title": "老周有人找",
+              "attribute": 0,
+              "arc": {
+                "aid": 113656763260617,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/b295f91fa909af9a3bd727782d29668614999870.jpg",
+                "title": "老周有人找",
+                "pubdate": 1734264839,
+                "ctime": 1734264839,
+                "desc": "",
+                "state": 0,
+                "duration": 163,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113656763260617,
+                  "view": 2036,
+                  "danmaku": 37,
+                  "reply": 6,
+                  "fav": 3,
+                  "coin": 2,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 11,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 2036
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27357414664,
+                "page": 1,
+                "from": "vupload",
+                "part": "老周有人找",
+                "duration": 163,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2560,
+                  "height": 1440,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1yHBFYGEeb",
+              "pages": [
+                {
+                  "cid": 27357414664,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "老周有人找",
+                  "duration": 163,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2560,
+                    "height": 1440,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 98667103,
+              "aid": 113678741477053,
+              "cid": 27420067763,
+              "title": "何老六",
+              "attribute": 0,
+              "arc": {
+                "aid": 113678741477053,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/ab3284f066f711de748036689eb7082048076d98.jpg",
+                "title": "何老六",
+                "pubdate": 1734600228,
+                "ctime": 1734600228,
+                "desc": "",
+                "state": 0,
+                "duration": 97,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113678741477053,
+                  "view": 7505,
+                  "danmaku": 110,
+                  "reply": 21,
+                  "fav": 12,
+                  "coin": 9,
+                  "share": 3,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 53,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 7505
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27420067763,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-19-17-04-07-370",
+                "duration": 97,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1VikuYbEpz",
+              "pages": [
+                {
+                  "cid": 27420067763,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-19-17-04-07-370",
+                  "duration": 97,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 98902166,
+              "aid": 113679362166904,
+              "cid": 27422558203,
+              "title": "周国权 精简版",
+              "attribute": 0,
+              "arc": {
+                "aid": 113679362166904,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/5ec62866fdf3928fa208afb47abe5d37a1a0c7f9.jpg",
+                "title": "周国权 精简版",
+                "pubdate": 1734609545,
+                "ctime": 1734609545,
+                "desc": "",
+                "state": 0,
+                "duration": 104,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113679362166904,
+                  "view": 5551,
+                  "danmaku": 61,
+                  "reply": 5,
+                  "fav": 17,
+                  "coin": 5,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 35,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 5551
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27422558203,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-19-16-41-26-764",
+                "duration": 104,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1SqkzYuERf",
+              "pages": [
+                {
+                  "cid": 27422558203,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-19-16-41-26-764",
+                  "duration": 104,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 98902167,
+              "aid": 113679345390359,
+              "cid": 27422492547,
+              "title": "封标家访",
+              "attribute": 0,
+              "arc": {
+                "aid": 113679345390359,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/d108c22070a682587d4a7f52873dd0f4b31ef310.jpg",
+                "title": "封标家访",
+                "pubdate": 1734609210,
+                "ctime": 1734609210,
+                "desc": "",
+                "state": 0,
+                "duration": 42,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113679345390359,
+                  "view": 1460,
+                  "danmaku": 14,
+                  "reply": 0,
+                  "fav": 2,
+                  "coin": 3,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 11,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1460
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27422492547,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-19-16-56-41-964",
+                "duration": 42,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1XakzYkEE9",
+              "pages": [
+                {
+                  "cid": 27422492547,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-19-16-56-41-964",
+                  "duration": 42,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 98920487,
+              "aid": 113685703955431,
+              "cid": 27443203757,
+              "title": "你以为你是谁呀",
+              "attribute": 0,
+              "arc": {
+                "aid": 113685703955431,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/3615d9a34af0b35d57eb2dd0535420e47d9a8e8c.jpg",
+                "title": "你以为你是谁呀",
+                "pubdate": 1734706617,
+                "ctime": 1734706617,
+                "desc": "",
+                "state": 0,
+                "duration": 31,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113685703955431,
+                  "view": 25167,
+                  "danmaku": 134,
+                  "reply": 81,
+                  "fav": 30,
+                  "coin": 6,
+                  "share": 56,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 199,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 25167
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27443203757,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-20-22-51-59-796",
+                "duration": 31,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1LPkSYkEWw",
+              "pages": [
+                {
+                  "cid": 27443203757,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-20-22-51-59-796",
+                  "duration": 31,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 98920489,
+              "aid": 113685670401712,
+              "cid": 27443007127,
+              "title": "老虎骑兵",
+              "attribute": 0,
+              "arc": {
+                "aid": 113685670401712,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/b7fb81e2040901a13b8b96aa2987dde1e0083e04.jpg",
+                "title": "老虎骑兵",
+                "pubdate": 1734705914,
+                "ctime": 1734705914,
+                "desc": "",
+                "state": 0,
+                "duration": 62,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113685670401712,
+                  "view": 10151,
+                  "danmaku": 66,
+                  "reply": 10,
+                  "fav": 4,
+                  "coin": 4,
+                  "share": 6,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 37,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 10151
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27443007127,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1734705728951",
+                "duration": 62,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1gVkSYiEkD",
+              "pages": [
+                {
+                  "cid": 27443007127,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1734705728951",
+                  "duration": 62,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 98920490,
+              "aid": 113685653624054,
+              "cid": 27443003972,
+              "title": "华强去游戏厅",
+              "attribute": 0,
+              "arc": {
+                "aid": 113685653624054,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/2c85bd8057784b525555fd7adb152bf20cb3427e.jpg",
+                "title": "华强去游戏厅",
+                "pubdate": 1734705736,
+                "ctime": 1734705736,
+                "desc": "",
+                "state": 0,
+                "duration": 54,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113685653624054,
+                  "view": 7591,
+                  "danmaku": 105,
+                  "reply": 14,
+                  "fav": 5,
+                  "coin": 4,
+                  "share": 4,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 69,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 7591
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27443003972,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-20-22-30-44-473",
+                "duration": 54,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1GukSYuErR",
+              "pages": [
+                {
+                  "cid": 27443003972,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-20-22-30-44-473",
+                  "duration": 54,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 98920491,
+              "aid": 113685603295175,
+              "cid": 27442679144,
+              "title": "征服 混剪1",
+              "attribute": 0,
+              "arc": {
+                "aid": 113685603295175,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/deeba9184bfc5477d67d371269b41dfe1da5f7f5.jpg",
+                "title": "征服 混剪1",
+                "pubdate": 1734705317,
+                "ctime": 1734705317,
+                "desc": "",
+                "state": 0,
+                "duration": 520,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113685603295175,
+                  "view": 8927,
+                  "danmaku": 37,
+                  "reply": 4,
+                  "fav": 12,
+                  "coin": 6,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 28,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 8927
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27442679144,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1734704704708",
+                "duration": 520,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV18tk2YbECn",
+              "pages": [
+                {
+                  "cid": 27442679144,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1734704704708",
+                  "duration": 520,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 98920492,
+              "aid": 113685502694654,
+              "cid": 27442218172,
+              "title": "驾驶能手白小超",
+              "attribute": 0,
+              "arc": {
+                "aid": 113685502694654,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/b75fb9bf76bff5b4f4ae5689d6500a24eb5bc096.jpg",
+                "title": "驾驶能手白小超",
+                "pubdate": 1734703693,
+                "ctime": 1734703693,
+                "desc": "",
+                "state": 0,
+                "duration": 197,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113685502694654,
+                  "view": 2930,
+                  "danmaku": 49,
+                  "reply": 2,
+                  "fav": 4,
+                  "coin": 4,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 20,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 2930
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27442218172,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1734703223491",
+                "duration": 197,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1Shk2Y4Eu3",
+              "pages": [
+                {
+                  "cid": 27442218172,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1734703223491",
+                  "duration": 197,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99293697,
+              "aid": 113696407820027,
+              "cid": 27475640760,
+              "title": "桥北",
+              "attribute": 0,
+              "arc": {
+                "aid": 113696407820027,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/af21d64e37babe0a59a1eb584618575f0aeef816.jpg",
+                "title": "桥北",
+                "pubdate": 1734869904,
+                "ctime": 1734869904,
+                "desc": "",
+                "state": 0,
+                "duration": 66,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113696407820027,
+                  "view": 928,
+                  "danmaku": 1,
+                  "reply": 0,
+                  "fav": 0,
+                  "coin": 2,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 8,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 928
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27475640760,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-22-20-13-41-306",
+                "duration": 66,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1LvCKYxEA5",
+              "pages": [
+                {
+                  "cid": 27475640760,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-22-20-13-41-306",
+                  "duration": 66,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99295444,
+              "aid": 113696458216985,
+              "cid": 27475772816,
+              "title": "【建设_重型机械学院】更新啦，赶紧来围观吧！",
+              "attribute": 0,
+              "arc": {
+                "aid": 113696458216985,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/43d440636fe5aa09d93e535cc9381685f1bef709.jpg",
+                "title": "【建设_重型机械学院】更新啦，赶紧来围观吧！",
+                "pubdate": 1734870379,
+                "ctime": 1734870379,
+                "desc": "",
+                "state": 0,
+                "duration": 79,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113696458216985,
+                  "view": 1350,
+                  "danmaku": 0,
+                  "reply": 5,
+                  "fav": 7,
+                  "coin": 2,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 20,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1350
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27475772816,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-22-20-22-16-687",
+                "duration": 79,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV16sCKYAEiY",
+              "pages": [
+                {
+                  "cid": 27475772816,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-22-20-22-16-687",
+                  "duration": 79,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99296079,
+              "aid": 113696441372947,
+              "cid": 27475707246,
+              "title": "大海",
+              "attribute": 0,
+              "arc": {
+                "aid": 113696441372947,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/8e972704ff4f13de0e03d9b0beb19b25acc8ef5f.jpg",
+                "title": "大海",
+                "pubdate": 1734870125,
+                "ctime": 1734870125,
+                "desc": "",
+                "state": 0,
+                "duration": 58,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113696441372947,
+                  "view": 2792,
+                  "danmaku": 34,
+                  "reply": 10,
+                  "fav": 2,
+                  "coin": 2,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 17,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 2792
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27475707246,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-22-20-18-41-220",
+                "duration": 58,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1JxCKYaEBE",
+              "pages": [
+                {
+                  "cid": 27475707246,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-22-20-18-41-220",
+                  "duration": 58,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99296081,
+              "aid": 113696391042718,
+              "cid": 27475512093,
+              "title": "抓捕和反抓捕1",
+              "attribute": 0,
+              "arc": {
+                "aid": 113696391042718,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/b8623e35f6e291cf76174bd47d201563bb11912f.jpg",
+                "title": "抓捕和反抓捕1",
+                "pubdate": 1734869482,
+                "ctime": 1734869482,
+                "desc": "",
+                "state": 0,
+                "duration": 58,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113696391042718,
+                  "view": 915,
+                  "danmaku": 0,
+                  "reply": 0,
+                  "fav": 0,
+                  "coin": 2,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 7,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 915
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27475512093,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-22-20-06-23-896",
+                "duration": 58,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV178CKYfEGD",
+              "pages": [
+                {
+                  "cid": 27475512093,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-22-20-06-23-896",
+                  "duration": 58,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99296085,
+              "aid": 113696323999176,
+              "cid": 27475249978,
+              "title": "宋老虎",
+              "attribute": 0,
+              "arc": {
+                "aid": 113696323999176,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/4aac1c82e28db33442d5dceac5009bdfffd0f489.jpg",
+                "title": "宋老虎",
+                "pubdate": 1734868441,
+                "ctime": 1734868441,
+                "desc": "",
+                "state": 0,
+                "duration": 19,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113696323999176,
+                  "view": 1550,
+                  "danmaku": 9,
+                  "reply": 0,
+                  "fav": 0,
+                  "coin": 2,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 7,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1550
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27475249978,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-22-19-51-50-870",
+                "duration": 19,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1BekiYyEiu",
+              "pages": [
+                {
+                  "cid": 27475249978,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-22-19-51-50-870",
+                  "duration": 19,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99542220,
+              "aid": 113702682497128,
+              "cid": 27495042174,
+              "title": "小姨李丽",
+              "attribute": 0,
+              "arc": {
+                "aid": 113702682497128,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/83113866939597416e7b4226a8e595c401ad4665.jpg",
+                "title": "小姨李丽",
+                "pubdate": 1734965424,
+                "ctime": 1734965424,
+                "desc": "",
+                "state": 0,
+                "duration": 71,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113702682497128,
+                  "view": 3021,
+                  "danmaku": 0,
+                  "reply": 0,
+                  "fav": 8,
+                  "coin": 3,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 14,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 3021
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27495042174,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-23-20-04-17-328",
+                "duration": 71,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1UrCVYeEvt",
+              "pages": [
+                {
+                  "cid": 27495042174,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-23-20-04-17-328",
+                  "duration": 71,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99542222,
+              "aid": 113702615388174,
+              "cid": 27494714294,
+              "title": "汪素娟",
+              "attribute": 0,
+              "arc": {
+                "aid": 113702615388174,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/e55f490243421c86d95dfa9c574c76ec5a44caed.jpg",
+                "title": "汪素娟",
+                "pubdate": 1734964297,
+                "ctime": 1734964297,
+                "desc": "",
+                "state": 0,
+                "duration": 45,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113702615388174,
+                  "view": 993,
+                  "danmaku": 0,
+                  "reply": 0,
+                  "fav": 3,
+                  "coin": 4,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 8,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 993
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27494714294,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-23-19-55-34-52",
+                "duration": 45,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1ZpCVY2EGR",
+              "pages": [
+                {
+                  "cid": 27494714294,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-23-19-55-34-52",
+                  "duration": 45,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99542225,
+              "aid": 113701994632061,
+              "cid": 27492026234,
+              "title": "封标比刘华强高明之处",
+              "attribute": 0,
+              "arc": {
+                "aid": 113701994632061,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/c3bf7459846ef5b34a42a2248271ea5102e7082f.jpg",
+                "title": "封标比刘华强高明之处",
+                "pubdate": 1734954939,
+                "ctime": 1734954939,
+                "desc": "",
+                "state": 0,
+                "duration": 43,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113701994632061,
+                  "view": 25210,
+                  "danmaku": 116,
+                  "reply": 71,
+                  "fav": 55,
+                  "coin": 9,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 220,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 25210
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27492026234,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-23-19-53-08-892",
+                "duration": 43,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1LDC5Y7E8F",
+              "pages": [
+                {
+                  "cid": 27492026234,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-23-19-53-08-892",
+                  "duration": 43,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99542227,
+              "aid": 113702598611905,
+              "cid": 27494712919,
+              "title": "棋逢对手",
+              "attribute": 0,
+              "arc": {
+                "aid": 113702598611905,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/e2020417720d7e8a50d38c7cc72c742113fceb45.jpg",
+                "title": "棋逢对手",
+                "pubdate": 1734964271,
+                "ctime": 1734964271,
+                "desc": "",
+                "state": 0,
+                "duration": 88,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113702598611905,
+                  "view": 8229,
+                  "danmaku": 0,
+                  "reply": 3,
+                  "fav": 4,
+                  "coin": 6,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 20,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 8229
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27494712919,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-23-20-06-27-653",
+                "duration": 88,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV19hCVY3Emz",
+              "pages": [
+                {
+                  "cid": 27494712919,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-23-20-06-27-653",
+                  "duration": 88,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99542229,
+              "aid": 113701977920253,
+              "cid": 27491962640,
+              "title": "刘华强李丽",
+              "attribute": 0,
+              "arc": {
+                "aid": 113701977920253,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/8342ab9a05de42d87fdcb8c517ec7b1d3916590b.jpg",
+                "title": "刘华强李丽",
+                "pubdate": 1734954828,
+                "ctime": 1734954828,
+                "desc": "",
+                "state": 0,
+                "duration": 41,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113701977920253,
+                  "view": 3637,
+                  "danmaku": 0,
+                  "reply": 2,
+                  "fav": 2,
+                  "coin": 2,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 30,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 3637
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27491962640,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-23-19-43-01-963",
+                "duration": 41,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1vQC5Y2EMz",
+              "pages": [
+                {
+                  "cid": 27491962640,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-23-19-43-01-963",
+                  "duration": 41,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99542233,
+              "aid": 113701977920728,
+              "cid": 27491961622,
+              "title": "刘华文",
+              "attribute": 0,
+              "arc": {
+                "aid": 113701977920728,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/58675d476ebbf31e44ea677ddb93753dc7721844.jpg",
+                "title": "刘华文",
+                "pubdate": 1734954816,
+                "ctime": 1734954816,
+                "desc": "",
+                "state": 0,
+                "duration": 77,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113701977920728,
+                  "view": 9020,
+                  "danmaku": 105,
+                  "reply": 33,
+                  "fav": 17,
+                  "coin": 2,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 46,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 9020
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27491961622,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-23-19-49-28-564",
+                "duration": 77,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1eQC5Y2E6e",
+              "pages": [
+                {
+                  "cid": 27491961622,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-23-19-49-28-564",
+                  "duration": 77,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99542235,
+              "aid": 113701977856011,
+              "cid": 27491896580,
+              "title": "李梅",
+              "attribute": 0,
+              "arc": {
+                "aid": 113701977856011,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/e90593f07d42b71a7d581191fdebdf287f9dc3d6.jpg",
+                "title": "李梅",
+                "pubdate": 1734954571,
+                "ctime": 1734954571,
+                "desc": "",
+                "state": 0,
+                "duration": 65,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113701977856011,
+                  "view": 2257,
+                  "danmaku": 0,
+                  "reply": 1,
+                  "fav": 1,
+                  "coin": 2,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 9,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 2257
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27491896580,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-23-19-46-05-396",
+                "duration": 65,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1VQC5Y2Eoh",
+              "pages": [
+                {
+                  "cid": 27491896580,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-23-19-46-05-396",
+                  "duration": 65,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99772199,
+              "aid": 113711792525637,
+              "cid": 27520533901,
+              "title": "国权式慵懒",
+              "attribute": 0,
+              "arc": {
+                "aid": 113711792525637,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/3e4ea07eae29b164fe852cfa40ad9ef18fc40943.jpg",
+                "title": "国权式慵懒",
+                "pubdate": 1735104348,
+                "ctime": 1735104348,
+                "desc": "",
+                "state": 0,
+                "duration": 6,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113711792525637,
+                  "view": 889,
+                  "danmaku": 0,
+                  "reply": 0,
+                  "fav": 0,
+                  "coin": 3,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 12,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 889
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27520533901,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-24-23-04-53-67",
+                "duration": 6,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1K2CwYaEJj",
+              "pages": [
+                {
+                  "cid": 27520533901,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-24-23-04-53-67",
+                  "duration": 6,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99772225,
+              "aid": 113704293175615,
+              "cid": 27498384541,
+              "title": "郊区农民",
+              "attribute": 0,
+              "arc": {
+                "aid": 113704293175615,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/c47c080a44b2c28e8795c37c3b27c43c583de765.jpg",
+                "title": "郊区农民",
+                "pubdate": 1734990034,
+                "ctime": 1734990034,
+                "desc": "",
+                "state": 0,
+                "duration": 96,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113704293175615,
+                  "view": 5006,
+                  "danmaku": 28,
+                  "reply": 2,
+                  "fav": 7,
+                  "coin": 6,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 29,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 5006
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27498384541,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2024-12-24-05-35-12-241",
+                "duration": 96,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1g2C7YmE5S",
+              "pages": [
+                {
+                  "cid": 27498384541,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2024-12-24-05-35-12-241",
+                  "duration": 96,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99886892,
+              "aid": 113714963488728,
+              "cid": 27531217282,
+              "title": "12分钟速看征服-《征服》名场面42个合集",
+              "attribute": 0,
+              "arc": {
+                "aid": 113714963488728,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/d0d089b87a3be789cc6a25fd4262ef7910e24812.jpg",
+                "title": "12分钟速看征服-《征服》名场面42个合集",
+                "pubdate": 1735152952,
+                "ctime": 1735152952,
+                "desc": "",
+                "state": 0,
+                "duration": 779,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113714963488728,
+                  "view": 77783,
+                  "danmaku": 164,
+                  "reply": 48,
+                  "fav": 164,
+                  "coin": 28,
+                  "share": 12,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 268,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 77783
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27531217282,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1735140758226",
+                "duration": 779,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1pSCeYSEWH",
+              "pages": [
+                {
+                  "cid": 27531217282,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1735140758226",
+                  "duration": 779,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 99886895,
+              "aid": 113711876412044,
+              "cid": 27520862970,
+              "title": "国权抽烟",
+              "attribute": 0,
+              "arc": {
+                "aid": 113711876412044,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/5e37e835ab898cc57cae90b16b77f222d3777c7a.jpg",
+                "title": "国权抽烟",
+                "pubdate": 1735105697,
+                "ctime": 1735105697,
+                "desc": "",
+                "state": 0,
+                "duration": 7,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113711876412044,
+                  "view": 1717,
+                  "danmaku": 0,
+                  "reply": 2,
+                  "fav": 2,
+                  "coin": 7,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 12,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1717
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27520862970,
+                "page": 1,
+                "from": "vupload",
+                "part": "VID_20241224_231527",
+                "duration": 7,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1coCwYREnX",
+              "pages": [
+                {
+                  "cid": 27520862970,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "VID_20241224_231527",
+                  "duration": 7,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 101839204,
+              "aid": 113771368421656,
+              "cid": 27704821685,
+              "title": "30分钟速看《征服》名场面",
+              "attribute": 0,
+              "arc": {
+                "aid": 113771368421656,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/a6db9b566b3954bdfbb24fa0eb48d38072984405.jpg",
+                "title": "30分钟速看《征服》名场面",
+                "pubdate": 1736014366,
+                "ctime": 1736014366,
+                "desc": "",
+                "state": 0,
+                "duration": 1818,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113771368421656,
+                  "view": 10902,
+                  "danmaku": 118,
+                  "reply": 18,
+                  "fav": 31,
+                  "coin": 8,
+                  "share": 3,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 75,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 10902
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27704821685,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1736012263525",
+                "duration": 1818,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 1728,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1ByrsY5Eof",
+              "pages": [
+                {
+                  "cid": 27704821685,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1736012263525",
+                  "duration": 1818,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 1728,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 102228887,
+              "aid": 113781820627569,
+              "cid": 27734770975,
+              "title": "白小超  2",
+              "attribute": 0,
+              "arc": {
+                "aid": 113781820627569,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/49bf6e6bc27c49674243cb48039f4f0bc77c3e7e.jpg",
+                "title": "白小超  2",
+                "pubdate": 1736173066,
+                "ctime": 1736173066,
+                "desc": "",
+                "state": 0,
+                "duration": 69,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113781820627569,
+                  "view": 1915,
+                  "danmaku": 0,
+                  "reply": 0,
+                  "fav": 2,
+                  "coin": 4,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 28,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1915
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27734770975,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1736172848583",
+                "duration": 69,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 1728,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV15LrLYVEbw",
+              "pages": [
+                {
+                  "cid": 27734770975,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1736172848583",
+                  "duration": 69,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 1728,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 102228907,
+              "aid": 113778297411632,
+              "cid": 27722583088,
+              "title": "徐局",
+              "attribute": 0,
+              "arc": {
+                "aid": 113778297411632,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/f6bb0e2a1f0b33cf7bf18ea571667bb4b30f4e03.jpg",
+                "title": "徐局",
+                "pubdate": 1736119211,
+                "ctime": 1736119211,
+                "desc": "",
+                "state": 0,
+                "duration": 36,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113778297411632,
+                  "view": 2399,
+                  "danmaku": 1,
+                  "reply": 3,
+                  "fav": 7,
+                  "coin": 10,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 28,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 2399
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27722583088,
+                "page": 1,
+                "from": "vupload",
+                "part": "Screenrecorder-2025-01-06-07-06-02-115",
+                "duration": 36,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2400,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1nRrgY3Exk",
+              "pages": [
+                {
+                  "cid": 27722583088,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "Screenrecorder-2025-01-06-07-06-02-115",
+                  "duration": 36,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2400,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 102480609,
+              "aid": 113788212746752,
+              "cid": 27752859360,
+              "title": "征服剧情",
+              "attribute": 0,
+              "arc": {
+                "aid": 113788212746752,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/b29676e9703f4e04795e334882eed32965dc745a.jpg",
+                "title": "征服剧情",
+                "pubdate": 1736271552,
+                "ctime": 1736271552,
+                "desc": "",
+                "state": 0,
+                "duration": 1333,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113788212746752,
+                  "view": 21828,
+                  "danmaku": 137,
+                  "reply": 38,
+                  "fav": 35,
+                  "coin": 14,
+                  "share": 4,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 103,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 21828
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27752859360,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1736269919080",
+                "duration": 1333,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 1728,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1CxrXYcE5U",
+              "pages": [
+                {
+                  "cid": 27752859360,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1736269919080",
+                  "duration": 1333,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 1728,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 4351445,
+              "section_id": 4841972,
+              "id": 102637925,
+              "aid": 113793531121988,
+              "cid": 27768260008,
+              "title": "白小超 纯享版",
+              "attribute": 0,
+              "arc": {
+                "aid": 113793531121988,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/da024577935003cd7905477ff2d00f357e6fe305.jpg",
+                "title": "白小超 纯享版",
+                "pubdate": 1736352189,
+                "ctime": 1736352189,
+                "desc": "",
+                "state": 0,
+                "duration": 263,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 14690285,
+                  "name": "建设-堡垒时代",
+                  "face": "https://i2.hdslb.com/bfs/face/5483b11be992f9343ad0998dbb48e762330920a9.jpg"
+                },
+                "stat": {
+                  "aid": 113793531121988,
+                  "view": 17429,
+                  "danmaku": 161,
+                  "reply": 101,
+                  "fav": 95,
+                  "coin": 19,
+                  "share": 26,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 144,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 17429
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 27768260008,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1736351313434",
+                "duration": 263,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 1728,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1GRreYbECt",
+              "pages": [
+                {
+                  "cid": 27768260008,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1736351313434",
+                  "duration": 263,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 1728,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "bvid": "BV15Zjg6wEq2",
+  "aid": 116759692581638,
+  "title": "电视剧《征服》主要人物结局",
+  "owner": {
+    "mid": 620902672,
+    "name": "脸红学长"
+  },
+  "pubdate": "2026-06-16T12:05:58Z",
+  "duration_s": 103,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "feng-biao"
+  ],
+  "scene_evidence": "仅检索词『封彪』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 170,738 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i2.hdslb.com/bfs/archive/17963104064e300bfe425bab2229d823368b667b.jpg",
+  "cover_evidence": "mined: api-view@2026-12-07",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "封彪",
+    "order": "click",
+    "captured_at": "2026-12-07T02:26:59.816202Z"
+  },
+  "first_seen": "2026-12-07T02:26:59.816202Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T02:26:59.816202Z",
+      "endpoint": "api-view",
+      "view": 170738,
+      "like": 4453,
+      "coin": 170,
+      "favorite": 3736,
+      "share": 26,
+      "danmaku": 140,
+      "reply": 281
+    },
+    {
+      "captured_at": "2026-12-08T03:59:31.929196Z",
+      "endpoint": "api-view",
+      "view": 171093,
+      "like": 4457,
+      "coin": 170,
+      "favorite": 3736,
+      "share": 26,
+      "danmaku": 140,
+      "reply": 281
+    }
+  ],
+  "notes": ""
+}

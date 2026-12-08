@@ -1,0 +1,479 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1By7N6bERy",
+    "aid": 116793834213002,
+    "videos": 1,
+    "tid": 183,
+    "tid_v2": 2002,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 2,
+    "pic": "http://i0.hdslb.com/bfs/archive/db6b172ff8adf02bd70262c1892101898586394a.jpg",
+    "title": "征服片段：宋老虎之死",
+    "pubdate": 1782132641,
+    "ctime": 1782132641,
+    "desc": "摘引自电视连续剧原版\n由于停电，宋老虎和夜总会的妈咪等在外面聊天。此时一个背着网球包的杀手用五连发袭击了宋老虎。",
+    "desc_v2": [
+      {
+        "raw_text": "摘引自电视连续剧原版\n由于停电，宋老虎和夜总会的妈咪等在外面聊天。此时一个背着网球包的杀手用五连发袭击了宋老虎。",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 132,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 1212415904,
+      "name": "街头一霸王",
+      "face": "https://i2.hdslb.com/bfs/face/0a6bf23ecc64d27121f8f1afceb85565edb86c42.jpg"
+    },
+    "stat": {
+      "aid": 116793834213002,
+      "view": 93092,
+      "danmaku": 198,
+      "reply": 336,
+      "favorite": 385,
+      "coin": 7,
+      "share": 57,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 1244,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 39318326202,
+    "dimension": {
+      "width": 1252,
+      "height": 720,
+      "rotate": 0
+    },
+    "season_id": 8408602,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 39318326202,
+        "page": 1,
+        "from": "vupload",
+        "part": "征服片段：宋老虎之死",
+        "duration": 132,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1252,
+          "height": 720,
+          "rotate": 0
+        },
+        "first_frame": "http://i0.hdslb.com/bfs/storyff/_00003mq0peao5szp12wfx1u15gc6leb_firsti.jpg",
+        "ctime": 1782132641,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 8408602,
+      "title": "影视经典片段",
+      "cover": "https://archive.biliimg.com/bfs/archive/b519beb3aec43abbfdb58e459e14953a4f2cab8a.jpg",
+      "mid": 1212415904,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 8408602,
+        "view": 102331,
+        "danmaku": 198,
+        "reply": 337,
+        "fav": 389,
+        "coin": 7,
+        "share": 57,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 1257,
+        "vt": 0,
+        "vv": 102331
+      },
+      "ep_count": 3,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 8408602,
+          "id": 9362301,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 8408602,
+              "section_id": 9362301,
+              "id": 203792387,
+              "aid": 116793834213002,
+              "cid": 39318326202,
+              "title": "征服片段：宋老虎之死",
+              "attribute": 0,
+              "arc": {
+                "aid": 116793834213002,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/db6b172ff8adf02bd70262c1892101898586394a.jpg",
+                "title": "征服片段：宋老虎之死",
+                "pubdate": 1782132641,
+                "ctime": 1782132641,
+                "desc": "",
+                "state": 0,
+                "duration": 132,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1212415904,
+                  "name": "街头一霸王",
+                  "face": "https://i2.hdslb.com/bfs/face/0a6bf23ecc64d27121f8f1afceb85565edb86c42.jpg"
+                },
+                "stat": {
+                  "aid": 116793834213002,
+                  "view": 93092,
+                  "danmaku": 198,
+                  "reply": 336,
+                  "fav": 385,
+                  "coin": 7,
+                  "share": 57,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1244,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 93092
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 39318326202,
+                "page": 1,
+                "from": "vupload",
+                "part": "征服片段：宋老虎之死",
+                "duration": 132,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1252,
+                  "height": 720,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1By7N6bERy",
+              "pages": [
+                {
+                  "cid": 39318326202,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "征服片段：宋老虎之死",
+                  "duration": 132,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1252,
+                    "height": 720,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8408602,
+              "section_id": 9362301,
+              "id": 215701723,
+              "aid": 117083056638746,
+              "cid": 40849968376,
+              "title": "周国权之前世当族长：我历来就这样嬉皮笑脸",
+              "attribute": 0,
+              "arc": {
+                "aid": 117083056638746,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/cb756dcc702c63e7d9798e2ff89652ada9fc46b4.jpg",
+                "title": "周国权之前世当族长：我历来就这样嬉皮笑脸",
+                "pubdate": 1786545702,
+                "ctime": 1786545702,
+                "desc": "",
+                "state": 0,
+                "duration": 106,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1212415904,
+                  "name": "街头一霸王",
+                  "face": "https://i2.hdslb.com/bfs/face/0a6bf23ecc64d27121f8f1afceb85565edb86c42.jpg"
+                },
+                "stat": {
+                  "aid": 117083056638746,
+                  "view": 8832,
+                  "danmaku": 0,
+                  "reply": 1,
+                  "fav": 4,
+                  "coin": 0,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 10,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 8832
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40849968376,
+                "page": 1,
+                "from": "vupload",
+                "part": "周国权之前世当族长：我历来就这样嬉皮笑脸",
+                "duration": 106,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1280,
+                  "height": 720,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1Tbgj69Ey6",
+              "pages": [
+                {
+                  "cid": 40849968376,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "周国权之前世当族长：我历来就这样嬉皮笑脸",
+                  "duration": 106,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1280,
+                    "height": 720,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8408602,
+              "section_id": 9362301,
+              "id": 217042603,
+              "aid": 117115201782822,
+              "cid": 41020360171,
+              "title": "林海雪原片段：大锅盔司令部里的前景展望与路线斗争",
+              "attribute": 0,
+              "arc": {
+                "aid": 117115201782822,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/045d240d4849992d7b8341408275e80857f88e29.jpg",
+                "title": "林海雪原片段：大锅盔司令部里的前景展望与路线斗争",
+                "pubdate": 1787036207,
+                "ctime": 1787036207,
+                "desc": "",
+                "state": 0,
+                "duration": 179,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1212415904,
+                  "name": "街头一霸王",
+                  "face": "https://i2.hdslb.com/bfs/face/0a6bf23ecc64d27121f8f1afceb85565edb86c42.jpg"
+                },
+                "stat": {
+                  "aid": 117115201782822,
+                  "view": 407,
+                  "danmaku": 0,
+                  "reply": 0,
+                  "fav": 0,
+                  "coin": 0,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 3,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 407
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 41020360171,
+                "page": 1,
+                "from": "vupload",
+                "part": "林海雪原片段：大锅盔司令部里的前景展望与路线斗争",
+                "duration": 179,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1280,
+                  "height": 720,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1Kz8g6HEQk",
+              "pages": [
+                {
+                  "cid": 41020360171,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "林海雪原片段：大锅盔司令部里的前景展望与路线斗争",
+                  "duration": 179,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1280,
+                    "height": 720,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

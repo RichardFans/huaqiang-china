@@ -1,0 +1,1006 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1dwQMByE8M",
+    "aid": 116384788974545,
+    "videos": 1,
+    "tid": 138,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 3,
+    "pic": "http://i1.hdslb.com/bfs/archive/e378d559f9881df35d3d0a8d1053a1fa7d369946.jpg",
+    "title": "华强买瓜，但是英语",
+    "pubdate": 1775891249,
+    "ctime": 1775891249,
+    "desc": "-",
+    "desc_v2": [
+      {
+        "raw_text": "-",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 134,
+    "mission_id": 4062378,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 1,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 1104601449,
+      "name": "烟雨剪辑",
+      "face": "https://i0.hdslb.com/bfs/face/cd5286df5bc359c4f4b71ad45183aa2aacf6ba4c.jpg"
+    },
+    "stat": {
+      "aid": 116384788974545,
+      "view": 13327,
+      "danmaku": 43,
+      "reply": 28,
+      "favorite": 225,
+      "coin": 24,
+      "share": 58,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 421,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "作者声明：该视频使用人工智能合成技术",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 37414372312,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 7884510,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 37414372312,
+        "page": 1,
+        "from": "vupload",
+        "part": "华强买瓜，但是英语",
+        "duration": 134,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/_00003pmywzgamin8223iw9icq6ub0ab_firsti.jpg",
+        "ctime": 1775891249,
+        "asr_language": "eng",
+        "ocr_language": "en"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 7884510,
+      "title": "华强买瓜学科版合集",
+      "cover": "https://archive.biliimg.com/bfs/archive/53bc5c7210c61bd6fe1ee4eb71fef2d602fba6c1.jpg",
+      "mid": 1104601449,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 7884510,
+        "view": 294740,
+        "danmaku": 447,
+        "reply": 526,
+        "fav": 4741,
+        "coin": 581,
+        "share": 1374,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 11341,
+        "vt": 0,
+        "vv": 294740
+      },
+      "ep_count": 8,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 7884510,
+          "id": 8758765,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 7884510,
+              "section_id": 8758765,
+              "id": 188474968,
+              "aid": 116370041735750,
+              "cid": 37345886300,
+              "title": "华强买瓜，但是高等数学",
+              "attribute": 0,
+              "arc": {
+                "aid": 116370041735750,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/523fbc8d7a33aa8847ca189ba23a236fd9d68027.jpg",
+                "title": "华强买瓜，但是高等数学",
+                "pubdate": 1775666076,
+                "ctime": 1775666076,
+                "desc": "",
+                "state": 0,
+                "duration": 159,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1104601449,
+                  "name": "烟雨剪辑",
+                  "face": "https://i0.hdslb.com/bfs/face/cd5286df5bc359c4f4b71ad45183aa2aacf6ba4c.jpg"
+                },
+                "stat": {
+                  "aid": 116370041735750,
+                  "view": 119921,
+                  "danmaku": 136,
+                  "reply": 201,
+                  "fav": 2248,
+                  "coin": 231,
+                  "share": 796,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 4911,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 119921
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37345886300,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但是高等数学",
+                "duration": 159,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1FmDJBSE3a",
+              "pages": [
+                {
+                  "cid": 37345886300,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但是高等数学",
+                  "duration": 159,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7884510,
+              "section_id": 8758765,
+              "id": 188474979,
+              "aid": 116378933723175,
+              "cid": 37384752460,
+              "title": "华强买瓜，但是化学",
+              "attribute": 0,
+              "arc": {
+                "aid": 116378933723175,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/1368fdc5a4badce943069fdf12e598ac3b908b55.jpg",
+                "title": "华强买瓜，但是化学",
+                "pubdate": 1775801672,
+                "ctime": 1775801672,
+                "desc": "",
+                "state": 0,
+                "duration": 171,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1104601449,
+                  "name": "烟雨剪辑",
+                  "face": "https://i0.hdslb.com/bfs/face/cd5286df5bc359c4f4b71ad45183aa2aacf6ba4c.jpg"
+                },
+                "stat": {
+                  "aid": 116378933723175,
+                  "view": 61102,
+                  "danmaku": 93,
+                  "reply": 128,
+                  "fav": 914,
+                  "coin": 95,
+                  "share": 220,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 2405,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 61102
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37384752460,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但是化学",
+                "duration": 171,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1v8QFBWEUz",
+              "pages": [
+                {
+                  "cid": 37384752460,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但是化学",
+                  "duration": 171,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7884510,
+              "section_id": 8758765,
+              "id": 188474988,
+              "aid": 116375678880691,
+              "cid": 37372887816,
+              "title": "华强买瓜，但是物理学",
+              "attribute": 0,
+              "arc": {
+                "aid": 116375678880691,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/d52fac801be7fcc2daed0a752c0e4eed60662ba0.jpg",
+                "title": "华强买瓜，但是物理学",
+                "pubdate": 1775752137,
+                "ctime": 1775752137,
+                "desc": "",
+                "state": 0,
+                "duration": 225,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1104601449,
+                  "name": "烟雨剪辑",
+                  "face": "https://i0.hdslb.com/bfs/face/cd5286df5bc359c4f4b71ad45183aa2aacf6ba4c.jpg"
+                },
+                "stat": {
+                  "aid": 116375678880691,
+                  "view": 12316,
+                  "danmaku": 33,
+                  "reply": 30,
+                  "fav": 204,
+                  "coin": 52,
+                  "share": 32,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 503,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 12316
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37372887816,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但是物理学",
+                "duration": 225,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1VeDtBhERQ",
+              "pages": [
+                {
+                  "cid": 37372887816,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但是物理学",
+                  "duration": 225,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7884510,
+              "section_id": 8758765,
+              "id": 188474996,
+              "aid": 116382238837892,
+              "cid": 37403298830,
+              "title": "华强买瓜，但生物学",
+              "attribute": 0,
+              "arc": {
+                "aid": 116382238837892,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/e66e274d76b7b4aade0164285335598c39e28eef.jpg",
+                "title": "华强买瓜，但生物学",
+                "pubdate": 1775852177,
+                "ctime": 1775852177,
+                "desc": "",
+                "state": 0,
+                "duration": 172,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1104601449,
+                  "name": "烟雨剪辑",
+                  "face": "https://i0.hdslb.com/bfs/face/cd5286df5bc359c4f4b71ad45183aa2aacf6ba4c.jpg"
+                },
+                "stat": {
+                  "aid": 116382238837892,
+                  "view": 34086,
+                  "danmaku": 51,
+                  "reply": 71,
+                  "fav": 478,
+                  "coin": 69,
+                  "share": 102,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1346,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 34086
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37403298830,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但生物学",
+                "duration": 172,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1cmQNB7E3H",
+              "pages": [
+                {
+                  "cid": 37403298830,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但生物学",
+                  "duration": 172,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7884510,
+              "section_id": 8758765,
+              "id": 188475005,
+              "aid": 116384788974545,
+              "cid": 37414372312,
+              "title": "华强买瓜，但是英语",
+              "attribute": 0,
+              "arc": {
+                "aid": 116384788974545,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/e378d559f9881df35d3d0a8d1053a1fa7d369946.jpg",
+                "title": "华强买瓜，但是英语",
+                "pubdate": 1775891249,
+                "ctime": 1775891249,
+                "desc": "",
+                "state": 0,
+                "duration": 134,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1104601449,
+                  "name": "烟雨剪辑",
+                  "face": "https://i0.hdslb.com/bfs/face/cd5286df5bc359c4f4b71ad45183aa2aacf6ba4c.jpg"
+                },
+                "stat": {
+                  "aid": 116384788974545,
+                  "view": 13327,
+                  "danmaku": 43,
+                  "reply": 28,
+                  "fav": 225,
+                  "coin": 24,
+                  "share": 58,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 421,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 13327
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37414372312,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但是英语",
+                "duration": 134,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1dwQMByE8M",
+              "pages": [
+                {
+                  "cid": 37414372312,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但是英语",
+                  "duration": 134,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7884510,
+              "section_id": 8758765,
+              "id": 188475013,
+              "aid": 116387976578922,
+              "cid": 37431804288,
+              "title": "华强买瓜，但是诗词对诵",
+              "attribute": 0,
+              "arc": {
+                "aid": 116387976578922,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/0f65373f127bde2b4c53e7d662dc7d60b3ba453b.jpg",
+                "title": "华强买瓜，但是诗词对诵",
+                "pubdate": 1775939728,
+                "ctime": 1775939728,
+                "desc": "",
+                "state": 0,
+                "duration": 136,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1104601449,
+                  "name": "烟雨剪辑",
+                  "face": "https://i0.hdslb.com/bfs/face/cd5286df5bc359c4f4b71ad45183aa2aacf6ba4c.jpg"
+                },
+                "stat": {
+                  "aid": 116387976578922,
+                  "view": 20254,
+                  "danmaku": 35,
+                  "reply": 41,
+                  "fav": 231,
+                  "coin": 57,
+                  "share": 51,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 821,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 20254
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37431804288,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但是诗词对诵",
+                "duration": 136,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1dCD1B7Enu",
+              "pages": [
+                {
+                  "cid": 37431804288,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但是诗词对诵",
+                  "duration": 136,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7884510,
+              "section_id": 8758765,
+              "id": 189049493,
+              "aid": 116404149816130,
+              "cid": 37509072449,
+              "title": "华强买瓜，但是历史",
+              "attribute": 0,
+              "arc": {
+                "aid": 116404149816130,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/928ac2b01ba748abdfc18312042be1ad8400ee35.jpg",
+                "title": "华强买瓜，但是历史",
+                "pubdate": 1776186511,
+                "ctime": 1776186511,
+                "desc": "",
+                "state": 0,
+                "duration": 133,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1104601449,
+                  "name": "烟雨剪辑",
+                  "face": "https://i0.hdslb.com/bfs/face/cd5286df5bc359c4f4b71ad45183aa2aacf6ba4c.jpg"
+                },
+                "stat": {
+                  "aid": 116404149816130,
+                  "view": 14184,
+                  "danmaku": 14,
+                  "reply": 8,
+                  "fav": 176,
+                  "coin": 7,
+                  "share": 12,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 277,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 14184
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37509072449,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但是历史",
+                "duration": 133,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1NuQ3BqExy",
+              "pages": [
+                {
+                  "cid": 37509072449,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但是历史",
+                  "duration": 133,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7884510,
+              "section_id": 8758765,
+              "id": 189252445,
+              "aid": 116409820515218,
+              "cid": 37536138666,
+              "title": "华强买瓜，但是高等数学",
+              "attribute": 0,
+              "arc": {
+                "aid": 116409820515218,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/18f874498f50cc87bea24ae299a3e8a57782682e.jpg",
+                "title": "华强买瓜，但是高等数学",
+                "pubdate": 1776273104,
+                "ctime": 1776273104,
+                "desc": "",
+                "state": 0,
+                "duration": 149,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1104601449,
+                  "name": "烟雨剪辑",
+                  "face": "https://i0.hdslb.com/bfs/face/cd5286df5bc359c4f4b71ad45183aa2aacf6ba4c.jpg"
+                },
+                "stat": {
+                  "aid": 116409820515218,
+                  "view": 19550,
+                  "danmaku": 42,
+                  "reply": 19,
+                  "fav": 265,
+                  "coin": 46,
+                  "share": 103,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 657,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 19550
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37536138666,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但是高等数学",
+                "duration": 149,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1kLQpBwECc",
+              "pages": [
+                {
+                  "cid": 37536138666,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但是高等数学",
+                  "duration": 149,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

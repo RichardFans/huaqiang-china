@@ -1,0 +1,62 @@
+{
+  "bvid": "BV1LgTt6REA7",
+  "aid": 116855507262776,
+  "title": "朕肘了你",
+  "owner": {
+    "mid": 1255618756,
+    "name": "神马的忧伤"
+  },
+  "pubdate": "2026-07-03T10:14:08Z",
+  "duration_s": 445,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "zhengfu-other"
+  ],
+  "scene_evidence": "仅检索词『征服 鬼畜』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 475,997 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i0.hdslb.com/bfs/archive/4be66988113423305b119588059810e58a357b4f.jpg",
+  "cover_evidence": "mined: api-view@2026-12-07",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "征服 鬼畜",
+    "order": "click",
+    "captured_at": "2026-12-07T02:26:59.816202Z"
+  },
+  "first_seen": "2026-12-07T02:26:59.816202Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T02:26:59.816202Z",
+      "endpoint": "api-view",
+      "view": 475997,
+      "like": 15520,
+      "coin": 889,
+      "favorite": 4041,
+      "share": 3154,
+      "danmaku": 983,
+      "reply": 1034
+    },
+    {
+      "captured_at": "2026-12-08T03:59:31.929196Z",
+      "endpoint": "api-view",
+      "view": 476772,
+      "like": 15546,
+      "coin": 893,
+      "favorite": 4047,
+      "share": 3159,
+      "danmaku": 985,
+      "reply": 1034
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,62 @@
+{
+  "bvid": "BV1nkt26MEjL",
+  "aid": 117217928681588,
+  "title": "「一场为期三年的严打」1996全国第二次严打！重拳出击一锅端（严打期间侦破的世纪大案）",
+  "owner": {
+    "mid": 3690974205184051,
+    "name": "能打胜仗-作风优良"
+  },
+  "pubdate": "2026-09-06T05:00:00Z",
+  "duration_s": 725,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "feng-biao"
+  ],
+  "scene_evidence": "仅检索词『封彪』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 629,594 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i2.hdslb.com/bfs/archive/24a85e04f4f9ef660c4936f6d366c07e2a45cf71.jpg",
+  "cover_evidence": "mined: api-view@2026-12-07",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "封彪",
+    "order": "click",
+    "captured_at": "2026-12-07T02:26:59.816202Z"
+  },
+  "first_seen": "2026-12-07T02:26:59.816202Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T02:26:59.816202Z",
+      "endpoint": "api-view",
+      "view": 629594,
+      "like": 15439,
+      "coin": 2018,
+      "favorite": 17174,
+      "share": 272,
+      "danmaku": 229,
+      "reply": 87
+    },
+    {
+      "captured_at": "2026-12-08T03:59:31.929196Z",
+      "endpoint": "api-view",
+      "view": 630309,
+      "like": 15465,
+      "coin": 2020,
+      "favorite": 17195,
+      "share": 272,
+      "danmaku": 230,
+      "reply": 87
+    }
+  ],
+  "notes": ""
+}

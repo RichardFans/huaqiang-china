@@ -1,0 +1,127 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1st4f6VEii",
+    "aid": 117170768058898,
+    "videos": 1,
+    "tid": 21,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i2.hdslb.com/bfs/archive/dc8da96f2f3ef0fa2a524ed22033b2a24e7a4ede.jpg",
+    "title": "【鬼畜】帽子工厂",
+    "pubdate": 1787884194,
+    "ctime": 1787884194,
+    "desc": "新人第一次模仿小鱼人手搓鬼畜视频，剪了我整整三天，音效储存方面可能比较贫瘠，希望大家喜欢",
+    "desc_v2": [
+      {
+        "raw_text": "新人第一次模仿小鱼人手搓鬼畜视频，剪了我整整三天，音效储存方面可能比较贫瘠，希望大家喜欢",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 202,
+    "mission_id": 4067773,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 1742801960,
+      "name": "梦中柒凉",
+      "face": "https://i2.hdslb.com/bfs/face/ba417f1111c12304ddea217e8967c7c5d9ecf1b9.jpg"
+    },
+    "stat": {
+      "aid": 117170768058898,
+      "view": 52698,
+      "danmaku": 105,
+      "reply": 115,
+      "favorite": 1593,
+      "coin": 173,
+      "share": 125,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 2555,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "侥幸分得小鱼人的六根之一",
+    "cid": 41345746647,
+    "dimension": {
+      "width": 2358,
+      "height": 1080,
+      "rotate": 0
+    },
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 41345746647,
+        "page": 1,
+        "from": "vupload",
+        "part": "studio_video_1787883495286.mp4",
+        "duration": 202,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 2358,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i0.hdslb.com/bfs/storyff/_000035xlvjv5w1rmg2sglksejdfkdkb_firsti.jpg",
+        "ctime": 1787884194,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "is_season_display": false,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

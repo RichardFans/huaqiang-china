@@ -1,0 +1,62 @@
+{
+  "bvid": "BV1J7H46wEG7",
+  "aid": 117388016091918,
+  "title": "华强买瓜，但是超长长长长长瓜",
+  "owner": {
+    "mid": 362548347,
+    "name": "解题方案"
+  },
+  "pubdate": "2026-10-05T11:17:28Z",
+  "duration_s": 85,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "标题显式命中桥段词（maigua）；检索词『华强买瓜』补全",
+  "scene_status": "confirmed",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 303,251 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i0.hdslb.com/bfs/archive/79677610b679c9ef8959e455789f2711e3c4484e.jpg",
+  "cover_evidence": "mined: api-view@2026-12-07",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "华强买瓜",
+    "order": "click",
+    "captured_at": "2026-12-07T02:26:59.816202Z"
+  },
+  "first_seen": "2026-12-07T02:26:59.816202Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T02:26:59.816202Z",
+      "endpoint": "api-view",
+      "view": 303251,
+      "like": 11263,
+      "coin": 876,
+      "favorite": 3439,
+      "share": 991,
+      "danmaku": 715,
+      "reply": 541
+    },
+    {
+      "captured_at": "2026-12-08T03:59:31.929196Z",
+      "endpoint": "api-view",
+      "view": 303511,
+      "like": 11267,
+      "coin": 878,
+      "favorite": 3440,
+      "share": 992,
+      "danmaku": 717,
+      "reply": 541
+    }
+  ],
+  "notes": ""
+}

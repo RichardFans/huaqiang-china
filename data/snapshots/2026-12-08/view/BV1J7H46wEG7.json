@@ -1,0 +1,1320 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1J7H46wEG7",
+    "aid": 117388016091918,
+    "videos": 1,
+    "tid": 216,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 3,
+    "pic": "http://i0.hdslb.com/bfs/archive/79677610b679c9ef8959e455789f2711e3c4484e.jpg",
+    "title": "华强买瓜，但是超长长长长长瓜",
+    "pubdate": 1791199048,
+    "ctime": 1791199048,
+    "desc": "纯属娱乐",
+    "desc_v2": [
+      {
+        "raw_text": "纯属娱乐",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 85,
+    "mission_id": 4067773,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 362548347,
+      "name": "解题方案",
+      "face": "https://i0.hdslb.com/bfs/face/ce9caede2d0dbef7b893450abaf702f178e29f44.jpg"
+    },
+    "stat": {
+      "aid": 117388016091918,
+      "view": 303511,
+      "danmaku": 717,
+      "reply": 541,
+      "favorite": 3440,
+      "coin": 878,
+      "share": 992,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 11267,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "含AI生成内容",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 42484630522,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 8021446,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 42484630522,
+        "page": 1,
+        "from": "vupload",
+        "part": "华强买瓜，但是超长长长长长瓜",
+        "duration": 85,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/_00003ag56uqdxcqw72c0q7gqeajsnbb_firsti.jpg",
+        "ctime": 1791199048,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 8021446,
+      "title": "强子",
+      "cover": "https://s1.hdslb.com/bfs/templar/york-static/viedeo_material_default.png",
+      "mid": 362548347,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 8021446,
+        "view": 7380463,
+        "danmaku": 4472,
+        "reply": 7275,
+        "fav": 79529,
+        "coin": 14344,
+        "share": 21904,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 330569,
+        "vt": 0,
+        "vv": 7380463
+      },
+      "ep_count": 11,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 8021446,
+          "id": 8913017,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 8021446,
+              "section_id": 8913017,
+              "id": 192511746,
+              "aid": 116415189290201,
+              "cid": 37561895026,
+              "title": "华强买瓜，但是极其守法",
+              "attribute": 0,
+              "arc": {
+                "aid": 116415189290201,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/2a1a0411e3531b302acff39b6c45b7c58d8d6f2d.jpg",
+                "title": "华强买瓜，但是极其守法",
+                "pubdate": 1776397500,
+                "ctime": 1776397500,
+                "desc": "",
+                "state": 0,
+                "duration": 74,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 362548347,
+                  "name": "解题方案",
+                  "face": "https://i0.hdslb.com/bfs/face/ce9caede2d0dbef7b893450abaf702f178e29f44.jpg"
+                },
+                "stat": {
+                  "aid": 116415189290201,
+                  "view": 1608058,
+                  "danmaku": 698,
+                  "reply": 2059,
+                  "fav": 25155,
+                  "coin": 2571,
+                  "share": 4367,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 115392,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1608058
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37561895026,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但是极其守法",
+                "duration": 74,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1oFdvBvEZK",
+              "pages": [
+                {
+                  "cid": 37561895026,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但是极其守法",
+                  "duration": 74,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8021446,
+              "section_id": 8913017,
+              "id": 193172274,
+              "aid": 116514476788464,
+              "cid": 38077532293,
+              "title": "华强买瓜，但是剧组道具质量极差",
+              "attribute": 0,
+              "arc": {
+                "aid": 116514476788464,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/7a0829de65b29104fe9aa91e7f3fd8b424466274.jpg",
+                "title": "华强买瓜，但是剧组道具质量极差",
+                "pubdate": 1777870089,
+                "ctime": 1777870089,
+                "desc": "",
+                "state": 0,
+                "duration": 87,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 362548347,
+                  "name": "解题方案",
+                  "face": "https://i0.hdslb.com/bfs/face/ce9caede2d0dbef7b893450abaf702f178e29f44.jpg"
+                },
+                "stat": {
+                  "aid": 116514476788464,
+                  "view": 1813669,
+                  "danmaku": 1066,
+                  "reply": 1172,
+                  "fav": 19257,
+                  "coin": 3321,
+                  "share": 4680,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 58444,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1813669
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38077532293,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但是剧组道具质量极差",
+                "duration": 87,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1v5RYBWENu",
+              "pages": [
+                {
+                  "cid": 38077532293,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但是剧组道具质量极差",
+                  "duration": 87,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8021446,
+              "section_id": 8913017,
+              "id": 223098893,
+              "aid": 117295372307101,
+              "cid": 42017162468,
+              "title": "琵琶曲 |⚡杀虫剂VS蟑螂⚡",
+              "attribute": 0,
+              "arc": {
+                "aid": 117295372307101,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/80156e28ff0f14502ca4c36c4159a61f061aa8ad.jpg",
+                "title": "琵琶曲 |⚡杀虫剂VS蟑螂⚡",
+                "pubdate": 1789786032,
+                "ctime": 1789786032,
+                "desc": "",
+                "state": 0,
+                "duration": 65,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 362548347,
+                  "name": "解题方案",
+                  "face": "https://i0.hdslb.com/bfs/face/ce9caede2d0dbef7b893450abaf702f178e29f44.jpg"
+                },
+                "stat": {
+                  "aid": 117295372307101,
+                  "view": 40547,
+                  "danmaku": 125,
+                  "reply": 75,
+                  "fav": 319,
+                  "coin": 19,
+                  "share": 139,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 687,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 40547
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 42017162468,
+                "page": 1,
+                "from": "vupload",
+                "part": "琵琶曲 |⚡杀虫剂VS蟑螂⚡",
+                "duration": 65,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV144eQ6LETj",
+              "pages": [
+                {
+                  "cid": 42017162468,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "琵琶曲 |⚡杀虫剂VS蟑螂⚡",
+                  "duration": 65,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8021446,
+              "section_id": 8913017,
+              "id": 192511745,
+              "aid": 116470134606713,
+              "cid": 37844879326,
+              "title": "华强买瓜，但是郝哥闪避拉满",
+              "attribute": 0,
+              "arc": {
+                "aid": 116470134606713,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/696f401af397c9410b7e3a5bea927777e7a504d6.jpg",
+                "title": "华强买瓜，但是郝哥闪避拉满",
+                "pubdate": 1777193358,
+                "ctime": 1777193358,
+                "desc": "",
+                "state": 0,
+                "duration": 59,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 362548347,
+                  "name": "解题方案",
+                  "face": "https://i0.hdslb.com/bfs/face/ce9caede2d0dbef7b893450abaf702f178e29f44.jpg"
+                },
+                "stat": {
+                  "aid": 116470134606713,
+                  "view": 1226154,
+                  "danmaku": 500,
+                  "reply": 971,
+                  "fav": 12073,
+                  "coin": 2790,
+                  "share": 2897,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 57275,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1226154
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37844879326,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但是郝哥闪避拉满",
+                "duration": 59,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1WAZcBpEzg",
+              "pages": [
+                {
+                  "cid": 37844879326,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但是郝哥闪避拉满",
+                  "duration": 59,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8021446,
+              "section_id": 8913017,
+              "id": 192511748,
+              "aid": 116211178276682,
+              "cid": 36630300187,
+              "title": "老虎，弟弟脾气太不好了",
+              "attribute": 0,
+              "arc": {
+                "aid": 116211178276682,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/aa78166213a52236b73c9d16a9335350c7f6a7a5.jpg",
+                "title": "老虎，弟弟脾气太不好了",
+                "pubdate": 1773287100,
+                "ctime": 1773287100,
+                "desc": "",
+                "state": 0,
+                "duration": 66,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 362548347,
+                  "name": "解题方案",
+                  "face": "https://i0.hdslb.com/bfs/face/ce9caede2d0dbef7b893450abaf702f178e29f44.jpg"
+                },
+                "stat": {
+                  "aid": 116211178276682,
+                  "view": 686636,
+                  "danmaku": 597,
+                  "reply": 914,
+                  "fav": 6128,
+                  "coin": 2101,
+                  "share": 2656,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 21217,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 686636
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 36630300187,
+                "page": 1,
+                "from": "vupload",
+                "part": "老虎，弟弟脾气太不好了",
+                "duration": 66,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV19HwAzQEje",
+              "pages": [
+                {
+                  "cid": 36630300187,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "老虎，弟弟脾气太不好了",
+                  "duration": 66,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8021446,
+              "section_id": 8913017,
+              "id": 225552770,
+              "aid": 117371977073562,
+              "cid": 42404610921,
+              "title": "⚡张飞  当阳桥巡演  吓退百万曹兵⚡",
+              "attribute": 0,
+              "arc": {
+                "aid": 117371977073562,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/ff263be85f57b3d9e65298edc8a78004f575f416.jpg",
+                "title": "⚡张飞  当阳桥巡演  吓退百万曹兵⚡",
+                "pubdate": 1790955409,
+                "ctime": 1790955409,
+                "desc": "",
+                "state": 0,
+                "duration": 68,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 362548347,
+                  "name": "解题方案",
+                  "face": "https://i0.hdslb.com/bfs/face/ce9caede2d0dbef7b893450abaf702f178e29f44.jpg"
+                },
+                "stat": {
+                  "aid": 117371977073562,
+                  "view": 847378,
+                  "danmaku": 551,
+                  "reply": 1280,
+                  "fav": 8147,
+                  "coin": 2310,
+                  "share": 5883,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 50901,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 847378
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 42404610921,
+                "page": 1,
+                "from": "vupload",
+                "part": "⚡张飞  当阳桥巡演  吓退百万曹兵⚡",
+                "duration": 68,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1y5aQ6iEkJ",
+              "pages": [
+                {
+                  "cid": 42404610921,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "⚡张飞  当阳桥巡演  吓退百万曹兵⚡",
+                  "duration": 68,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8021446,
+              "section_id": 8913017,
+              "id": 224360944,
+              "aid": 117336174628144,
+              "cid": 42215277023,
+              "title": "铜人穷得啥都不剩还硬要听声辨位",
+              "attribute": 0,
+              "arc": {
+                "aid": 117336174628144,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/462227a2c45de769e184ef16dcc9d79bacd59f22.jpg",
+                "title": "铜人穷得啥都不剩还硬要听声辨位",
+                "pubdate": 1790408000,
+                "ctime": 1790408000,
+                "desc": "",
+                "state": 0,
+                "duration": 74,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 362548347,
+                  "name": "解题方案",
+                  "face": "https://i0.hdslb.com/bfs/face/ce9caede2d0dbef7b893450abaf702f178e29f44.jpg"
+                },
+                "stat": {
+                  "aid": 117336174628144,
+                  "view": 74742,
+                  "danmaku": 28,
+                  "reply": 41,
+                  "fav": 446,
+                  "coin": 83,
+                  "share": 55,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 2230,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 74742
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 42215277023,
+                "page": 1,
+                "from": "vupload",
+                "part": "铜人穷得啥都不剩还硬要听声辨位",
+                "duration": 74,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1KwhX6rEZi",
+              "pages": [
+                {
+                  "cid": 42215277023,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "铜人穷得啥都不剩还硬要听声辨位",
+                  "duration": 74,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8021446,
+              "section_id": 8913017,
+              "id": 226025285,
+              "aid": 117388016091918,
+              "cid": 42484630522,
+              "title": "华强买瓜，但是超长长长长长瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 117388016091918,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/79677610b679c9ef8959e455789f2711e3c4484e.jpg",
+                "title": "华强买瓜，但是超长长长长长瓜",
+                "pubdate": 1791199048,
+                "ctime": 1791199048,
+                "desc": "",
+                "state": 0,
+                "duration": 85,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 362548347,
+                  "name": "解题方案",
+                  "face": "https://i0.hdslb.com/bfs/face/ce9caede2d0dbef7b893450abaf702f178e29f44.jpg"
+                },
+                "stat": {
+                  "aid": 117388016091918,
+                  "view": 303511,
+                  "danmaku": 717,
+                  "reply": 541,
+                  "fav": 3440,
+                  "coin": 878,
+                  "share": 992,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 11267,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 303511
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 42484630522,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但是超长长长长长瓜",
+                "duration": 85,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1J7H46wEG7",
+              "pages": [
+                {
+                  "cid": 42484630522,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但是超长长长长长瓜",
+                  "duration": 85,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8021446,
+              "section_id": 8913017,
+              "id": 236072969,
+              "aid": 117692623227287,
+              "cid": 43989467430,
+              "title": "非凡之爱，但是极端天气",
+              "attribute": 0,
+              "arc": {
+                "aid": 117692623227287,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/fd0288bcb096a5cc90c8aae78033e4a9bf417673.jpg",
+                "title": "非凡之爱，但是极端天气",
+                "pubdate": 1795849200,
+                "ctime": 1795849200,
+                "desc": "",
+                "state": 0,
+                "duration": 46,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 362548347,
+                  "name": "解题方案",
+                  "face": "https://i0.hdslb.com/bfs/face/ce9caede2d0dbef7b893450abaf702f178e29f44.jpg"
+                },
+                "stat": {
+                  "aid": 117692623227287,
+                  "view": 420105,
+                  "danmaku": 75,
+                  "reply": 96,
+                  "fav": 1552,
+                  "coin": 97,
+                  "share": 61,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 5305,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 420105
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 43989467430,
+                "page": 1,
+                "from": "vupload",
+                "part": "非凡之爱，但是极端天气",
+                "duration": 46,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1DH1NzaEEG",
+              "pages": [
+                {
+                  "cid": 43989467430,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "非凡之爱，但是极端天气",
+                  "duration": 46,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8021446,
+              "section_id": 8913017,
+              "id": 235007693,
+              "aid": 117659589019122,
+              "cid": 43826219764,
+              "title": "非凡之爱，但是男主和其他人一样倒霉",
+              "attribute": 0,
+              "arc": {
+                "aid": 117659589019122,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/52da90b63d76a5d7795e6c93727e2d53391c9ef3.jpg",
+                "title": "非凡之爱，但是男主和其他人一样倒霉",
+                "pubdate": 1795343235,
+                "ctime": 1795343235,
+                "desc": "",
+                "state": 0,
+                "duration": 46,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 362548347,
+                  "name": "解题方案",
+                  "face": "https://i0.hdslb.com/bfs/face/ce9caede2d0dbef7b893450abaf702f178e29f44.jpg"
+                },
+                "stat": {
+                  "aid": 117659589019122,
+                  "view": 119586,
+                  "danmaku": 16,
+                  "reply": 50,
+                  "fav": 665,
+                  "coin": 54,
+                  "share": 33,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 2529,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 119586
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 43826219764,
+                "page": 1,
+                "from": "vupload",
+                "part": "非凡之爱，但是男主和其他人一样倒霉",
+                "duration": 46,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1rayLzkE7o",
+              "pages": [
+                {
+                  "cid": 43826219764,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "非凡之爱，但是男主和其他人一样倒霉",
+                  "duration": 46,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8021446,
+              "section_id": 8913017,
+              "id": 235798665,
+              "aid": 117683496422308,
+              "cid": 43948573778,
+              "title": "非凡之爱，但是所有人都同样倒霉",
+              "attribute": 0,
+              "arc": {
+                "aid": 117683496422308,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/d6240701612b53070460ce134ec02ee854f22752.jpg",
+                "title": "非凡之爱，但是所有人都同样倒霉",
+                "pubdate": 1795768200,
+                "ctime": 1795768200,
+                "desc": "",
+                "state": 0,
+                "duration": 50,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 362548347,
+                  "name": "解题方案",
+                  "face": "https://i0.hdslb.com/bfs/face/ce9caede2d0dbef7b893450abaf702f178e29f44.jpg"
+                },
+                "stat": {
+                  "aid": 117683496422308,
+                  "view": 240077,
+                  "danmaku": 99,
+                  "reply": 76,
+                  "fav": 2347,
+                  "coin": 120,
+                  "share": 141,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 5323,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 240077
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 43948573778,
+                "page": 1,
+                "from": "vupload",
+                "part": "非凡之爱，但是所有人都同样倒霉",
+                "duration": 50,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1Kj1JzAE28",
+              "pages": [
+                {
+                  "cid": 43948573778,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "非凡之爱，但是所有人都同样倒霉",
+                  "duration": 50,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

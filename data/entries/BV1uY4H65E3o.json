@@ -1,0 +1,62 @@
+{
+  "bvid": "BV1uY4H65E3o",
+  "aid": 117576860438930,
+  "title": "【新三国】朝天意爷捏一把",
+  "owner": {
+    "mid": 6927351,
+    "name": "橙某"
+  },
+  "pubdate": "2026-11-08T04:00:00Z",
+  "duration_s": 110,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "zhengfu-other"
+  ],
+  "scene_evidence": "仅检索词『征服 鬼畜』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 191,200 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i1.hdslb.com/bfs/archive/fb109416da2c05f215af46b570dde4977a6619f9.jpg",
+  "cover_evidence": "mined: api-view@2026-12-07",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "征服 鬼畜",
+    "order": "click",
+    "captured_at": "2026-12-07T02:26:59.816202Z"
+  },
+  "first_seen": "2026-12-07T02:26:59.816202Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T02:26:59.816202Z",
+      "endpoint": "api-view",
+      "view": 191200,
+      "like": 8942,
+      "coin": 1909,
+      "favorite": 3048,
+      "share": 2894,
+      "danmaku": 142,
+      "reply": 553
+    },
+    {
+      "captured_at": "2026-12-08T03:59:31.929196Z",
+      "endpoint": "api-view",
+      "view": 192417,
+      "like": 9000,
+      "coin": 1925,
+      "favorite": 3071,
+      "share": 2912,
+      "danmaku": 142,
+      "reply": 547
+    }
+  ],
+  "notes": ""
+}

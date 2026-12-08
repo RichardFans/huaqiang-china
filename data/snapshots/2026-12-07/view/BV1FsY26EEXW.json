@@ -1,0 +1,1110 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1FsY26EEXW",
+    "aid": 117253328605262,
+    "videos": 1,
+    "tid": 216,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 3,
+    "pic": "http://i2.hdslb.com/bfs/archive/90ac6604122603e8d517eda0345dac68f7e77c43.jpg",
+    "title": "华强买瓜，但是反乌托邦",
+    "pubdate": 1789144319,
+    "ctime": 1789144320,
+    "desc": "-",
+    "desc_v2": [
+      {
+        "raw_text": "-",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 113,
+    "mission_id": 4067773,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 394296197,
+      "name": "lc罗晨",
+      "face": "https://i2.hdslb.com/bfs/face/36d45a2e340e76e1f386caf1291a562c95f49e98.jpg"
+    },
+    "stat": {
+      "aid": 117253328605262,
+      "view": 1149,
+      "danmaku": 3,
+      "reply": 9,
+      "favorite": 60,
+      "coin": 9,
+      "share": 3,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 92,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "个人观点，仅供参考",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 41802009926,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 7790719,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 41802009926,
+        "page": 1,
+        "from": "vupload",
+        "part": "华强买瓜，但是反乌托邦",
+        "duration": 113,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/_00003u99x75ahbemy2vj52pgdeg0nfb_firsti.jpg",
+        "ctime": 1789144320,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 7790719,
+      "title": "古法鬼畜2026º",
+      "cover": "https://i0.hdslb.com/bfs/templar/york-static/viedeo_material_default.png",
+      "mid": 394296197,
+      "intro": "ai时代仍在手搓...",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 7790719,
+        "view": 21751,
+        "danmaku": 77,
+        "reply": 161,
+        "fav": 342,
+        "coin": 171,
+        "share": 34,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 1056,
+        "vt": 0,
+        "vv": 21751
+      },
+      "ep_count": 9,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 7790719,
+          "id": 8653598,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 7790719,
+              "section_id": 8653598,
+              "id": 195218540,
+              "aid": 116567962554655,
+              "cid": 38312214970,
+              "title": "心愿便利贴：终究逃不过酒醉的蝴蝶doge",
+              "attribute": 0,
+              "arc": {
+                "aid": 116567962554655,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/8c30a4666c0554522694693fb9aca8cc331ba01f.jpg",
+                "title": "心愿便利贴：终究逃不过酒醉的蝴蝶doge",
+                "pubdate": 1778686058,
+                "ctime": 1778686058,
+                "desc": "",
+                "state": 0,
+                "duration": 126,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 394296197,
+                  "name": "lc罗晨",
+                  "face": "https://i2.hdslb.com/bfs/face/36d45a2e340e76e1f386caf1291a562c95f49e98.jpg"
+                },
+                "stat": {
+                  "aid": 116567962554655,
+                  "view": 1230,
+                  "danmaku": 1,
+                  "reply": 5,
+                  "fav": 6,
+                  "coin": 8,
+                  "share": 2,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 41,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1230
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38312214970,
+                "page": 1,
+                "from": "vupload",
+                "part": "心愿便利贴：终究逃不过酒醉的蝴蝶doge",
+                "duration": 126,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1xN5m6LExm",
+              "pages": [
+                {
+                  "cid": 38312214970,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "心愿便利贴：终究逃不过酒醉的蝴蝶doge",
+                  "duration": 126,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7790719,
+              "section_id": 8653598,
+              "id": 196669787,
+              "aid": 116606852144044,
+              "cid": 38564990426,
+              "title": "🍉 华强买瓜，但是古法鬼畜 🍉",
+              "attribute": 0,
+              "arc": {
+                "aid": 116606852144044,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/25198ef19a8ca071c74e8837ce16530a9bf0b239.jpg",
+                "title": "🍉 华强买瓜，但是古法鬼畜 🍉",
+                "pubdate": 1779279578,
+                "ctime": 1779279578,
+                "desc": "",
+                "state": 0,
+                "duration": 174,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 394296197,
+                  "name": "lc罗晨",
+                  "face": "https://i2.hdslb.com/bfs/face/36d45a2e340e76e1f386caf1291a562c95f49e98.jpg"
+                },
+                "stat": {
+                  "aid": 116606852144044,
+                  "view": 3721,
+                  "danmaku": 15,
+                  "reply": 42,
+                  "fav": 108,
+                  "coin": 51,
+                  "share": 4,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 271,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 3721
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38564990426,
+                "page": 1,
+                "from": "vupload",
+                "part": "铁血瓜心_mkv封装",
+                "duration": 174,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 2160,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1GELm68ER8",
+              "pages": [
+                {
+                  "cid": 38564990426,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "铁血瓜心_mkv封装",
+                  "duration": 174,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 2160,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7790719,
+              "section_id": 8653598,
+              "id": 199931567,
+              "aid": 116692734710899,
+              "cid": 38862061585,
+              "title": "🍉三瓜演义之——滚滚长瓜东逝水🍉",
+              "attribute": 0,
+              "arc": {
+                "aid": 116692734710899,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/96e961640ffc3c7a4b3131e8fd70859445fe71ac.jpg",
+                "title": "🍉三瓜演义之——滚滚长瓜东逝水🍉",
+                "pubdate": 1780590180,
+                "ctime": 1780590180,
+                "desc": "",
+                "state": 0,
+                "duration": 176,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 394296197,
+                  "name": "lc罗晨",
+                  "face": "https://i2.hdslb.com/bfs/face/36d45a2e340e76e1f386caf1291a562c95f49e98.jpg"
+                },
+                "stat": {
+                  "aid": 116692734710899,
+                  "view": 1116,
+                  "danmaku": 23,
+                  "reply": 5,
+                  "fav": 12,
+                  "coin": 12,
+                  "share": 6,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 58,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1116
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38862061585,
+                "page": 1,
+                "from": "vupload",
+                "part": "🍉三瓜演义之——滚滚长瓜东逝水🍉",
+                "duration": 176,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1QKEA66Ec5",
+              "pages": [
+                {
+                  "cid": 38862061585,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "🍉三瓜演义之——滚滚长瓜东逝水🍉",
+                  "duration": 176,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7790719,
+              "section_id": 8653598,
+              "id": 205286288,
+              "aid": 116833109678705,
+              "cid": 39541934464,
+              "title": "个面：说走咱就走！",
+              "attribute": 0,
+              "arc": {
+                "aid": 116833109678705,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/f4fd3cdc9c6b5fcf73d3d4d61f8fa40c422b9881.jpg",
+                "title": "个面：说走咱就走！",
+                "pubdate": 1782731916,
+                "ctime": 1782731916,
+                "desc": "",
+                "state": 0,
+                "duration": 125,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 394296197,
+                  "name": "lc罗晨",
+                  "face": "https://i2.hdslb.com/bfs/face/36d45a2e340e76e1f386caf1291a562c95f49e98.jpg"
+                },
+                "stat": {
+                  "aid": 116833109678705,
+                  "view": 9732,
+                  "danmaku": 14,
+                  "reply": 75,
+                  "fav": 66,
+                  "coin": 51,
+                  "share": 10,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 341,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 9732
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 39541934464,
+                "page": 1,
+                "from": "vupload",
+                "part": "6月29日_video_index0_mkv封装",
+                "duration": 125,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1440,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1LNKQ6pEbd",
+              "pages": [
+                {
+                  "cid": 39541934464,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "6月29日_video_index0_mkv封装",
+                  "duration": 125,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1440,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7790719,
+              "section_id": 8653598,
+              "id": 208164449,
+              "aid": 116905016956563,
+              "cid": 39892488063,
+              "title": "🍉 人生何处不相逢 🍉 lc罗晨 · 2026-07-12",
+              "attribute": 0,
+              "arc": {
+                "aid": 116905016956563,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/1129aad695992da8175fc7fccf47a614c49d5465.jpg",
+                "title": "🍉 人生何处不相逢 🍉 lc罗晨 · 2026-07-12",
+                "pubdate": 1783829182,
+                "ctime": 1783829182,
+                "desc": "",
+                "state": 0,
+                "duration": 227,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 394296197,
+                  "name": "lc罗晨",
+                  "face": "https://i2.hdslb.com/bfs/face/36d45a2e340e76e1f386caf1291a562c95f49e98.jpg"
+                },
+                "stat": {
+                  "aid": 116905016956563,
+                  "view": 1503,
+                  "danmaku": 4,
+                  "reply": 11,
+                  "fav": 25,
+                  "coin": 10,
+                  "share": 2,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 77,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1503
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 39892488063,
+                "page": 1,
+                "from": "vupload",
+                "part": "人生1抽取_mkv封装",
+                "duration": 227,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1G4NM6xE5q",
+              "pages": [
+                {
+                  "cid": 39892488063,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "人生1抽取_mkv封装",
+                  "duration": 227,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7790719,
+              "section_id": 8653598,
+              "id": 210190260,
+              "aid": 116953050124652,
+              "cid": 40139754770,
+              "title": "⚡️人之常情，对不起了，聂风⚡️",
+              "attribute": 0,
+              "arc": {
+                "aid": 116953050124652,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/582775eb16f237e36c2c9c5e2cbdeb3e3f70270e.jpg",
+                "title": "⚡️人之常情，对不起了，聂风⚡️",
+                "pubdate": 1784562094,
+                "ctime": 1784562094,
+                "desc": "",
+                "state": 0,
+                "duration": 188,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 394296197,
+                  "name": "lc罗晨",
+                  "face": "https://i2.hdslb.com/bfs/face/36d45a2e340e76e1f386caf1291a562c95f49e98.jpg"
+                },
+                "stat": {
+                  "aid": 116953050124652,
+                  "view": 578,
+                  "danmaku": 3,
+                  "reply": 1,
+                  "fav": 10,
+                  "coin": 4,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 58,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 578
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40139754770,
+                "page": 1,
+                "from": "vupload",
+                "part": "⚡️人之常情，对不起了，聂风⚡️",
+                "duration": 188,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1pWKs6xE2H",
+              "pages": [
+                {
+                  "cid": 40139754770,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "⚡️人之常情，对不起了，聂风⚡️",
+                  "duration": 188,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7790719,
+              "section_id": 8653598,
+              "id": 221821748,
+              "aid": 117253328605262,
+              "cid": 41802009926,
+              "title": "华强买瓜，但是反乌托邦",
+              "attribute": 0,
+              "arc": {
+                "aid": 117253328605262,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/90ac6604122603e8d517eda0345dac68f7e77c43.jpg",
+                "title": "华强买瓜，但是反乌托邦",
+                "pubdate": 1789144319,
+                "ctime": 1789144319,
+                "desc": "",
+                "state": 0,
+                "duration": 113,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 394296197,
+                  "name": "lc罗晨",
+                  "face": "https://i2.hdslb.com/bfs/face/36d45a2e340e76e1f386caf1291a562c95f49e98.jpg"
+                },
+                "stat": {
+                  "aid": 117253328605262,
+                  "view": 1149,
+                  "danmaku": 3,
+                  "reply": 9,
+                  "fav": 60,
+                  "coin": 9,
+                  "share": 3,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 92,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1149
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 41802009926,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但是反乌托邦",
+                "duration": 113,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1FsY26EEXW",
+              "pages": [
+                {
+                  "cid": 41802009926,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但是反乌托邦",
+                  "duration": 113,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7790719,
+              "section_id": 8653598,
+              "id": 222179020,
+              "aid": 117264787446548,
+              "cid": 41952608399,
+              "title": "鲁智深 — 店家的酒",
+              "attribute": 0,
+              "arc": {
+                "aid": 117264787446548,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/ef13e17eaf0fd818cef86cdf7efc07865a4e8de6.jpg",
+                "title": "鲁智深 — 店家的酒",
+                "pubdate": 1789318742,
+                "ctime": 1789318742,
+                "desc": "",
+                "state": 0,
+                "duration": 245,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 394296197,
+                  "name": "lc罗晨",
+                  "face": "https://i2.hdslb.com/bfs/face/36d45a2e340e76e1f386caf1291a562c95f49e98.jpg"
+                },
+                "stat": {
+                  "aid": 117264787446548,
+                  "view": 1504,
+                  "danmaku": 7,
+                  "reply": 7,
+                  "fav": 19,
+                  "coin": 10,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 53,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1504
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 41952608399,
+                "page": 1,
+                "from": "vupload",
+                "part": "9月13_mkv封装",
+                "duration": 245,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV19HYB67Eyk",
+              "pages": [
+                {
+                  "cid": 41952608399,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "9月13_mkv封装",
+                  "duration": 245,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7790719,
+              "section_id": 8653598,
+              "id": 225853571,
+              "aid": 117382177626192,
+              "cid": 42455928609,
+              "title": "⚡️ 你 是 刀 儿 我 是 瓜 ⚡️",
+              "attribute": 0,
+              "arc": {
+                "aid": 117382177626192,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/ce55d2fcea2253225c9e62aeaf9cfbffa5ec05ec.jpg",
+                "title": "⚡️ 你 是 刀 儿 我 是 瓜 ⚡️",
+                "pubdate": 1791110026,
+                "ctime": 1791110026,
+                "desc": "",
+                "state": 0,
+                "duration": 277,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 394296197,
+                  "name": "lc罗晨",
+                  "face": "https://i2.hdslb.com/bfs/face/36d45a2e340e76e1f386caf1291a562c95f49e98.jpg"
+                },
+                "stat": {
+                  "aid": 117382177626192,
+                  "view": 1218,
+                  "danmaku": 7,
+                  "reply": 6,
+                  "fav": 36,
+                  "coin": 16,
+                  "share": 5,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 65,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1218
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 42455928609,
+                "page": 1,
+                "from": "vupload",
+                "part": "⚡️ 你 是 刀 儿 我 是 瓜 ⚡️",
+                "duration": 277,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1JZHL6NEk2",
+              "pages": [
+                {
+                  "cid": 42455928609,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "⚡️ 你 是 刀 儿 我 是 瓜 ⚡️",
+                  "duration": 277,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

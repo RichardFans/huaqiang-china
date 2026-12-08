@@ -1,30 +1,30 @@
 # 跟踪报告（自动生成）
 
-- 生成时间：2026-11-28T02:49:05+00:00
-- 刷新条目：196（变化 196）
-- 双面交叉验证：一致 0/8，不一致 0（人工核），页面不可解析 8，API 失败 0
+- 生成时间：2026-12-08T03:59:31+00:00
+- 刷新条目：225（变化 224）
+- 双面交叉验证：一致 5/7，不一致 2（人工核），页面不可解析 0，API 失败 0
 
 ## 7 天播放涨幅榜（Top 20）
 
 | # | 播放 | 7d增量 | 30d增量 | 分级 | 形态 | 标题 |
 |---|---|---|---|---|---|---|
-| 1 | 8,166,896 | — | — | hot | ai-cover | [唱着山歌来买瓜](https://www.bilibili.com/video/BV115oWBnEgB) |
-| 2 | 15,027,612 | — | — | hall | clip | [超 级 压 缩 毛 巾](https://www.bilibili.com/video/BV1184y1W79V) |
-| 3 | 112,064 | — | — | rising | clip | [【能畜没】⚡️忘情牛肉面争夺战⚡️](https://www.bilibili.com/video/BV11W8C66EgF) |
-| 4 | 6,941,395 | — | — | hot | clip | [年货（0分钟空气版）](https://www.bilibili.com/video/BV11k4y147V7) |
-| 5 | 2,661,268 | — | — | hot | clip | [卢本伟买西瓜](https://www.bilibili.com/video/BV11q4y1H76N) |
-| 6 | 2,133,691 | — | — | hot | clip | [【特效向】超 能 饭 局-不太聪明的枕套](https://www.bilibili.com/video/BV12P4y1p7Vv) |
-| 7 | 1,660,222 | — | — | hot | clip | [这是我弟弟萝卜纸巾猫](https://www.bilibili.com/video/BV12RvkBEETH) |
-| 8 | 215,843 | — | — | rising | clip | [华强买瓜之咏叹调《萨日朗》 瓜之交响乐团经典曲目](https://www.bilibili.com/video/BV133Vb6vEx2) |
-| 9 | 6,303,009 | — | — | hot | clip | [瓜摊监狱兔](https://www.bilibili.com/video/BV13CE26NEmn) |
-| 10 | 442,275 | — | — | rising | ai-cover | [霸道穷鬼宋老虎【AI MV大赛】](https://www.bilibili.com/video/BV13Fsb6AEyU) |
-| 11 | 536,873 | — | — | rising | clip | [服务员华强2.0](https://www.bilibili.com/video/BV1444B6pEA3) |
-| 12 | 4,623,558 | — | — | hot | clip | [他说的全是我的词儿啊！！！](https://www.bilibili.com/video/BV149ocBsEH1) |
-| 13 | 2,904,596 | — | — | hot | ai-cover | [⚡赵本山，乡村爱情的《波西米亚狂想曲》⚡【AI MV大赛】](https://www.bilibili.com/video/BV14zHV6zE9m) |
-| 14 | 7,614,619 | — | — | hot | clip | [郝哥旋转一分钟.avi](https://www.bilibili.com/video/BV1514y1n7ZE) |
-| 15 | 6,286,572 | — | — | hot | clip | [b 站 热 度 年 度 总 结 ☆【年度套娃2021】](https://www.bilibili.com/video/BV1534y197WX) |
-| 16 | 7,523,247 | — | — | hot | clip | [《我的数学老师会玩原神》](https://www.bilibili.com/video/BV15DquYnEpL) |
-| 17 | 51,190,783 | — | — | hall | clip | [⚡萨 日 朗！！！⚡](https://www.bilibili.com/video/BV15L411p7M8) |
-| 18 | 2,555,703 | — | — | hot | guichu | [找 茬 专 家 4](https://www.bilibili.com/video/BV15L4y1673u) |
-| 19 | 1,843,415 | — | — | hot | clip | [华强三天没吃饭，就为了宋老虎这顿！](https://www.bilibili.com/video/BV15NojBVEsq) |
-| 20 | 7,730,570 | — | — | hot | clip | [胡 言 乱 语](https://www.bilibili.com/video/BV15q4y197TJ) |
+| 1 | 2,720,545 | 603,730 | — | rising | clip | [华强等了宋老虎30年](https://www.bilibili.com/video/BV1SFyDznEAZ) |
+| 2 | 1,112,828 | 396,820 | — | rising | clip | [当你压力大的时候不妨看看刘宇宁#刘华强 #李宏伟 #高启盛](https://www.bilibili.com/video/BV1xd4n6zEc8) |
+| 3 | 1,249,468 | 310,986 | — | rising | clip | [点开之前没想到这么逆天](https://www.bilibili.com/video/BV16xWe6dEfU) |
+| 4 | 15,245,609 | 308,313 | — | hall | clip | [郝 哥 不 在](https://www.bilibili.com/video/BV1RwdhBmE3M) |
+| 5 | 1,038,216 | 292,236 | — | rising | clip | [刘华强有多能装？差点被抓，却只被警察当成无名小卒？！【一千零一部】](https://www.bilibili.com/video/BV1HEy8zmEe5) |
+| 6 | 3,731,822 | 217,852 | — | hot | guichu | [鬼畜区天下第一好](https://www.bilibili.com/video/BV1rksz65ERk) |
+| 7 | 2,969,853 | 192,420 | — | hot | clip | [9.1分国产黑帮神作！全城警力，他却跟警察谈笑风生？【一千零一部】](https://www.bilibili.com/video/BV1K2sV62EVW) |
+| 8 | 1,105,710 | 178,341 | — | rising | clip | [刘华强在黑道做慈善？二十万赔偿款说不要就不要【一千零一部】](https://www.bilibili.com/video/BV1gCsS6WEE6) |
+| 9 | 6,314,255 | 161,087 | — | hot | clip | [郝 哥 不 在 2.0](https://www.bilibili.com/video/BV1MEME6pEcc) |
+| 10 | 441,494 | 140,078 | — | rising | clip | [《灭霸的爸爸叫灭建国》  灭霸演唱会](https://www.bilibili.com/video/BV1SJWQ69E8y) |
+| 11 | 605,380 | 118,674 | — | rising | clip | [这瓜熟不熟  有呢么重要吗](https://www.bilibili.com/video/BV1EJx96JE7Y) |
+| 12 | 7,204,140 | 100,037 | — | hot | clip | [华强见宋老虎 但是唱跳RAP 【多梦综合征】【AI音乐宇宙】](https://www.bilibili.com/video/BV1Hy4k64Erk) |
+| 13 | 540,757 | 98,482 | — | rising | ai-cover | [霸道穷鬼宋老虎【AI MV大赛】](https://www.bilibili.com/video/BV13Fsb6AEyU) |
+| 14 | 7,484,776 | 96,352 | — | hot | clip | [操 控 买 瓜](https://www.bilibili.com/video/BV1vwLX6yEM2) |
+| 15 | 1,294,083 | 90,242 | — | hot | clip | [华强最客气的一次！](https://www.bilibili.com/video/BV1wU4d6wEnh) |
+| 16 | 498,566 | 88,259 | — | rising | clip | [无能的宋老虎](https://www.bilibili.com/video/BV1bBWt6WEn3) |
+| 17 | 1,018,935 | 81,576 | — | rising | clip | [老虎请客，但死神来了](https://www.bilibili.com/video/BV1QA4a6yEQb) |
+| 18 | 614,020 | 77,147 | — | rising | clip | [服务员华强2.0](https://www.bilibili.com/video/BV1444B6pEA3) |
+| 19 | 1,907,730 | 64,315 | — | hot | clip | [华强三天没吃饭，就为了宋老虎这顿！](https://www.bilibili.com/video/BV15NojBVEsq) |
+| 20 | 7,794,858 | 64,288 | — | hot | clip | [胡 言 乱 语](https://www.bilibili.com/video/BV15q4y197TJ) |

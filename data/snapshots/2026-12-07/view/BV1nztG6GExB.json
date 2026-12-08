@@ -1,0 +1,809 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1nztG6GExB",
+    "aid": 117196739052100,
+    "videos": 1,
+    "tid": 21,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 3,
+    "pic": "http://i2.hdslb.com/bfs/archive/f8d2a393954b1136f9b1d9983544d532733763e7.jpg",
+    "title": "瓜 摊 合 影",
+    "pubdate": 1788309240,
+    "ctime": 1788280402,
+    "desc": "这个作品是我这一阶段买瓜二创的最后一个作品\n完成度比较差，且着看吧",
+    "desc_v2": [
+      {
+        "raw_text": "这个作品是我这一阶段买瓜二创的最后一个作品\n完成度比较差，且着看吧",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 151,
+    "mission_id": 4067773,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 1442443943,
+      "name": "小颠牛",
+      "face": "https://i2.hdslb.com/bfs/face/6916b8095566637a42a5a22c6787c1b4b14766c0.jpg"
+    },
+    "stat": {
+      "aid": 117196739052100,
+      "view": 6208,
+      "danmaku": 15,
+      "reply": 20,
+      "favorite": 152,
+      "coin": 30,
+      "share": 8,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 222,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "含AI生成内容",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 41501854607,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 8849978,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 41501854607,
+        "page": 1,
+        "from": "vupload",
+        "part": "瓜 摊 合 影",
+        "duration": 151,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i0.hdslb.com/bfs/storyff/_00003fbd0dhwdmwyw29am695a55r58b_firsti.jpg",
+        "ctime": 1788280402,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 8849978,
+      "title": "剧情向买瓜二创",
+      "cover": "https://archive.biliimg.com/bfs/archive/9630b14258f48a204e5f50c07aeac42aaf81c690.jpg",
+      "mid": 1442443943,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 8849978,
+        "view": 1208898,
+        "danmaku": 2337,
+        "reply": 1769,
+        "fav": 6565,
+        "coin": 2281,
+        "share": 6762,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 31208,
+        "vt": 0,
+        "vv": 1208898
+      },
+      "ep_count": 6,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 8849978,
+          "id": 9867038,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 8849978,
+              "section_id": 9867038,
+              "id": 216567563,
+              "aid": 117103088635227,
+              "cid": 40964721966,
+              "title": "牛来买瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 117103088635227,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/71ba94d2ba463e26da3fe5016b3975f89a909751.jpg",
+                "title": "牛来买瓜",
+                "pubdate": 1786851467,
+                "ctime": 1786851467,
+                "desc": "",
+                "state": 0,
+                "duration": 172,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1442443943,
+                  "name": "小颠牛",
+                  "face": "https://i2.hdslb.com/bfs/face/6916b8095566637a42a5a22c6787c1b4b14766c0.jpg"
+                },
+                "stat": {
+                  "aid": 117103088635227,
+                  "view": 900159,
+                  "danmaku": 1710,
+                  "reply": 1569,
+                  "fav": 5009,
+                  "coin": 1827,
+                  "share": 6489,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 26111,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 900159
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40964721966,
+                "page": 1,
+                "from": "vupload",
+                "part": "bullox",
+                "duration": 172,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1VybU6BE2v",
+              "pages": [
+                {
+                  "cid": 40964721966,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "bullox",
+                  "duration": 172,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8849978,
+              "section_id": 9867038,
+              "id": 216567564,
+              "aid": 117089029326689,
+              "cid": 40883848696,
+              "title": "【AI买瓜】小 弟 主 演",
+              "attribute": 0,
+              "arc": {
+                "aid": 117089029326689,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/027e5b7a3e934790a3be7b757778345f97d25f66.jpg",
+                "title": "【AI买瓜】小 弟 主 演",
+                "pubdate": 1786636909,
+                "ctime": 1786636909,
+                "desc": "",
+                "state": 0,
+                "duration": 236,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1442443943,
+                  "name": "小颠牛",
+                  "face": "https://i2.hdslb.com/bfs/face/6916b8095566637a42a5a22c6787c1b4b14766c0.jpg"
+                },
+                "stat": {
+                  "aid": 117089029326689,
+                  "view": 180642,
+                  "danmaku": 151,
+                  "reply": 63,
+                  "fav": 681,
+                  "coin": 220,
+                  "share": 138,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 2694,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 180642
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40883848696,
+                "page": 1,
+                "from": "vupload",
+                "part": "【AI买瓜】演 不 下 去 了",
+                "duration": 236,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1sugs6zEvz",
+              "pages": [
+                {
+                  "cid": 40883848696,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "【AI买瓜】演 不 下 去 了",
+                  "duration": 236,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8849978,
+              "section_id": 9867038,
+              "id": 216567565,
+              "aid": 117012541997964,
+              "cid": 40460748408,
+              "title": "就 要 你 收 摊",
+              "attribute": 0,
+              "arc": {
+                "aid": 117012541997964,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/2606da8b8dead27a270d8e2d2c39ff1fbccae8a4.jpg",
+                "title": "就 要 你 收 摊",
+                "pubdate": 1785469849,
+                "ctime": 1785469849,
+                "desc": "",
+                "state": 0,
+                "duration": 216,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1442443943,
+                  "name": "小颠牛",
+                  "face": "https://i2.hdslb.com/bfs/face/6916b8095566637a42a5a22c6787c1b4b14766c0.jpg"
+                },
+                "stat": {
+                  "aid": 117012541997964,
+                  "view": 38180,
+                  "danmaku": 36,
+                  "reply": 15,
+                  "fav": 174,
+                  "coin": 56,
+                  "share": 16,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 488,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 38180
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40460748408,
+                "page": 1,
+                "from": "vupload",
+                "part": "就 要 你 收 摊",
+                "duration": 216,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1PmGc6VETk",
+              "pages": [
+                {
+                  "cid": 40460748408,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "就 要 你 收 摊",
+                  "duration": 216,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8849978,
+              "section_id": 9867038,
+              "id": 216567566,
+              "aid": 116996586931849,
+              "cid": 40386692549,
+              "title": "等 待 郝 哥",
+              "attribute": 0,
+              "arc": {
+                "aid": 116996586931849,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/2f0111785da38d77c6cb2d37652a18aa65801e48.jpg",
+                "title": "等 待 郝 哥",
+                "pubdate": 1785226395,
+                "ctime": 1785226395,
+                "desc": "",
+                "state": 0,
+                "duration": 1978,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1442443943,
+                  "name": "小颠牛",
+                  "face": "https://i2.hdslb.com/bfs/face/6916b8095566637a42a5a22c6787c1b4b14766c0.jpg"
+                },
+                "stat": {
+                  "aid": 116996586931849,
+                  "view": 42928,
+                  "danmaku": 208,
+                  "reply": 51,
+                  "fav": 290,
+                  "coin": 74,
+                  "share": 27,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 645,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 42928
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40386692549,
+                "page": 1,
+                "from": "vupload",
+                "part": "更短的版本",
+                "duration": 805,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1280,
+                  "height": 720,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1B83v6fEh4",
+              "pages": [
+                {
+                  "cid": 40386692549,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "更短的版本",
+                  "duration": 805,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1280,
+                    "height": 720,
+                    "rotate": 0
+                  }
+                },
+                {
+                  "cid": 40386756790,
+                  "page": 2,
+                  "from": "vupload",
+                  "part": "原始的版本",
+                  "duration": 1173,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1280,
+                    "height": 720,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8849978,
+              "section_id": 9867038,
+              "id": 217247723,
+              "aid": 117120000069003,
+              "cid": 41050443192,
+              "title": "牛又来买瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 117120000069003,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/85b9f664d9ef92d149397d659f8fd84325e63635.jpg",
+                "title": "牛又来买瓜",
+                "pubdate": 1787109536,
+                "ctime": 1787109536,
+                "desc": "",
+                "state": 0,
+                "duration": 232,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1442443943,
+                  "name": "小颠牛",
+                  "face": "https://i2.hdslb.com/bfs/face/6916b8095566637a42a5a22c6787c1b4b14766c0.jpg"
+                },
+                "stat": {
+                  "aid": 117120000069003,
+                  "view": 40782,
+                  "danmaku": 217,
+                  "reply": 51,
+                  "fav": 259,
+                  "coin": 74,
+                  "share": 84,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1048,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 40782
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 41050443192,
+                "page": 1,
+                "from": "vupload",
+                "part": "牛又来买瓜",
+                "duration": 232,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1nJ8j6bEDp",
+              "pages": [
+                {
+                  "cid": 41050443192,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "牛又来买瓜",
+                  "duration": 232,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8849978,
+              "section_id": 9867038,
+              "id": 220106996,
+              "aid": 117196739052100,
+              "cid": 41501854607,
+              "title": "瓜 摊 合 影",
+              "attribute": 2,
+              "arc": {
+                "aid": 117196739052100,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/f8d2a393954b1136f9b1d9983544d532733763e7.jpg",
+                "title": "瓜 摊 合 影",
+                "pubdate": 1788309240,
+                "ctime": 1788309240,
+                "desc": "",
+                "state": 0,
+                "duration": 151,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1442443943,
+                  "name": "小颠牛",
+                  "face": "https://i2.hdslb.com/bfs/face/6916b8095566637a42a5a22c6787c1b4b14766c0.jpg"
+                },
+                "stat": {
+                  "aid": 117196739052100,
+                  "view": 6208,
+                  "danmaku": 15,
+                  "reply": 20,
+                  "fav": 152,
+                  "coin": 30,
+                  "share": 8,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 222,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 6208
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 41501854607,
+                "page": 1,
+                "from": "vupload",
+                "part": "瓜 摊 合 影",
+                "duration": 151,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1nztG6GExB",
+              "pages": [
+                {
+                  "cid": 41501854607,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "瓜 摊 合 影",
+                  "duration": 151,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

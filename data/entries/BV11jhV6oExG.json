@@ -1,0 +1,73 @@
+{
+  "bvid": "BV11jhV6oExG",
+  "aid": 117155131562821,
+  "title": "当铜人千方百计想让你过关",
+  "owner": {
+    "mid": 3546845007580071,
+    "name": "LuminaSymph"
+  },
+  "pubdate": "2026-08-25T08:14:06Z",
+  "duration_s": 172,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "zhengfu-other"
+  ],
+  "scene_evidence": "仅检索词『征服 鬼畜』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 830,232 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i2.hdslb.com/bfs/archive/cb3dd76692289e100451fee59b9e5e8087a8ae3a.jpg",
+  "cover_evidence": "mined: api-view@2026-12-07",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "征服 鬼畜",
+    "order": "click",
+    "captured_at": "2026-12-07T02:26:59.816202Z"
+  },
+  "first_seen": "2026-12-07T02:26:59.816202Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T02:26:59.816202Z",
+      "endpoint": "api-view",
+      "view": 830232,
+      "like": 34206,
+      "coin": 1699,
+      "favorite": 6838,
+      "share": 1375,
+      "danmaku": 1513,
+      "reply": 498
+    },
+    {
+      "captured_at": "2026-12-08T03:59:31.929196Z",
+      "endpoint": "api-view",
+      "view": 830418,
+      "like": 34213,
+      "coin": 1700,
+      "favorite": 6835,
+      "share": 1376,
+      "danmaku": 1513,
+      "reply": 498
+    },
+    {
+      "captured_at": "2026-12-08T04:04:10.726796Z",
+      "endpoint": "page-state",
+      "view": 830418,
+      "like": 34213,
+      "coin": 1700,
+      "favorite": 6835,
+      "share": 1376,
+      "danmaku": 1513,
+      "reply": 498
+    }
+  ],
+  "notes": ""
+}

@@ -1,0 +1,63 @@
+{
+  "bvid": "BV1iUu66NEbn",
+  "aid": 117077906163435,
+  "title": "华强买瓜，但所有的东西都会自爆",
+  "owner": {
+    "mid": 3707024089025046,
+    "name": "威廉不败"
+  },
+  "pubdate": "2026-08-12T00:00:00Z",
+  "duration_s": 158,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua",
+    "zhengfu-other"
+  ],
+  "scene_evidence": "标题显式命中桥段词（maigua）；检索词『征服 鬼畜』补全",
+  "scene_status": "confirmed",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 121,822 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i1.hdslb.com/bfs/archive/ccb323d2268f62387b7ef73dd339a0b281905290.jpg",
+  "cover_evidence": "mined: api-view@2026-12-07",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "征服 鬼畜",
+    "order": "click",
+    "captured_at": "2026-12-07T02:26:59.816202Z"
+  },
+  "first_seen": "2026-12-07T02:26:59.816202Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T02:26:59.816202Z",
+      "endpoint": "api-view",
+      "view": 121822,
+      "like": 3748,
+      "coin": 125,
+      "favorite": 1955,
+      "share": 175,
+      "danmaku": 251,
+      "reply": 149
+    },
+    {
+      "captured_at": "2026-12-08T03:59:31.929196Z",
+      "endpoint": "api-view",
+      "view": 121975,
+      "like": 3750,
+      "coin": 125,
+      "favorite": 1956,
+      "share": 175,
+      "danmaku": 251,
+      "reply": 149
+    }
+  ],
+  "notes": ""
+}

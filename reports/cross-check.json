@@ -1,34 +1,254 @@
 [
   {
     "bvid": "BV115oWBnEgB",
-    "result": "page-unparseable"
+    "result": "mismatch",
+    "ai_label": true,
+    "api": {
+      "captured_at": "2026-12-08T04:04:04.318199Z",
+      "endpoint": "api-view",
+      "view": 8198970,
+      "like": 623563,
+      "coin": 287116,
+      "favorite": 180409,
+      "share": 87102,
+      "danmaku": 22056,
+      "reply": 18103
+    },
+    "page": {
+      "captured_at": "2026-12-08T04:04:06.074042Z",
+      "endpoint": "page-state",
+      "view": 8198970,
+      "like": 623562,
+      "coin": 287116,
+      "favorite": 180409,
+      "share": 87102,
+      "danmaku": 22056,
+      "reply": 18103
+    },
+    "diff": {
+      "view": 0,
+      "like": 1,
+      "coin": 0,
+      "favorite": 0,
+      "share": 0,
+      "danmaku": 0,
+      "reply": 0
+    }
   },
   {
     "bvid": "BV1184y1W79V",
-    "result": "page-unparseable"
+    "result": "mismatch",
+    "ai_label": false,
+    "api": {
+      "captured_at": "2026-12-08T04:04:06.626065Z",
+      "endpoint": "api-view",
+      "view": 15031286,
+      "like": 1110865,
+      "coin": 175414,
+      "favorite": 290710,
+      "share": 105147,
+      "danmaku": 52067,
+      "reply": 7692
+    },
+    "page": {
+      "captured_at": "2026-12-08T04:04:08.359418Z",
+      "endpoint": "page-state",
+      "view": 15031286,
+      "like": 1110864,
+      "coin": 175414,
+      "favorite": 290710,
+      "share": 105147,
+      "danmaku": 52067,
+      "reply": 7692
+    },
+    "diff": {
+      "view": 0,
+      "like": 1,
+      "coin": 0,
+      "favorite": 0,
+      "share": 0,
+      "danmaku": 0,
+      "reply": 0
+    }
   },
   {
-    "bvid": "BV11W8C66EgF",
-    "result": "page-unparseable"
+    "bvid": "BV11jhV6oExG",
+    "result": "consistent",
+    "ai_label": false,
+    "api": {
+      "captured_at": "2026-12-08T04:04:09.303664Z",
+      "endpoint": "api-view",
+      "view": 830418,
+      "like": 34213,
+      "coin": 1700,
+      "favorite": 6835,
+      "share": 1376,
+      "danmaku": 1513,
+      "reply": 498
+    },
+    "page": {
+      "captured_at": "2026-12-08T04:04:10.726796Z",
+      "endpoint": "page-state",
+      "view": 830418,
+      "like": 34213,
+      "coin": 1700,
+      "favorite": 6835,
+      "share": 1376,
+      "danmaku": 1513,
+      "reply": 498
+    },
+    "diff": {
+      "view": 0,
+      "like": 0,
+      "coin": 0,
+      "favorite": 0,
+      "share": 0,
+      "danmaku": 0,
+      "reply": 0
+    }
   },
   {
     "bvid": "BV11k4y147V7",
-    "result": "page-unparseable"
+    "result": "consistent",
+    "ai_label": false,
+    "api": {
+      "captured_at": "2026-12-08T04:04:11.491202Z",
+      "endpoint": "api-view",
+      "view": 6943026,
+      "like": 211212,
+      "coin": 93207,
+      "favorite": 308069,
+      "share": 8351,
+      "danmaku": 70210,
+      "reply": 2004
+    },
+    "page": {
+      "captured_at": "2026-12-08T04:04:13.070759Z",
+      "endpoint": "page-state",
+      "view": 6943026,
+      "like": 211212,
+      "coin": 93207,
+      "favorite": 308069,
+      "share": 8351,
+      "danmaku": 70210,
+      "reply": 2004
+    },
+    "diff": {
+      "view": 0,
+      "like": 0,
+      "coin": 0,
+      "favorite": 0,
+      "share": 0,
+      "danmaku": 0,
+      "reply": 0
+    }
   },
   {
     "bvid": "BV11q4y1H76N",
-    "result": "page-unparseable"
+    "result": "consistent",
+    "ai_label": false,
+    "api": {
+      "captured_at": "2026-12-08T04:04:13.857088Z",
+      "endpoint": "api-view",
+      "view": 2661459,
+      "like": 174466,
+      "coin": 37294,
+      "favorite": 42189,
+      "share": 23866,
+      "danmaku": 9557,
+      "reply": 2100
+    },
+    "page": {
+      "captured_at": "2026-12-08T04:04:15.597930Z",
+      "endpoint": "page-state",
+      "view": 2661459,
+      "like": 174466,
+      "coin": 37294,
+      "favorite": 42189,
+      "share": 23866,
+      "danmaku": 9557,
+      "reply": 2100
+    },
+    "diff": {
+      "view": 0,
+      "like": 0,
+      "coin": 0,
+      "favorite": 0,
+      "share": 0,
+      "danmaku": 0,
+      "reply": 0
+    }
   },
   {
     "bvid": "BV12P4y1p7Vv",
-    "result": "page-unparseable"
+    "result": "consistent",
+    "ai_label": false,
+    "api": {
+      "captured_at": "2026-12-08T04:04:16.217999Z",
+      "endpoint": "api-view",
+      "view": 2133747,
+      "like": 144095,
+      "coin": 14010,
+      "favorite": 28272,
+      "share": 10887,
+      "danmaku": 1264,
+      "reply": 841
+    },
+    "page": {
+      "captured_at": "2026-12-08T04:04:17.980484Z",
+      "endpoint": "page-state",
+      "view": 2133747,
+      "like": 144095,
+      "coin": 14010,
+      "favorite": 28272,
+      "share": 10887,
+      "danmaku": 1264,
+      "reply": 841
+    },
+    "diff": {
+      "view": 0,
+      "like": 0,
+      "coin": 0,
+      "favorite": 0,
+      "share": 0,
+      "danmaku": 0,
+      "reply": 0
+    }
   },
   {
     "bvid": "BV12RvkBEETH",
-    "result": "page-unparseable"
-  },
-  {
-    "bvid": "BV133Vb6vEx2",
-    "result": "page-unparseable"
+    "result": "consistent",
+    "ai_label": false,
+    "api": {
+      "captured_at": "2026-12-08T04:04:18.718274Z",
+      "endpoint": "api-view",
+      "view": 1660400,
+      "like": 81680,
+      "coin": 3168,
+      "favorite": 10076,
+      "share": 5745,
+      "danmaku": 489,
+      "reply": 929
+    },
+    "page": {
+      "captured_at": "2026-12-08T04:04:20.269870Z",
+      "endpoint": "page-state",
+      "view": 1660400,
+      "like": 81680,
+      "coin": 3168,
+      "favorite": 10076,
+      "share": 5745,
+      "danmaku": 489,
+      "reply": 929
+    },
+    "diff": {
+      "view": 0,
+      "like": 0,
+      "coin": 0,
+      "favorite": 0,
+      "share": 0,
+      "danmaku": 0,
+      "reply": 0
+    }
   }
 ]

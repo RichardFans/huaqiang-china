@@ -1,0 +1,62 @@
+{
+  "bvid": "BV1JsxZ6aESV",
+  "aid": 117561643501418,
+  "title": "⚡️鬼 畜 者 联 盟！宗 主 华 强 大 战 杰 霸⚡️",
+  "owner": {
+    "mid": 37439823,
+    "name": "Crazy-face"
+  },
+  "pubdate": "2026-11-05T03:17:18Z",
+  "duration_s": 179,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "仅检索词『刘华强』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "guichu",
+  "form_status": "auto",
+  "form_evidence": "空格标题（鬼畜区命名文化特征，启发式，待复核）",
+  "tier": "hot",
+  "tier_basis": "播放 1,418,339 ≥ 100万（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i1.hdslb.com/bfs/archive/860ec73c240fa7cd72bcc57bd09a40aac2edf30c.jpg",
+  "cover_evidence": "mined: api-view@2026-12-07",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "刘华强",
+    "order": "click",
+    "captured_at": "2026-12-07T02:26:59.816202Z"
+  },
+  "first_seen": "2026-12-07T02:26:59.816202Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-07T02:26:59.816202Z",
+      "endpoint": "api-view",
+      "view": 1418339,
+      "like": 77903,
+      "coin": 4725,
+      "favorite": 15539,
+      "share": 4363,
+      "danmaku": 1399,
+      "reply": 1167
+    },
+    {
+      "captured_at": "2026-12-08T03:59:31.929196Z",
+      "endpoint": "api-view",
+      "view": 1419709,
+      "like": 77943,
+      "coin": 4730,
+      "favorite": 15548,
+      "share": 4366,
+      "danmaku": 1401,
+      "reply": 1166
+    }
+  ],
+  "notes": ""
+}
