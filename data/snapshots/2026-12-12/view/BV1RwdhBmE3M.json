@@ -1,0 +1,809 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1RwdhBmE3M",
+    "aid": 116413696120273,
+    "videos": 1,
+    "tid": 216,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i2.hdslb.com/bfs/archive/b660ad582fae56bb06b4029e49dc83302864f6d4.jpg",
+    "title": "郝 哥 不 在",
+    "pubdate": 1776332255,
+    "ctime": 1776332255,
+    "desc": "",
+    "desc_v2": null,
+    "state": 0,
+    "duration": 214,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 1,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 438256074,
+      "name": "岩罗Crv",
+      "face": "https://i0.hdslb.com/bfs/face/3f702a05259a61c744ff68653443bc3fa02fed3c.jpg"
+    },
+    "stat": {
+      "aid": 116413696120273,
+      "view": 15831967,
+      "danmaku": 44398,
+      "reply": 23319,
+      "favorite": 340056,
+      "coin": 420017,
+      "share": 176927,
+      "now_rank": 0,
+      "his_rank": 1,
+      "like": 1035387,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "作者声明：该视频使用人工智能合成技术",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 37552197209,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 9765160,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 37552197209,
+        "page": 1,
+        "from": "vupload",
+        "part": "郝 哥 不 在",
+        "duration": 214,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/_00003qd818pb7lhhu2pgok6jazba51b_firsti.jpg",
+        "ctime": 1776332255,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 9765160,
+      "title": "AI喜剧二创-岩罗Crv",
+      "cover": "https://archive.biliimg.com/bfs/archive/e367c75f9b6e2010015fe456280af8b74b242373.jpg",
+      "mid": 438256074,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 9765160,
+        "view": 47431520,
+        "danmaku": 90678,
+        "reply": 64153,
+        "fav": 1010815,
+        "coin": 1165998,
+        "share": 683472,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 3280404,
+        "vt": 0,
+        "vv": 47431520
+      },
+      "ep_count": 6,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 9765160,
+          "id": 10961046,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 9765160,
+              "section_id": 10961046,
+              "id": 238308906,
+              "aid": 117754480827085,
+              "cid": 44298866008,
+              "title": "沈腾·斯内普在霍格沃茨的第一堂课",
+              "attribute": 0,
+              "arc": {
+                "aid": 117754480827085,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/ce7369b28d2107cb813849df6fdcc08b6ddc59bb.jpg",
+                "title": "沈腾·斯内普在霍格沃茨的第一堂课",
+                "pubdate": 1796791296,
+                "ctime": 1796791296,
+                "desc": "",
+                "state": 0,
+                "duration": 255,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 438256074,
+                  "name": "岩罗Crv",
+                  "face": "https://i0.hdslb.com/bfs/face/3f702a05259a61c744ff68653443bc3fa02fed3c.jpg"
+                },
+                "stat": {
+                  "aid": 117754480827085,
+                  "view": 9458331,
+                  "danmaku": 9504,
+                  "reply": 21475,
+                  "fav": 331258,
+                  "coin": 369679,
+                  "share": 234891,
+                  "now_rank": 0,
+                  "his_rank": 1,
+                  "like": 889385,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 9458331
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 44298866008,
+                "page": 1,
+                "from": "vupload",
+                "part": "沈腾·斯内普在霍格沃茨的第一堂课",
+                "duration": 255,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2520,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1uPCvzzEGC",
+              "pages": [
+                {
+                  "cid": 44298866008,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "沈腾·斯内普在霍格沃茨的第一堂课",
+                  "duration": 255,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2520,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9765160,
+              "section_id": 10961046,
+              "id": 238308912,
+              "aid": 116413696120273,
+              "cid": 37552197209,
+              "title": "郝 哥 不 在",
+              "attribute": 0,
+              "arc": {
+                "aid": 116413696120273,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/b660ad582fae56bb06b4029e49dc83302864f6d4.jpg",
+                "title": "郝 哥 不 在",
+                "pubdate": 1776332255,
+                "ctime": 1776332255,
+                "desc": "",
+                "state": 0,
+                "duration": 214,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 438256074,
+                  "name": "岩罗Crv",
+                  "face": "https://i0.hdslb.com/bfs/face/3f702a05259a61c744ff68653443bc3fa02fed3c.jpg"
+                },
+                "stat": {
+                  "aid": 116413696120273,
+                  "view": 15831967,
+                  "danmaku": 44398,
+                  "reply": 23319,
+                  "fav": 340056,
+                  "coin": 420017,
+                  "share": 176927,
+                  "now_rank": 0,
+                  "his_rank": 1,
+                  "like": 1035387,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 15831967
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37552197209,
+                "page": 1,
+                "from": "vupload",
+                "part": "郝 哥 不 在",
+                "duration": 214,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1RwdhBmE3M",
+              "pages": [
+                {
+                  "cid": 37552197209,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "郝 哥 不 在",
+                  "duration": 214,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9765160,
+              "section_id": 10961046,
+              "id": 238308911,
+              "aid": 116765011221350,
+              "cid": 39214123297,
+              "title": "操 控 买 瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 116765011221350,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/04e711636e551d2a581322fb9b21c4916ab63bfa.jpg",
+                "title": "操 控 买 瓜",
+                "pubdate": 1781692838,
+                "ctime": 1781692838,
+                "desc": "",
+                "state": 0,
+                "duration": 200,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 438256074,
+                  "name": "岩罗Crv",
+                  "face": "https://i0.hdslb.com/bfs/face/3f702a05259a61c744ff68653443bc3fa02fed3c.jpg"
+                },
+                "stat": {
+                  "aid": 116765011221350,
+                  "view": 7685507,
+                  "danmaku": 29611,
+                  "reply": 7479,
+                  "fav": 144377,
+                  "coin": 173090,
+                  "share": 44277,
+                  "now_rank": 0,
+                  "his_rank": 3,
+                  "like": 476771,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 7685507
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 39214123297,
+                "page": 1,
+                "from": "vupload",
+                "part": "操控买瓜",
+                "duration": 200,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2160,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1vwLX6yEM2",
+              "pages": [
+                {
+                  "cid": 39214123297,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "操控买瓜",
+                  "duration": 200,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2160,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9765160,
+              "section_id": 10961046,
+              "id": 238308910,
+              "aid": 117081043374463,
+              "cid": 40834568130,
+              "title": "臣妾要线上告发熹贵妃",
+              "attribute": 0,
+              "arc": {
+                "aid": 117081043374463,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/6e30fea322890f093b0d3771195d85a839417a94.jpg",
+                "title": "臣妾要线上告发熹贵妃",
+                "pubdate": 1786515166,
+                "ctime": 1786515166,
+                "desc": "",
+                "state": 0,
+                "duration": 194,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 438256074,
+                  "name": "岩罗Crv",
+                  "face": "https://i0.hdslb.com/bfs/face/3f702a05259a61c744ff68653443bc3fa02fed3c.jpg"
+                },
+                "stat": {
+                  "aid": 117081043374463,
+                  "view": 5119646,
+                  "danmaku": 2706,
+                  "reply": 5796,
+                  "fav": 89272,
+                  "coin": 86684,
+                  "share": 116354,
+                  "now_rank": 0,
+                  "his_rank": 14,
+                  "like": 382493,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 5119646
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40834568130,
+                "page": 1,
+                "from": "vupload",
+                "part": "臣妾要线上告发熹贵妃",
+                "duration": 194,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1320,
+                  "height": 2868,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1BsgV6fEv9",
+              "pages": [
+                {
+                  "cid": 40834568130,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "臣妾要线上告发熹贵妃",
+                  "duration": 194,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1320,
+                    "height": 2868,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9765160,
+              "section_id": 10961046,
+              "id": 238308908,
+              "aid": 117602949076857,
+              "cid": 43542775855,
+              "title": "臣妾要线上告发熹贵妃 2.0",
+              "attribute": 0,
+              "arc": {
+                "aid": 117602949076857,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/307cf2c8253410ed08169aa98238f46c80419859.jpg",
+                "title": "臣妾要线上告发熹贵妃 2.0",
+                "pubdate": 1794479042,
+                "ctime": 1794479042,
+                "desc": "",
+                "state": 0,
+                "duration": 243,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 438256074,
+                  "name": "岩罗Crv",
+                  "face": "https://i0.hdslb.com/bfs/face/3f702a05259a61c744ff68653443bc3fa02fed3c.jpg"
+                },
+                "stat": {
+                  "aid": 117602949076857,
+                  "view": 4651089,
+                  "danmaku": 2190,
+                  "reply": 3248,
+                  "fav": 66531,
+                  "coin": 87449,
+                  "share": 73021,
+                  "now_rank": 0,
+                  "his_rank": 7,
+                  "like": 300297,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 4651089
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 43542775855,
+                "page": 1,
+                "from": "vupload",
+                "part": "臣妾要线上告发熹贵妃 2.0",
+                "duration": 243,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1320,
+                  "height": 2868,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1PZWR6xEqv",
+              "pages": [
+                {
+                  "cid": 43542775855,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "臣妾要线上告发熹贵妃 2.0",
+                  "duration": 243,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1320,
+                    "height": 2868,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9765160,
+              "section_id": 10961046,
+              "id": 238308909,
+              "aid": 117160835816129,
+              "cid": 41284535008,
+              "title": "臣妾要自己私通自己【B站笑点大赛】",
+              "attribute": 0,
+              "arc": {
+                "aid": 117160835816129,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/ba0c8b009561d86ae9b15734ad094bcde8f4f561.jpg",
+                "title": "臣妾要自己私通自己【B站笑点大赛】",
+                "pubdate": 1787732824,
+                "ctime": 1787732824,
+                "desc": "",
+                "state": 0,
+                "duration": 144,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 438256074,
+                  "name": "岩罗Crv",
+                  "face": "https://i0.hdslb.com/bfs/face/3f702a05259a61c744ff68653443bc3fa02fed3c.jpg"
+                },
+                "stat": {
+                  "aid": 117160835816129,
+                  "view": 4684980,
+                  "danmaku": 2269,
+                  "reply": 2836,
+                  "fav": 39321,
+                  "coin": 29079,
+                  "share": 38002,
+                  "now_rank": 0,
+                  "his_rank": 38,
+                  "like": 196078,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 4684980
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 41284535008,
+                "page": 1,
+                "from": "vupload",
+                "part": "臣妾要自己私通自己【B站笑点大赛】",
+                "duration": 144,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1RH896QE2n",
+              "pages": [
+                {
+                  "cid": 41284535008,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "臣妾要自己私通自己【B站笑点大赛】",
+                  "duration": 144,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {
+      "honor": [
+        {
+          "aid": 116413696120273,
+          "type": 2,
+          "desc": "第369期每周必看",
+          "weekly_recommend_num": 369
+        },
+        {
+          "aid": 116413696120273,
+          "type": 3,
+          "desc": "全站排行榜最高第1名",
+          "weekly_recommend_num": 0
+        },
+        {
+          "aid": 116413696120273,
+          "type": 7,
+          "desc": "热门收录",
+          "weekly_recommend_num": 0
+        }
+      ]
+    },
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}
