@@ -1,0 +1,125 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1PP4y1k774",
+    "aid": 905227351,
+    "videos": 1,
+    "tid": 267,
+    "tid_v2": 2024,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i0.hdslb.com/bfs/archive/2087953e10e23e33d7ddcf035e839ccc8beeb830.jpg",
+    "title": "【原版无损纯音乐】征服中郝哥处刑曲BGM竟意外流出？",
+    "pubdate": 1673412700,
+    "ctime": 1673412700,
+    "desc": "音频来自网络，大家可随意抱走使用( ´▽` )",
+    "desc_v2": [
+      {
+        "raw_text": "音频来自网络，大家可随意抱走使用( ´▽` )",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 192,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 553539676,
+      "name": "孬灰YT",
+      "face": "https://i1.hdslb.com/bfs/face/10eb6e2ef9e43ade61d9ca17ea48e4d4d6355df6.jpg"
+    },
+    "stat": {
+      "aid": 905227351,
+      "view": 100134,
+      "danmaku": 203,
+      "reply": 202,
+      "favorite": 3602,
+      "coin": 328,
+      "share": 445,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 3326,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 960827602,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "premiere": null,
+    "teenage_mode": 0,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 960827602,
+        "page": 1,
+        "from": "vupload",
+        "part": "1673412037226.mp4",
+        "duration": 192,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/n230111qn2ykhd0ddi3mxu1raoq8mhla_firsti.jpg",
+        "ctime": 1673412700
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "is_season_display": false,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

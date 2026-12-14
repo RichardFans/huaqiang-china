@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1HbWB63ELd",
+  "aid": 117609475476659,
+  "title": "最新讲解师音乐《滚木狠狠干到底》",
+  "owner": {
+    "mid": 3632313418124040,
+    "name": "洲涂纪"
+  },
+  "pubdate": "2026-11-13T14:05:26Z",
+  "duration_s": 103,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "zhengfu-other"
+  ],
+  "scene_evidence": "仅检索词『征服 鬼畜』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 470,929 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i0.hdslb.com/bfs/archive/5dc78ebda4a4b74e492222b9549099561a129de3.jpg",
+  "cover_evidence": "mined: api-view@2026-12-14",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "征服 鬼畜",
+    "order": "click",
+    "captured_at": "2026-12-14T09:28:42.582674Z"
+  },
+  "first_seen": "2026-12-14T09:28:42.582674Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-14T09:28:42.582674Z",
+      "endpoint": "api-view",
+      "view": 470929,
+      "like": 23510,
+      "coin": 2123,
+      "favorite": 25341,
+      "share": 8219,
+      "danmaku": 835,
+      "reply": 1881
+    }
+  ],
+  "notes": ""
+}

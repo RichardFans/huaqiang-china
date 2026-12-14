@@ -1,0 +1,894 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1FgoiBkEGF",
+    "aid": 116471107884091,
+    "videos": 1,
+    "tid": 216,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i0.hdslb.com/bfs/archive/13ac10d745e8898550f7775c4b343f93a5734302.jpg",
+    "title": "华强买瓜-动漫宫崎骏版本",
+    "pubdate": 1777208360,
+    "ctime": 1777208360,
+    "desc": "",
+    "desc_v2": null,
+    "state": 0,
+    "duration": 116,
+    "mission_id": 4062378,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 476570961,
+      "name": "小飞在摸鱼",
+      "face": "https://i0.hdslb.com/bfs/face/763ff054325ea9c797e143d8eb3814d28295aaf9.jpg"
+    },
+    "stat": {
+      "aid": 116471107884091,
+      "view": 7148,
+      "danmaku": 21,
+      "reply": 38,
+      "favorite": 83,
+      "coin": 10,
+      "share": 15,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 230,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "作者声明：该视频使用人工智能合成技术",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 37852024137,
+    "dimension": {
+      "width": 3840,
+      "height": 2160,
+      "rotate": 0
+    },
+    "season_id": 8014961,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 37852024137,
+        "page": 1,
+        "from": "vupload",
+        "part": "华强买瓜-动漫宫崎骏版本",
+        "duration": 116,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 3840,
+          "height": 2160,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/_000004gnt5i750dks2wslv2dpgrh43b_firsti.jpg",
+        "ctime": 1777208360,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 8014961,
+      "title": "让瓜飞",
+      "cover": "https://archive.biliimg.com/bfs/archive/e4ad7cef586323326a2a8f6a65a70e2741d9b71b.jpg",
+      "mid": 476570961,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 8014961,
+        "view": 17455,
+        "danmaku": 46,
+        "reply": 89,
+        "fav": 239,
+        "coin": 42,
+        "share": 55,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 741,
+        "vt": 0,
+        "vv": 17455
+      },
+      "ep_count": 7,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 8014961,
+          "id": 8905747,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 8014961,
+              "section_id": 8905747,
+              "id": 192314649,
+              "aid": 116492314218757,
+              "cid": 37969136859,
+              "title": "上任瓜城！！！",
+              "attribute": 0,
+              "arc": {
+                "aid": 116492314218757,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/69a2d4e5b7d493658f45853a452b1d595ab60fa6.jpg",
+                "title": "上任瓜城！！！",
+                "pubdate": 1777531672,
+                "ctime": 1777531672,
+                "desc": "",
+                "state": 0,
+                "duration": 59,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 476570961,
+                  "name": "小飞在摸鱼",
+                  "face": "https://i0.hdslb.com/bfs/face/763ff054325ea9c797e143d8eb3814d28295aaf9.jpg"
+                },
+                "stat": {
+                  "aid": 116492314218757,
+                  "view": 303,
+                  "danmaku": 0,
+                  "reply": 3,
+                  "fav": 3,
+                  "coin": 0,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 18,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 303
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37969136859,
+                "page": 1,
+                "from": "vupload",
+                "part": "上任瓜城！！！",
+                "duration": 59,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2880,
+                  "height": 1440,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1BB98B7Erw",
+              "pages": [
+                {
+                  "cid": 37969136859,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "上任瓜城！！！",
+                  "duration": 59,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2880,
+                    "height": 1440,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8014961,
+              "section_id": 8905747,
+              "id": 194403634,
+              "aid": 116543383936379,
+              "cid": 38208341209,
+              "title": "毕加索-华强买瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 116543383936379,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/9226112f2ef77f273cc285806469c7300674fd58.jpg",
+                "title": "毕加索-华强买瓜",
+                "pubdate": 1778311049,
+                "ctime": 1778311049,
+                "desc": "",
+                "state": 0,
+                "duration": 110,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 476570961,
+                  "name": "小飞在摸鱼",
+                  "face": "https://i0.hdslb.com/bfs/face/763ff054325ea9c797e143d8eb3814d28295aaf9.jpg"
+                },
+                "stat": {
+                  "aid": 116543383936379,
+                  "view": 2298,
+                  "danmaku": 15,
+                  "reply": 18,
+                  "fav": 60,
+                  "coin": 9,
+                  "share": 16,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 149,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 2298
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38208341209,
+                "page": 1,
+                "from": "vupload",
+                "part": "毕加索-华强买瓜",
+                "duration": 110,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1eXRQBgEWK",
+              "pages": [
+                {
+                  "cid": 38208341209,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "毕加索-华强买瓜",
+                  "duration": 110,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8014961,
+              "section_id": 8905747,
+              "id": 194403745,
+              "aid": 116528536100098,
+              "cid": 38142741716,
+              "title": "华强买瓜梵高画风--奇奇怪怪的ai镜头",
+              "attribute": 0,
+              "arc": {
+                "aid": 116528536100098,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/1b4b918e2425796d1dbc545ca4b4740a98d33c43.jpg",
+                "title": "华强买瓜梵高画风--奇奇怪怪的ai镜头",
+                "pubdate": 1778084377,
+                "ctime": 1778084377,
+                "desc": "",
+                "state": 0,
+                "duration": 172,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 476570961,
+                  "name": "小飞在摸鱼",
+                  "face": "https://i0.hdslb.com/bfs/face/763ff054325ea9c797e143d8eb3814d28295aaf9.jpg"
+                },
+                "stat": {
+                  "aid": 116528536100098,
+                  "view": 404,
+                  "danmaku": 2,
+                  "reply": 0,
+                  "fav": 4,
+                  "coin": 0,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 20,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 404
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38142741716,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜梵高画风--奇奇怪怪的ai镜头",
+                "duration": 172,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1mrRtB8EUJ",
+              "pages": [
+                {
+                  "cid": 38142741716,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜梵高画风--奇奇怪怪的ai镜头",
+                  "duration": 172,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8014961,
+              "section_id": 8905747,
+              "id": 194403800,
+              "aid": 116471107884091,
+              "cid": 37852024137,
+              "title": "华强买瓜-动漫宫崎骏版本",
+              "attribute": 0,
+              "arc": {
+                "aid": 116471107884091,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/13ac10d745e8898550f7775c4b343f93a5734302.jpg",
+                "title": "华强买瓜-动漫宫崎骏版本",
+                "pubdate": 1777208360,
+                "ctime": 1777208360,
+                "desc": "",
+                "state": 0,
+                "duration": 116,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 476570961,
+                  "name": "小飞在摸鱼",
+                  "face": "https://i0.hdslb.com/bfs/face/763ff054325ea9c797e143d8eb3814d28295aaf9.jpg"
+                },
+                "stat": {
+                  "aid": 116471107884091,
+                  "view": 7148,
+                  "danmaku": 21,
+                  "reply": 38,
+                  "fav": 83,
+                  "coin": 10,
+                  "share": 15,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 230,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 7148
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37852024137,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜-动漫宫崎骏版本",
+                "duration": 116,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 2160,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1FgoiBkEGF",
+              "pages": [
+                {
+                  "cid": 37852024137,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜-动漫宫崎骏版本",
+                  "duration": 116,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 2160,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8014961,
+              "section_id": 8905747,
+              "id": 194403846,
+              "aid": 116501709331726,
+              "cid": 38022352876,
+              "title": "华强买瓜之野史前传",
+              "attribute": 0,
+              "arc": {
+                "aid": 116501709331726,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/679874429758035864c5a9395c9d783e1269b3e2.jpg",
+                "title": "华强买瓜之野史前传",
+                "pubdate": 1777675032,
+                "ctime": 1777675032,
+                "desc": "",
+                "state": 0,
+                "duration": 112,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 476570961,
+                  "name": "小飞在摸鱼",
+                  "face": "https://i0.hdslb.com/bfs/face/763ff054325ea9c797e143d8eb3814d28295aaf9.jpg"
+                },
+                "stat": {
+                  "aid": 116501709331726,
+                  "view": 252,
+                  "danmaku": 0,
+                  "reply": 0,
+                  "fav": 3,
+                  "coin": 0,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 10,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 252
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38022352876,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜之野史前传",
+                "duration": 112,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1916,
+                  "height": 1078,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1ooRGBPEG7",
+              "pages": [
+                {
+                  "cid": 38022352876,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜之野史前传",
+                  "duration": 112,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1916,
+                    "height": 1078,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8014961,
+              "section_id": 8905747,
+              "id": 194403890,
+              "aid": 116521590329797,
+              "cid": 38108398645,
+              "title": "梵高画风",
+              "attribute": 0,
+              "arc": {
+                "aid": 116521590329797,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/251fdc2f29474c01a1400791e2c1c66d29c299ce.jpg",
+                "title": "梵高画风",
+                "pubdate": 1777978577,
+                "ctime": 1777978577,
+                "desc": "",
+                "state": 0,
+                "duration": 58,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 476570961,
+                  "name": "小飞在摸鱼",
+                  "face": "https://i0.hdslb.com/bfs/face/763ff054325ea9c797e143d8eb3814d28295aaf9.jpg"
+                },
+                "stat": {
+                  "aid": 116521590329797,
+                  "view": 6630,
+                  "danmaku": 7,
+                  "reply": 28,
+                  "fav": 81,
+                  "coin": 23,
+                  "share": 24,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 297,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 6630
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38108398645,
+                "page": 1,
+                "from": "vupload",
+                "part": "梵高画风",
+                "duration": 58,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1ekR1BXEnC",
+              "pages": [
+                {
+                  "cid": 38108398645,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "梵高画风",
+                  "duration": 58,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8014961,
+              "section_id": 8905747,
+              "id": 195889756,
+              "aid": 116586434269470,
+              "cid": 38389088765,
+              "title": "郝哥试图忽悠华强",
+              "attribute": 0,
+              "arc": {
+                "aid": 116586434269470,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/dd926a98701720e160b79fa62eb83fae8767f91d.jpg",
+                "title": "郝哥试图忽悠华强",
+                "pubdate": 1778967848,
+                "ctime": 1778967848,
+                "desc": "",
+                "state": 0,
+                "duration": 225,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 476570961,
+                  "name": "小飞在摸鱼",
+                  "face": "https://i0.hdslb.com/bfs/face/763ff054325ea9c797e143d8eb3814d28295aaf9.jpg"
+                },
+                "stat": {
+                  "aid": 116586434269470,
+                  "view": 420,
+                  "danmaku": 1,
+                  "reply": 2,
+                  "fav": 5,
+                  "coin": 0,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 17,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 420
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38389088765,
+                "page": 1,
+                "from": "vupload",
+                "part": "郝哥试图忽悠华强",
+                "duration": 225,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2224,
+                  "height": 1078,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1EuLL6jEQf",
+              "pages": [
+                {
+                  "cid": 38389088765,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "郝哥试图忽悠华强",
+                  "duration": 225,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2224,
+                    "height": 1078,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

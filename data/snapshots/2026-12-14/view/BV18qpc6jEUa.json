@@ -1,0 +1,1108 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV18qpc6jEUa",
+    "aid": 117394324391906,
+    "videos": 1,
+    "tid": 183,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i2.hdslb.com/bfs/archive/0f26e7c683319037b331acc46e4c558177edc78c.jpg",
+    "title": "⚡️水果摊大战⚡️",
+    "pubdate": 1791295475,
+    "ctime": 1791295459,
+    "desc": "-",
+    "desc_v2": [
+      {
+        "raw_text": "-",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 174,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 3707005218851236,
+      "name": "虫扒皮",
+      "face": "https://i1.hdslb.com/bfs/face/f0ec32b9312458b86d720c1c69d20914b54528f2.jpg"
+    },
+    "stat": {
+      "aid": 117394324391906,
+      "view": 13333,
+      "danmaku": 542,
+      "reply": 42,
+      "favorite": 491,
+      "coin": 115,
+      "share": 62,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 912,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 42516876645,
+    "dimension": {
+      "width": 1916,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 9464139,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 42516876645,
+        "page": 1,
+        "from": "vupload",
+        "part": "studio_video_1791294784273",
+        "duration": 174,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1916,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/_0000215c5fmevj9si27ran1r8lu2qfb_firsti.jpg",
+        "ctime": 1791295459
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 9464139,
+      "title": "卖瓜系列",
+      "cover": "https://archive.biliimg.com/bfs/archive/53f46908456bdf007ce31dea170462a9649698be.jpg",
+      "mid": 3707005218851236,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 9464139,
+        "view": 23437,
+        "danmaku": 789,
+        "reply": 103,
+        "fav": 727,
+        "coin": 181,
+        "share": 85,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 1439,
+        "vt": 0,
+        "vv": 23437
+      },
+      "ep_count": 9,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 9464139,
+          "id": 10599451,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 9464139,
+              "section_id": 10599451,
+              "id": 230973200,
+              "aid": 117394324391906,
+              "cid": 42516876645,
+              "title": "⚡️水果摊大战⚡️",
+              "attribute": 0,
+              "arc": {
+                "aid": 117394324391906,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/0f26e7c683319037b331acc46e4c558177edc78c.jpg",
+                "title": "⚡️水果摊大战⚡️",
+                "pubdate": 1791295475,
+                "ctime": 1791295475,
+                "desc": "",
+                "state": 0,
+                "duration": 174,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707005218851236,
+                  "name": "虫扒皮",
+                  "face": "https://i1.hdslb.com/bfs/face/f0ec32b9312458b86d720c1c69d20914b54528f2.jpg"
+                },
+                "stat": {
+                  "aid": 117394324391906,
+                  "view": 13333,
+                  "danmaku": 542,
+                  "reply": 42,
+                  "fav": 491,
+                  "coin": 115,
+                  "share": 62,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 912,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 13333
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 42516876645,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1791294784273",
+                "duration": 174,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1916,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV18qpc6jEUa",
+              "pages": [
+                {
+                  "cid": 42516876645,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1791294784273",
+                  "duration": 174,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1916,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9464139,
+              "section_id": 10599451,
+              "id": 230973209,
+              "aid": 117111292759149,
+              "cid": 41002009267,
+              "title": "当父母给我30块钱去买瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 117111292759149,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/c51b1138125ce2dc93d50837328f816c6cb95bd0.jpg",
+                "title": "当父母给我30块钱去买瓜",
+                "pubdate": 1786976632,
+                "ctime": 1786976632,
+                "desc": "",
+                "state": 0,
+                "duration": 31,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707005218851236,
+                  "name": "虫扒皮",
+                  "face": "https://i1.hdslb.com/bfs/face/f0ec32b9312458b86d720c1c69d20914b54528f2.jpg"
+                },
+                "stat": {
+                  "aid": 117111292759149,
+                  "view": 958,
+                  "danmaku": 0,
+                  "reply": 11,
+                  "fav": 9,
+                  "coin": 7,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 28,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 958
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 41002009267,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1786976489847",
+                "duration": 31,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1976,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1szbi6WE9d",
+              "pages": [
+                {
+                  "cid": 41002009267,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1786976489847",
+                  "duration": 31,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1976,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9464139,
+              "section_id": 10599451,
+              "id": 230973217,
+              "aid": 117109413709818,
+              "cid": 40987658813,
+              "title": "⚡️牛市⚡️",
+              "attribute": 0,
+              "arc": {
+                "aid": 117109413709818,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/b72e6a9a7b6131924e853edcc8644be9f5306351.jpg",
+                "title": "⚡️牛市⚡️",
+                "pubdate": 1786948102,
+                "ctime": 1786948102,
+                "desc": "",
+                "state": 0,
+                "duration": 109,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707005218851236,
+                  "name": "虫扒皮",
+                  "face": "https://i1.hdslb.com/bfs/face/f0ec32b9312458b86d720c1c69d20914b54528f2.jpg"
+                },
+                "stat": {
+                  "aid": 117109413709818,
+                  "view": 332,
+                  "danmaku": 8,
+                  "reply": 1,
+                  "fav": 3,
+                  "coin": 4,
+                  "share": 0,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 7,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 332
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40987658813,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1786947709737",
+                "duration": 109,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1916,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1VZba6RETL",
+              "pages": [
+                {
+                  "cid": 40987658813,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1786947709737",
+                  "duration": 109,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1916,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9464139,
+              "section_id": 10599451,
+              "id": 230973221,
+              "aid": 117031147931712,
+              "cid": 40560625856,
+              "title": "⚡️大象部队⚡️",
+              "attribute": 0,
+              "arc": {
+                "aid": 117031147931712,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/31ec2cf3e16004e2bfe4a86884ef0087da6eebd4.jpg",
+                "title": "⚡️大象部队⚡️",
+                "pubdate": 1785753685,
+                "ctime": 1785753685,
+                "desc": "",
+                "state": 0,
+                "duration": 251,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707005218851236,
+                  "name": "虫扒皮",
+                  "face": "https://i1.hdslb.com/bfs/face/f0ec32b9312458b86d720c1c69d20914b54528f2.jpg"
+                },
+                "stat": {
+                  "aid": 117031147931712,
+                  "view": 471,
+                  "danmaku": 11,
+                  "reply": 3,
+                  "fav": 7,
+                  "coin": 5,
+                  "share": 4,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 19,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 471
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40560625856,
+                "page": 1,
+                "from": "vupload",
+                "part": "VID_20260802_140836",
+                "duration": 251,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1916,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1huMX6xEma",
+              "pages": [
+                {
+                  "cid": 40560625856,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "VID_20260802_140836",
+                  "duration": 251,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1916,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9464139,
+              "section_id": 10599451,
+              "id": 230973253,
+              "aid": 116891511163224,
+              "cid": 39801914297,
+              "title": "华强买瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 116891511163224,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/d4162b601d7c911a3f95dbd02935864ef68cc483.jpg",
+                "title": "华强买瓜",
+                "pubdate": 1783623031,
+                "ctime": 1783623031,
+                "desc": "",
+                "state": 0,
+                "duration": 88,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707005218851236,
+                  "name": "虫扒皮",
+                  "face": "https://i1.hdslb.com/bfs/face/f0ec32b9312458b86d720c1c69d20914b54528f2.jpg"
+                },
+                "stat": {
+                  "aid": 116891511163224,
+                  "view": 1959,
+                  "danmaku": 4,
+                  "reply": 9,
+                  "fav": 46,
+                  "coin": 11,
+                  "share": 2,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 104,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1959
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 39801914297,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1783622421181",
+                "duration": 88,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1916,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1Y3Mp6kEeD",
+              "pages": [
+                {
+                  "cid": 39801914297,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1783622421181",
+                  "duration": 88,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1916,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9464139,
+              "section_id": 10599451,
+              "id": 230973261,
+              "aid": 116892199028679,
+              "cid": 39803290052,
+              "title": "⚡️华强买吸铁石⚡️",
+              "attribute": 2,
+              "arc": {
+                "aid": 116892199028679,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/8b43e44ce24bc5d197eb59cbe9bc8f953e2708ad.jpg",
+                "title": "⚡️华强买吸铁石⚡️",
+                "pubdate": 1783633631,
+                "ctime": 1783633631,
+                "desc": "",
+                "state": 0,
+                "duration": 103,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707005218851236,
+                  "name": "虫扒皮",
+                  "face": "https://i1.hdslb.com/bfs/face/f0ec32b9312458b86d720c1c69d20914b54528f2.jpg"
+                },
+                "stat": {
+                  "aid": 116892199028679,
+                  "view": 292,
+                  "danmaku": 0,
+                  "reply": 1,
+                  "fav": 5,
+                  "coin": 4,
+                  "share": 3,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 30,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 292
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 39803290052,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1783633389144",
+                "duration": 103,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1916,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1W9N56cEMr",
+              "pages": [
+                {
+                  "cid": 39803290052,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1783633389144",
+                  "duration": 103,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1916,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9464139,
+              "section_id": 10599451,
+              "id": 230973269,
+              "aid": 116895520918271,
+              "cid": 39824264123,
+              "title": "⚡️强买强卖⚡️",
+              "attribute": 2,
+              "arc": {
+                "aid": 116895520918271,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/bae7f456f151fb6840623682ceace8f7f0747e02.jpg",
+                "title": "⚡️强买强卖⚡️",
+                "pubdate": 1783684381,
+                "ctime": 1783684381,
+                "desc": "",
+                "state": 0,
+                "duration": 120,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707005218851236,
+                  "name": "虫扒皮",
+                  "face": "https://i1.hdslb.com/bfs/face/f0ec32b9312458b86d720c1c69d20914b54528f2.jpg"
+                },
+                "stat": {
+                  "aid": 116895520918271,
+                  "view": 4758,
+                  "danmaku": 189,
+                  "reply": 28,
+                  "fav": 135,
+                  "coin": 19,
+                  "share": 12,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 247,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 4758
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 39824264123,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1783683465381",
+                "duration": 120,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1916,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1doNJ6YEew",
+              "pages": [
+                {
+                  "cid": 39824264123,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1783683465381",
+                  "duration": 120,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1916,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9464139,
+              "section_id": 10599451,
+              "id": 230973273,
+              "aid": 116911912257272,
+              "cid": 39909195845,
+              "title": "⚡️吸铁石买秤⚡️",
+              "attribute": 2,
+              "arc": {
+                "aid": 116911912257272,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/2cf61104b49949e5444d5d7ef91ab967ed6ca09c.jpg",
+                "title": "⚡️吸铁石买秤⚡️",
+                "pubdate": 1783934473,
+                "ctime": 1783934473,
+                "desc": "",
+                "state": 0,
+                "duration": 121,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707005218851236,
+                  "name": "虫扒皮",
+                  "face": "https://i1.hdslb.com/bfs/face/f0ec32b9312458b86d720c1c69d20914b54528f2.jpg"
+                },
+                "stat": {
+                  "aid": 116911912257272,
+                  "view": 434,
+                  "danmaku": 8,
+                  "reply": 3,
+                  "fav": 9,
+                  "coin": 8,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 31,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 434
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 39909195845,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1783933229507",
+                "duration": 121,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1916,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1LAN16iEiD",
+              "pages": [
+                {
+                  "cid": 39909195845,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1783933229507",
+                  "duration": 121,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1916,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9464139,
+              "section_id": 10599451,
+              "id": 230973285,
+              "aid": 116963502196148,
+              "cid": 40196571136,
+              "title": "⚡️郝哥笑传之劈劈瓜⚡️",
+              "attribute": 2,
+              "arc": {
+                "aid": 116963502196148,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/dee77b3e7807c0292e1a6bb20d1e4a2d5bc75c54.jpg",
+                "title": "⚡️郝哥笑传之劈劈瓜⚡️",
+                "pubdate": 1784721601,
+                "ctime": 1784721601,
+                "desc": "",
+                "state": 0,
+                "duration": 115,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3707005218851236,
+                  "name": "虫扒皮",
+                  "face": "https://i1.hdslb.com/bfs/face/f0ec32b9312458b86d720c1c69d20914b54528f2.jpg"
+                },
+                "stat": {
+                  "aid": 116963502196148,
+                  "view": 900,
+                  "danmaku": 27,
+                  "reply": 5,
+                  "fav": 22,
+                  "coin": 8,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 61,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 900
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40196571136,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1784721137306",
+                "duration": 115,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1916,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1cbgk6SEbJ",
+              "pages": [
+                {
+                  "cid": 40196571136,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1784721137306",
+                  "duration": 115,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1916,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

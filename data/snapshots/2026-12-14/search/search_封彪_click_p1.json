@@ -1,0 +1,11 @@
+{
+  "url": "https://search.bilibili.com/zh-Hans/all?keyword=%E5%B0%81%E5%BD%AA&order=click&page=1",
+  "captured_at": "2026-12-14T09:28:40+00:00",
+  "sha256": "424c636796144c8492f1d8b0ae688b43d4992420c946dae769cf7c4ec009af69",
+  "bytes": 136336,
+  "items_parsed": 70,
+  "numResults_total": 683,
+  "numPages_total": null,
+  "numResults_source": "searchAllResponse.numResults（__pinia IIFE 常量表，形参下标对位）",
+  "note": "原始 HTML 不入库（ADR-0002），仅留哈希与解析计数"
+}

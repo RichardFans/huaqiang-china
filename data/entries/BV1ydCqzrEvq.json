@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1ydCqzrEvq",
+  "aid": 117756896741983,
+  "title": "停职调离！河南滑县学生盛2碗米饭遭三名老师当众围堵质问，被批重大违纪？",
+  "owner": {
+    "mid": 22951634,
+    "name": "达芬奇矩阵"
+  },
+  "pubdate": "2026-12-09T15:03:39Z",
+  "duration_s": 1056,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "song-laohu-banquet"
+  ],
+  "scene_evidence": "仅检索词『宋老虎』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 657,708 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i2.hdslb.com/bfs/archive/030b058858cff081e00926bfeadd7cfa15348a5c.jpg",
+  "cover_evidence": "mined: api-view@2026-12-14",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "宋老虎",
+    "order": "click",
+    "captured_at": "2026-12-14T09:28:42.582674Z"
+  },
+  "first_seen": "2026-12-14T09:28:42.582674Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-14T09:28:42.582674Z",
+      "endpoint": "api-view",
+      "view": 657708,
+      "like": 21186,
+      "coin": 1687,
+      "favorite": 4092,
+      "share": 4028,
+      "danmaku": 2503,
+      "reply": 7525
+    }
+  ],
+  "notes": ""
+}

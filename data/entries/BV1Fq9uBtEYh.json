@@ -1,0 +1,52 @@
+{
+  "bvid": "BV1Fq9uBtEYh",
+  "aid": 116340094472493,
+  "title": "韩剧  朴华强买瓜",
+  "owner": {
+    "mid": 5432766,
+    "name": "神威-狗剩"
+  },
+  "pubdate": "2026-04-03T09:37:04Z",
+  "duration_s": 151,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua",
+    "feng-biao"
+  ],
+  "scene_evidence": "标题显式命中桥段词（maigua）；检索词『封彪』补全",
+  "scene_status": "confirmed",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "hot",
+  "tier_basis": "播放 3,398,720 ≥ 100万（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i2.hdslb.com/bfs/archive/99ba6cc08fd87367305cdcde78556121fc933ad7.jpg",
+  "cover_evidence": "mined: api-view@2026-12-14",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "封彪",
+    "order": "click",
+    "captured_at": "2026-12-14T09:28:42.582674Z"
+  },
+  "first_seen": "2026-12-14T09:28:42.582674Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-14T09:28:42.582674Z",
+      "endpoint": "api-view",
+      "view": 3398720,
+      "like": 121361,
+      "coin": 19291,
+      "favorite": 35854,
+      "share": 23868,
+      "danmaku": 6751,
+      "reply": 4120
+    }
+  ],
+  "notes": ""
+}
