@@ -1,0 +1,141 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1pJ4m187FL",
+    "aid": 1251842244,
+    "videos": 2,
+    "tid": 26,
+    "tid_v2": 2059,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i2.hdslb.com/bfs/archive/b8c3d9a20931f6f14e2901fc44ae65bf38e7ead8.jpg",
+    "title": "【荧光点滤镜】华强买瓜低解版",
+    "pubdate": 1710518476,
+    "ctime": 1710518477,
+    "desc": "用于RetroArch的荧光点着色器下载，内含说明文档请仔细阅读：\r\nhttps://www.123pan.com/s/ldViVv-sGGIh.html提取码:njyt",
+    "desc_v2": [
+      {
+        "raw_text": "用于RetroArch的荧光点着色器下载，内含说明文档请仔细阅读：\r\nhttps://www.123pan.com/s/ldViVv-sGGIh.html提取码:njyt",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 249,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 400218662,
+      "name": "脑浆油条",
+      "face": "https://i2.hdslb.com/bfs/face/455c9e3f489a1fcb10f0787042fefc7480f08ba9.jpg"
+    },
+    "stat": {
+      "aid": 1251842244,
+      "view": 29648,
+      "danmaku": 52,
+      "reply": 111,
+      "favorite": 217,
+      "coin": 77,
+      "share": 67,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 486,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 1471108323,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "premiere": null,
+    "teenage_mode": 0,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 1471108323,
+        "page": 1,
+        "from": "vupload",
+        "part": "【荧光点滤镜】华强买瓜低解版",
+        "duration": 124,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i0.hdslb.com/bfs/storyff/n240315sat3vzaasonpfq2686nefzoq9_firsti.jpg",
+        "ctime": 1710518477
+      },
+      {
+        "cid": 1472148955,
+        "page": 2,
+        "from": "vupload",
+        "part": "叠加ScaleFX平滑，日语配音",
+        "duration": 125,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/n240316sa1wv7jvbuefrccbblsfvmg0u_firsti.jpg",
+        "ctime": 1710603081
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "is_season_display": false,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 0,
+    "is_view_self": false
+  }
+}

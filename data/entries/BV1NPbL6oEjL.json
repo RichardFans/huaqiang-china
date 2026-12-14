@@ -1,0 +1,52 @@
+{
+  "bvid": "BV1NPbL6oEjL",
+  "aid": 117219086310336,
+  "title": "⚡有一名水手前来买瓜⚡",
+  "owner": {
+    "mid": 320911654,
+    "name": "掌控时光之龙"
+  },
+  "pubdate": "2026-09-05T15:25:28Z",
+  "duration_s": 247,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua",
+    "feng-biao"
+  ],
+  "scene_evidence": "标题显式命中桥段词（maigua）；检索词『封彪』补全",
+  "scene_status": "confirmed",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 248,108 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i0.hdslb.com/bfs/archive/71f1a3232d9703ba7bcbd6189554e082c41da7f0.jpg",
+  "cover_evidence": "mined: api-view@2026-12-14",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "封彪",
+    "order": "click",
+    "captured_at": "2026-12-14T09:28:42.582674Z"
+  },
+  "first_seen": "2026-12-14T09:28:42.582674Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-14T09:28:42.582674Z",
+      "endpoint": "api-view",
+      "view": 248108,
+      "like": 11166,
+      "coin": 4337,
+      "favorite": 4166,
+      "share": 983,
+      "danmaku": 332,
+      "reply": 330
+    }
+  ],
+  "notes": ""
+}

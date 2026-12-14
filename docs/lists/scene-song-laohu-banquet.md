@@ -11,7 +11,9 @@
 - [这是我弟弟吴京](https://www.bilibili.com/video/BV1QWaCzBE5Q) ｜ 伊介书生 ｜ 2025-09-03 ｜ 播放 4,163,425 ｜ 热门 ｜ 剧情剪辑
 - [贾斯汀 · 比瓜](https://www.bilibili.com/video/BV1tv41137Th) ｜ 潮汕好男人 ｜ 2021-09-25 ｜ 播放 4,122,314 ｜ 热门 ｜ 剧情剪辑
 - [【梗百科】私人音效是啥梗？](https://www.bilibili.com/video/BV1cw4m1m7uZ) ｜ 梗百科 ｜ 2024-04-22 ｜ 播放 3,396,329 ｜ 热门 ｜ 剧情剪辑
+- [买瓜剧组的日常](https://www.bilibili.com/video/BV1czkzzMEip) ｜ 猫屎花生 ｜ 2026-12-03 ｜ 播放 3,121,849 ｜ 热门 ｜ 剧情剪辑
 - [华强等了宋老虎30年](https://www.bilibili.com/video/BV1SFyDznEAZ) ｜ 新世纪咖啡战士v ｜ 2026-11-23 ｜ 播放 2,855,246 ｜ 新晋 ｜ 剧情剪辑
+- [不是武峰不给面子](https://www.bilibili.com/video/BV1iQCszdEWV) ｜ 二哥他怕痒 ｜ 2026-12-11 ｜ 播放 2,706,910 ｜ 热门 ｜ 剧情剪辑
 - [郝 哥 面 馆](https://www.bilibili.com/video/BV1RMGP6iE6E) ｜ 乌贼酱 ｜ 2026-07-31 ｜ 播放 2,667,199 ｜ 热门 ｜ 剧情剪辑
 - [强子刚来啊，等你二十年了【AI MV大赛】](https://www.bilibili.com/video/BV1LcxE61Euj) ｜ Raymondsese ｜ 2026-10-28 ｜ 播放 2,656,462 ｜ 热门 ｜ AI其他
 - [这 是 我 妹 妹 程 女 士](https://www.bilibili.com/video/BV1ge411L72f) ｜ 白熊ONEヽ ｜ 2022-10-13 ｜ 播放 2,439,037 ｜ 热门 ｜ 剧情剪辑
@@ -43,6 +45,7 @@
 - [老虎请客，但死神来了](https://www.bilibili.com/video/BV1QA4a6yEQb) ｜ 伊介书生 ｜ 2026-11-06 ｜ 播放 1,048,516 ｜ 新晋 ｜ 剧情剪辑
 - [华强见宋老虎，但是一直在随份子钱](https://www.bilibili.com/video/BV1h5Hj6WE8H) ｜ 兰斯的画室LanceStudio ｜ 2026-10-04 ｜ 播放 1,021,370 ｜ 新晋 ｜ 剧情剪辑
 - [带着豆包去吃饭](https://www.bilibili.com/video/BV1A4xN6nETw) ｜ 阿游Kidding ｜ 2026-10-29 ｜ 播放 701,943 ｜ 新晋 ｜ AI其他
+- [停职调离！河南滑县学生盛2碗米饭遭三名老师当众围堵质问，被批重大违纪？](https://www.bilibili.com/video/BV1ydCqzrEvq) ｜ 达芬奇矩阵 ｜ 2026-12-09 ｜ 播放 657,708 ｜ 新晋 ｜ 剧情剪辑
 - [霸道穷鬼宋老虎【AI MV大赛】](https://www.bilibili.com/video/BV13Fsb6AEyU) ｜ Raymondsese ｜ 2026-11-19 ｜ 播放 581,128 ｜ 新晋 ｜ AI翻唱/语音克隆
 - [无能的宋老虎](https://www.bilibili.com/video/BV1bBWt6WEn3) ｜ 神威-狗剩 ｜ 2026-11-09 ｜ 播放 514,316 ｜ 新晋 ｜ 剧情剪辑
 - [巴巴强强2.0【AI MV大赛】](https://www.bilibili.com/video/BV1bgWm65Eum) ｜ Raymondsese ｜ 2026-11-11 ｜ 播放 474,323 ｜ 新晋 ｜ AI翻唱/语音克隆

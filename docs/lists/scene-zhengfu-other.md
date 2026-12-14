@@ -2,6 +2,7 @@
 
 > 自动生成（zfq build），勿手改。
 
+- [没人买瓜，也没人卖瓜](https://www.bilibili.com/video/BV1yc9hBhEkv) ｜ 酸奶煎个蛋 ｜ 2026-04-30 ｜ 播放 5,848,640 ｜ 热门 ｜ 剧情剪辑
 - [⚡️电 摇 刘 华 强⚡️](https://www.bilibili.com/video/BV1i94y1S7yW) ｜ 青铃荼阳 ｜ 2022-05-31 ｜ 播放 5,563,302 ｜ 热门 ｜ 鬼畜调教
 - [军 备 竞 赛](https://www.bilibili.com/video/BV1wv411n77W) ｜ -胡莱克修斯- ｜ 2021-07-17 ｜ 播放 5,553,828 ｜ 热门 ｜ 剧情剪辑
 - [⚡本 草 纲 目⚡](https://www.bilibili.com/video/BV1zv411u7qA) ｜ 小吉祥66 ｜ 2021-10-28 ｜ 播放 5,192,452 ｜ 热门 ｜ 剧情剪辑
@@ -37,13 +38,16 @@
 - [华强买瓜但说的话都变成真的](https://www.bilibili.com/video/BV1nYRPBUE5M) ｜ 抽象工程 ｜ 2026-05-04 ｜ 播放 1,461,875 ｜ 热门 ｜ 剧情剪辑
 - [点开之前没想到这么逆天](https://www.bilibili.com/video/BV16xWe6dEfU) ｜ 树深时见鹿dear ｜ 2026-11-13 ｜ 播放 1,338,689 ｜ 新晋 ｜ 剧情剪辑
 - [嘉 豪 买 瓜](https://www.bilibili.com/video/BV1zD5a6bEyT) ｜ 青时晚 ｜ 2026-05-15 ｜ 播放 1,160,603 ｜ 热门 ｜ 剧情剪辑
+- [迪奥：我和JOJO天下第一好！](https://www.bilibili.com/video/BV18Z1czHEfz) ｜ 橙某 ｜ 2026-11-25 ｜ 播放 896,341 ｜ 新晋 ｜ 剧情剪辑
 - [当铜人千方百计想让你过关](https://www.bilibili.com/video/BV11jhV6oExG) ｜ LuminaSymph ｜ 2026-08-25 ｜ 播放 832,051 ｜ 新晋 ｜ 剧情剪辑
 - [朕肘了你](https://www.bilibili.com/video/BV1LgTt6REA7) ｜ 神马的忧伤 ｜ 2026-07-03 ｜ 播放 480,697 ｜ 新晋 ｜ 剧情剪辑
+- [最新讲解师音乐《滚木狠狠干到底》](https://www.bilibili.com/video/BV1HbWB63ELd) ｜ 洲涂纪 ｜ 2026-11-13 ｜ 播放 470,929 ｜ 新晋 ｜ 剧情剪辑
 - [化 学 攻 击](https://www.bilibili.com/video/BV149bH6mECo) ｜ 不抽象的真菌零_Jack ｜ 2026-09-06 ｜ 播放 303,574 ｜ 新晋 ｜ 剧情剪辑
 - [那 个 傲 慢 的 郝 哥 想 弄 伤 华 强 的 鳞 片！](https://www.bilibili.com/video/BV1td8C6UEGj) ｜ Crazy-face ｜ 2026-08-22 ｜ 播放 293,109 ｜ 新晋 ｜ 鬼畜调教
 - [[音乐改编] 蒋王博士的复仇](https://www.bilibili.com/video/BV18t8b6rExH) ｜ FRAindrop ｜ 2026-08-23 ｜ 播放 221,209 ｜ 新晋 ｜ 剧情剪辑
 - [华强买瓜之咏叹调《萨日朗》 瓜之交响乐团经典曲目](https://www.bilibili.com/video/BV133Vb6vEx2) ｜ 虚拟凯特 ｜ 2026-05-29 ｜ 播放 217,788 ｜ 新晋 ｜ 剧情剪辑
 - [【新三国】朝天意爷捏一把](https://www.bilibili.com/video/BV1uY4H65E3o) ｜ 橙某 ｜ 2026-11-08 ｜ 播放 199,713 ｜ 新晋 ｜ 剧情剪辑
+- [杰哥最猛的一集](https://www.bilibili.com/video/BV16zTz6eEq4) ｜ 改机狂魔Jet裴 ｜ 2026-07-01 ｜ 播放 186,607 ｜ 新晋 ｜ 剧情剪辑
 - [“郝 门 的 世 界”](https://www.bilibili.com/video/BV1tYau6WE4k) ｜ 阿毛带你买橘子 ｜ 2026-10-01 ｜ 播放 163,121 ｜ 新晋 ｜ 鬼畜调教
 - [⚡征服有嘻瓜⚡这曲保好听吗？](https://www.bilibili.com/video/BV1ngjZ6zETc) ｜ 韩历飞羽666 ｜ 2026-06-24 ｜ 播放 137,339 ｜ 新晋 ｜ 剧情剪辑
 - [华强买瓜，但所有的东西都会自爆](https://www.bilibili.com/video/BV1iUu66NEbn) ｜ 威廉不败 ｜ 2026-08-12 ｜ 播放 123,305 ｜ 新晋 ｜ 剧情剪辑

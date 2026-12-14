@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1q2CozJE8Q",
+  "aid": 117769966192039,
+  "title": "新三国up锐评神探狄仁杰31：恩师，我太想进步了！",
+  "owner": {
+    "mid": 8878219,
+    "name": "吃蛋挞的折棒"
+  },
+  "pubdate": "2026-12-12T02:00:00Z",
+  "duration_s": 1899,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "仅检索词『刘华强』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 523,685 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i2.hdslb.com/bfs/archive/c22803c550f8cc2c64f0a566eb7a10f90c472127.jpg",
+  "cover_evidence": "mined: api-view@2026-12-14",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "刘华强",
+    "order": "click",
+    "captured_at": "2026-12-14T09:28:42.582674Z"
+  },
+  "first_seen": "2026-12-14T09:28:42.582674Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-14T09:28:42.582674Z",
+      "endpoint": "api-view",
+      "view": 523685,
+      "like": 27802,
+      "coin": 10769,
+      "favorite": 3919,
+      "share": 367,
+      "danmaku": 11326,
+      "reply": 3251
+    }
+  ],
+  "notes": ""
+}

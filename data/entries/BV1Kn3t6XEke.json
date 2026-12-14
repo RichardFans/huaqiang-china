@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1Kn3t6XEke",
+  "aid": 117007995438912,
+  "title": "华强买瓜，但是每说“瓜”字，就生出一个郝哥",
+  "owner": {
+    "mid": 3707024089025046,
+    "name": "威廉不败"
+  },
+  "pubdate": "2026-07-31T00:00:00Z",
+  "duration_s": 124,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "标题显式命中桥段词（maigua）；检索词『华强买瓜』补全",
+  "scene_status": "confirmed",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 111,706 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i0.hdslb.com/bfs/archive/e260fd71fa2c3e7bd88c28dcc1066d219dc448a7.jpg",
+  "cover_evidence": "mined: api-view@2026-12-14",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "华强买瓜",
+    "order": "click",
+    "captured_at": "2026-12-14T09:28:42.582674Z"
+  },
+  "first_seen": "2026-12-14T09:28:42.582674Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-14T09:28:42.582674Z",
+      "endpoint": "api-view",
+      "view": 111706,
+      "like": 2890,
+      "coin": 93,
+      "favorite": 1261,
+      "share": 84,
+      "danmaku": 117,
+      "reply": 108
+    }
+  ],
+  "notes": ""
+}

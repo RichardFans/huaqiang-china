@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 318" width="920" height="318" class="tlw" role="img" aria-labelledby="tlw-t tlw-d">
 <style>.tlw-t{font-family:system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif}.tlw-ink{fill:var(--tl-ink,#1a1d1a)}.tlw-mut{fill:var(--tl-muted,#66706a)}.tlw-bar{fill:var(--tl-red,#b93a32)}.tlw-line{stroke:var(--tl-line,#c5ccc5)}.tlw-red{fill:var(--tl-red,#b93a32)}.tlw-g:hover .tlw-bar,.tlw-g:focus .tlw-bar{opacity:1}@media (prefers-color-scheme: dark){.tlw-ink{fill:var(--tl-ink,#e9ece8)}.tlw-mut{fill:var(--tl-muted,#96a098)}.tlw-bar{fill:var(--tl-red,#e8607a)}.tlw-red{fill:var(--tl-red,#e8607a)}.tlw-line{stroke:var(--tl-line,#3a423a)}}</style>
-<title id="tlw-t">华强二创投稿密度时间线（月度，在册样本 225 条）</title>
-<desc id="tlw-d">2020 年至今在册二创按发布月聚合，共 225 条；2021 年 7 月 16 至 19 日为一手 pubdate 实证的引爆窗口。</desc>
-<text class="tlw-t tlw-ink" x="14" y="24" font-size="15" font-weight="600">华强二创投稿密度（月度，在册样本 225 条）</text>
+<title id="tlw-t">华强二创投稿密度时间线（月度，在册样本 241 条）</title>
+<desc id="tlw-d">2020 年至今在册二创按发布月聚合，共 241 条；2021 年 7 月 16 至 19 日为一手 pubdate 实证的引爆窗口。</desc>
+<text class="tlw-t tlw-ink" x="14" y="24" font-size="15" font-weight="600">华强二创投稿密度（月度，在册样本 241 条）</text>
 <text class="tlw-t tlw-mut" x="14" y="44" font-size="11">按一手 pubdate 聚合。实心柱为 2021-07 引爆窗口：四天内名作密集出现。在册样本偏向播放头部，不作为分期结论。</text>
 <text class="tlw-t tlw-mut" x="14" y="286" font-size="9.5">数据：仓库一手快照（CC BY-SA 4.0）</text>
 <text class="tlw-t tlw-mut" x="14" y="298" font-size="9.5">图由 zfq build 确定性生成，口径见 docs/methodology.md</text>
@@ -23,54 +23,54 @@
 <line class="tlw-line" x1="768.8" y1="242" x2="768.8" y2="246" stroke-width="1"/>
 <text class="tlw-t tlw-mut" x="837.4" y="258" font-size="10.5" text-anchor="middle">2026</text>
 <line class="tlw-line" x1="906.0" y1="242" x2="906.0" y2="246" stroke-width="1"/>
-<g class="tlw-g" tabindex="0"><title>2020-07：1 条</title><path class="tlw-bar" opacity="0.5" d="M15.0,242.0V239.6Q15.0,237.6,17.0,237.6H22.4Q24.4,237.6,24.4,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2021-07：20 条</title><path class="tlw-bar" d="M152.2,242.0V155.8Q152.2,153.8,154.2,153.8H159.7Q161.7,153.8,161.7,155.8V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2021-08：15 条</title><path class="tlw-bar" opacity="0.5" d="M163.7,242.0V177.8Q163.7,175.8,165.7,175.8H171.1Q173.1,175.8,173.1,177.8V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2021-09：12 条</title><path class="tlw-bar" opacity="0.5" d="M175.1,242.0V191.1Q175.1,189.1,177.1,189.1H182.5Q184.5,189.1,184.5,191.1V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2021-10：6 条</title><path class="tlw-bar" opacity="0.5" d="M186.5,242.0V217.5Q186.5,215.5,188.5,215.5H194.0Q196.0,215.5,196.0,217.5V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2021-11：4 条</title><path class="tlw-bar" opacity="0.5" d="M198.0,242.0V226.4Q198.0,224.4,200.0,224.4H205.4Q207.4,224.4,207.4,226.4V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2021-12：3 条</title><path class="tlw-bar" opacity="0.5" d="M209.4,242.0V230.8Q209.4,228.8,211.4,228.8H216.8Q218.8,228.8,218.8,230.8V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2022-03：2 条</title><path class="tlw-bar" opacity="0.5" d="M243.7,242.0V235.2Q243.7,233.2,245.7,233.2H251.2Q253.2,233.2,253.2,235.2V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2022-04：2 条</title><path class="tlw-bar" opacity="0.5" d="M255.2,242.0V235.2Q255.2,233.2,257.2,233.2H262.6Q264.6,233.2,264.6,235.2V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2022-05：2 条</title><path class="tlw-bar" opacity="0.5" d="M266.6,242.0V235.2Q266.6,233.2,268.6,233.2H274.0Q276.0,233.2,276.0,235.2V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2022-06：1 条</title><path class="tlw-bar" opacity="0.5" d="M278.0,242.0V239.6Q278.0,237.6,280.0,237.6H285.5Q287.5,237.6,287.5,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2022-07：2 条</title><path class="tlw-bar" opacity="0.5" d="M289.5,242.0V235.2Q289.5,233.2,291.5,233.2H296.9Q298.9,233.2,298.9,235.2V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2022-08：1 条</title><path class="tlw-bar" opacity="0.5" d="M300.9,242.0V239.6Q300.9,237.6,302.9,237.6H308.3Q310.3,237.6,310.3,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2022-10：1 条</title><path class="tlw-bar" opacity="0.5" d="M323.8,242.0V239.6Q323.8,237.6,325.8,237.6H331.2Q333.2,237.6,333.2,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2022-11：3 条</title><path class="tlw-bar" opacity="0.5" d="M335.2,242.0V230.8Q335.2,228.8,337.2,228.8H342.6Q344.6,228.8,344.6,230.8V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2022-12：2 条</title><path class="tlw-bar" opacity="0.5" d="M346.6,242.0V235.2Q346.6,233.2,348.6,233.2H354.1Q356.1,233.2,356.1,235.2V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2023-01：1 条</title><path class="tlw-bar" opacity="0.5" d="M358.1,242.0V239.6Q358.1,237.6,360.1,237.6H365.5Q367.5,237.6,367.5,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2023-02：1 条</title><path class="tlw-bar" opacity="0.5" d="M369.5,242.0V239.6Q369.5,237.6,371.5,237.6H376.9Q378.9,237.6,378.9,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2023-03：2 条</title><path class="tlw-bar" opacity="0.5" d="M380.9,242.0V235.2Q380.9,233.2,382.9,233.2H388.4Q390.4,233.2,390.4,235.2V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2023-04：2 条</title><path class="tlw-bar" opacity="0.5" d="M392.4,242.0V235.2Q392.4,233.2,394.4,233.2H399.8Q401.8,233.2,401.8,235.2V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2023-05：3 条</title><path class="tlw-bar" opacity="0.5" d="M403.8,242.0V230.8Q403.8,228.8,405.8,228.8H411.3Q413.3,228.8,413.3,230.8V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2023-06：1 条</title><path class="tlw-bar" opacity="0.5" d="M415.3,242.0V239.6Q415.3,237.6,417.3,237.6H422.7Q424.7,237.6,424.7,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2023-07：1 条</title><path class="tlw-bar" opacity="0.5" d="M426.7,242.0V239.6Q426.7,237.6,428.7,237.6H434.1Q436.1,237.6,436.1,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2023-10：1 条</title><path class="tlw-bar" opacity="0.5" d="M461.0,242.0V239.6Q461.0,237.6,463.0,237.6H468.4Q470.4,237.6,470.4,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2023-11：2 条</title><path class="tlw-bar" opacity="0.5" d="M472.4,242.0V235.2Q472.4,233.2,474.4,233.2H479.9Q481.9,233.2,481.9,235.2V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2024-01：1 条</title><path class="tlw-bar" opacity="0.5" d="M495.3,242.0V239.6Q495.3,237.6,497.3,237.6H502.7Q504.7,237.6,504.7,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2024-02：1 条</title><path class="tlw-bar" opacity="0.5" d="M506.7,242.0V239.6Q506.7,237.6,508.7,237.6H514.2Q516.2,237.6,516.2,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2024-03：3 条</title><path class="tlw-bar" opacity="0.5" d="M518.2,242.0V230.8Q518.2,228.8,520.2,228.8H525.6Q527.6,228.8,527.6,230.8V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2024-04：2 条</title><path class="tlw-bar" opacity="0.5" d="M529.6,242.0V235.2Q529.6,233.2,531.6,233.2H537.1Q539.1,233.2,539.1,235.2V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2024-12：1 条</title><path class="tlw-bar" opacity="0.5" d="M621.1,242.0V239.6Q621.1,237.6,623.1,237.6H628.5Q630.5,237.6,630.5,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2025-02：1 条</title><path class="tlw-bar" opacity="0.5" d="M644.0,242.0V239.6Q644.0,237.6,646.0,237.6H651.4Q653.4,237.6,653.4,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2025-08：2 条</title><path class="tlw-bar" opacity="0.5" d="M712.6,242.0V235.2Q712.6,233.2,714.6,233.2H720.0Q722.0,233.2,722.0,235.2V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2025-09：1 条</title><path class="tlw-bar" opacity="0.5" d="M724.0,242.0V239.6Q724.0,237.6,726.0,237.6H731.5Q733.5,237.6,733.5,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2025-10：1 条</title><path class="tlw-bar" opacity="0.5" d="M735.5,242.0V239.6Q735.5,237.6,737.5,237.6H742.9Q744.9,237.6,744.9,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2025-12：2 条</title><path class="tlw-bar" opacity="0.5" d="M758.3,242.0V235.2Q758.3,233.2,760.3,233.2H765.8Q767.8,233.2,767.8,235.2V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2026-01：1 条</title><path class="tlw-bar" opacity="0.5" d="M769.8,242.0V239.6Q769.8,237.6,771.8,237.6H777.2Q779.2,237.6,779.2,239.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2026-02：4 条</title><path class="tlw-bar" opacity="0.5" d="M781.2,242.0V226.4Q781.2,224.4,783.2,224.4H788.6Q790.6,224.4,790.6,226.4V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2026-03：2 条</title><path class="tlw-bar" opacity="0.5" d="M792.6,242.0V235.2Q792.6,233.2,794.6,233.2H800.1Q802.1,233.2,802.1,235.2V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2026-04：13 条</title><path class="tlw-bar" opacity="0.5" d="M804.1,242.0V186.6Q804.1,184.6,806.1,184.6H811.5Q813.5,184.6,813.5,186.6V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2026-05：11 条</title><path class="tlw-bar" opacity="0.5" d="M815.5,242.0V195.5Q815.5,193.5,817.5,193.5H822.9Q824.9,193.5,824.9,195.5V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2026-06：12 条</title><path class="tlw-bar" opacity="0.5" d="M826.9,242.0V191.1Q826.9,189.1,828.9,189.1H834.4Q836.4,189.1,836.4,191.1V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2026-07：5 条</title><path class="tlw-bar" opacity="0.5" d="M838.4,242.0V221.9Q838.4,219.9,840.4,219.9H845.8Q847.8,219.9,847.8,221.9V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2026-08：10 条</title><path class="tlw-bar" opacity="0.5" d="M849.8,242.0V199.9Q849.8,197.9,851.8,197.9H857.3Q859.3,197.9,859.3,199.9V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2026-09：9 条</title><path class="tlw-bar" opacity="0.5" d="M861.3,242.0V204.3Q861.3,202.3,863.3,202.3H868.7Q870.7,202.3,870.7,204.3V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2026-10：15 条</title><path class="tlw-bar" opacity="0.5" d="M872.7,242.0V177.8Q872.7,175.8,874.7,175.8H880.1Q882.1,175.8,882.1,177.8V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2026-11：34 条</title><path class="tlw-bar" opacity="0.5" d="M884.1,242.0V94.0Q884.1,92.0,886.1,92.0H891.6Q893.6,92.0,893.6,94.0V242.0Z"/></g>
-<g class="tlw-g" tabindex="0"><title>2026-12：3 条</title><path class="tlw-bar" opacity="0.5" d="M895.6,242.0V230.8Q895.6,228.8,897.6,228.8H903.0Q905.0,228.8,905.0,230.8V242.0Z"/></g>
-<text class="tlw-t tlw-red" x="156.9" y="130.8" font-size="11" font-weight="600" text-anchor="middle">引爆窗口 2021-07-16 至 07-19</text>
-<text class="tlw-t tlw-ink" x="156.9" y="144.8" font-size="11" text-anchor="middle">20 条</text>
-<text class="tlw-t tlw-mut" x="888.8" y="86.0" font-size="10.5" text-anchor="middle">34 条</text>
+<g class="tlw-g" tabindex="0"><title>2020-07：1 条</title><path class="tlw-bar" opacity="0.5" d="M15.0,242.0V239.8Q15.0,237.8,17.0,237.8H22.4Q24.4,237.8,24.4,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2021-07：20 条</title><path class="tlw-bar" d="M152.2,242.0V160.7Q152.2,158.7,154.2,158.7H159.7Q161.7,158.7,161.7,160.7V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2021-08：15 条</title><path class="tlw-bar" opacity="0.5" d="M163.7,242.0V181.5Q163.7,179.5,165.7,179.5H171.1Q173.1,179.5,173.1,181.5V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2021-09：12 条</title><path class="tlw-bar" opacity="0.5" d="M175.1,242.0V194.0Q175.1,192.0,177.1,192.0H182.5Q184.5,192.0,184.5,194.0V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2021-10：6 条</title><path class="tlw-bar" opacity="0.5" d="M186.5,242.0V219.0Q186.5,217.0,188.5,217.0H194.0Q196.0,217.0,196.0,219.0V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2021-11：4 条</title><path class="tlw-bar" opacity="0.5" d="M198.0,242.0V227.3Q198.0,225.3,200.0,225.3H205.4Q207.4,225.3,207.4,227.3V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2021-12：3 条</title><path class="tlw-bar" opacity="0.5" d="M209.4,242.0V231.5Q209.4,229.5,211.4,229.5H216.8Q218.8,229.5,218.8,231.5V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2022-03：2 条</title><path class="tlw-bar" opacity="0.5" d="M243.7,242.0V235.7Q243.7,233.7,245.7,233.7H251.2Q253.2,233.7,253.2,235.7V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2022-04：2 条</title><path class="tlw-bar" opacity="0.5" d="M255.2,242.0V235.7Q255.2,233.7,257.2,233.7H262.6Q264.6,233.7,264.6,235.7V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2022-05：2 条</title><path class="tlw-bar" opacity="0.5" d="M266.6,242.0V235.7Q266.6,233.7,268.6,233.7H274.0Q276.0,233.7,276.0,235.7V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2022-06：1 条</title><path class="tlw-bar" opacity="0.5" d="M278.0,242.0V239.8Q278.0,237.8,280.0,237.8H285.5Q287.5,237.8,287.5,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2022-07：2 条</title><path class="tlw-bar" opacity="0.5" d="M289.5,242.0V235.7Q289.5,233.7,291.5,233.7H296.9Q298.9,233.7,298.9,235.7V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2022-08：1 条</title><path class="tlw-bar" opacity="0.5" d="M300.9,242.0V239.8Q300.9,237.8,302.9,237.8H308.3Q310.3,237.8,310.3,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2022-10：1 条</title><path class="tlw-bar" opacity="0.5" d="M323.8,242.0V239.8Q323.8,237.8,325.8,237.8H331.2Q333.2,237.8,333.2,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2022-11：3 条</title><path class="tlw-bar" opacity="0.5" d="M335.2,242.0V231.5Q335.2,229.5,337.2,229.5H342.6Q344.6,229.5,344.6,231.5V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2022-12：2 条</title><path class="tlw-bar" opacity="0.5" d="M346.6,242.0V235.7Q346.6,233.7,348.6,233.7H354.1Q356.1,233.7,356.1,235.7V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2023-01：1 条</title><path class="tlw-bar" opacity="0.5" d="M358.1,242.0V239.8Q358.1,237.8,360.1,237.8H365.5Q367.5,237.8,367.5,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2023-02：1 条</title><path class="tlw-bar" opacity="0.5" d="M369.5,242.0V239.8Q369.5,237.8,371.5,237.8H376.9Q378.9,237.8,378.9,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2023-03：2 条</title><path class="tlw-bar" opacity="0.5" d="M380.9,242.0V235.7Q380.9,233.7,382.9,233.7H388.4Q390.4,233.7,390.4,235.7V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2023-04：2 条</title><path class="tlw-bar" opacity="0.5" d="M392.4,242.0V235.7Q392.4,233.7,394.4,233.7H399.8Q401.8,233.7,401.8,235.7V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2023-05：3 条</title><path class="tlw-bar" opacity="0.5" d="M403.8,242.0V231.5Q403.8,229.5,405.8,229.5H411.3Q413.3,229.5,413.3,231.5V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2023-06：1 条</title><path class="tlw-bar" opacity="0.5" d="M415.3,242.0V239.8Q415.3,237.8,417.3,237.8H422.7Q424.7,237.8,424.7,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2023-07：1 条</title><path class="tlw-bar" opacity="0.5" d="M426.7,242.0V239.8Q426.7,237.8,428.7,237.8H434.1Q436.1,237.8,436.1,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2023-10：1 条</title><path class="tlw-bar" opacity="0.5" d="M461.0,242.0V239.8Q461.0,237.8,463.0,237.8H468.4Q470.4,237.8,470.4,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2023-11：2 条</title><path class="tlw-bar" opacity="0.5" d="M472.4,242.0V235.7Q472.4,233.7,474.4,233.7H479.9Q481.9,233.7,481.9,235.7V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2024-01：1 条</title><path class="tlw-bar" opacity="0.5" d="M495.3,242.0V239.8Q495.3,237.8,497.3,237.8H502.7Q504.7,237.8,504.7,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2024-02：1 条</title><path class="tlw-bar" opacity="0.5" d="M506.7,242.0V239.8Q506.7,237.8,508.7,237.8H514.2Q516.2,237.8,516.2,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2024-03：3 条</title><path class="tlw-bar" opacity="0.5" d="M518.2,242.0V231.5Q518.2,229.5,520.2,229.5H525.6Q527.6,229.5,527.6,231.5V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2024-04：2 条</title><path class="tlw-bar" opacity="0.5" d="M529.6,242.0V235.7Q529.6,233.7,531.6,233.7H537.1Q539.1,233.7,539.1,235.7V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2024-12：1 条</title><path class="tlw-bar" opacity="0.5" d="M621.1,242.0V239.8Q621.1,237.8,623.1,237.8H628.5Q630.5,237.8,630.5,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2025-02：1 条</title><path class="tlw-bar" opacity="0.5" d="M644.0,242.0V239.8Q644.0,237.8,646.0,237.8H651.4Q653.4,237.8,653.4,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2025-08：2 条</title><path class="tlw-bar" opacity="0.5" d="M712.6,242.0V235.7Q712.6,233.7,714.6,233.7H720.0Q722.0,233.7,722.0,235.7V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2025-09：1 条</title><path class="tlw-bar" opacity="0.5" d="M724.0,242.0V239.8Q724.0,237.8,726.0,237.8H731.5Q733.5,237.8,733.5,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2025-10：1 条</title><path class="tlw-bar" opacity="0.5" d="M735.5,242.0V239.8Q735.5,237.8,737.5,237.8H742.9Q744.9,237.8,744.9,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2025-12：2 条</title><path class="tlw-bar" opacity="0.5" d="M758.3,242.0V235.7Q758.3,233.7,760.3,233.7H765.8Q767.8,233.7,767.8,235.7V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2026-01：1 条</title><path class="tlw-bar" opacity="0.5" d="M769.8,242.0V239.8Q769.8,237.8,771.8,237.8H777.2Q779.2,237.8,779.2,239.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2026-02：4 条</title><path class="tlw-bar" opacity="0.5" d="M781.2,242.0V227.3Q781.2,225.3,783.2,225.3H788.6Q790.6,225.3,790.6,227.3V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2026-03：2 条</title><path class="tlw-bar" opacity="0.5" d="M792.6,242.0V235.7Q792.6,233.7,794.6,233.7H800.1Q802.1,233.7,802.1,235.7V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2026-04：15 条</title><path class="tlw-bar" opacity="0.5" d="M804.1,242.0V181.5Q804.1,179.5,806.1,179.5H811.5Q813.5,179.5,813.5,181.5V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2026-05：11 条</title><path class="tlw-bar" opacity="0.5" d="M815.5,242.0V198.2Q815.5,196.2,817.5,196.2H822.9Q824.9,196.2,824.9,198.2V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2026-06：12 条</title><path class="tlw-bar" opacity="0.5" d="M826.9,242.0V194.0Q826.9,192.0,828.9,192.0H834.4Q836.4,192.0,836.4,194.0V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2026-07：7 条</title><path class="tlw-bar" opacity="0.5" d="M838.4,242.0V214.8Q838.4,212.8,840.4,212.8H845.8Q847.8,212.8,847.8,214.8V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2026-08：12 条</title><path class="tlw-bar" opacity="0.5" d="M849.8,242.0V194.0Q849.8,192.0,851.8,192.0H857.3Q859.3,192.0,859.3,194.0V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2026-09：11 条</title><path class="tlw-bar" opacity="0.5" d="M861.3,242.0V198.2Q861.3,196.2,863.3,196.2H868.7Q870.7,196.2,870.7,198.2V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2026-10：15 条</title><path class="tlw-bar" opacity="0.5" d="M872.7,242.0V181.5Q872.7,179.5,874.7,179.5H880.1Q882.1,179.5,882.1,181.5V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2026-11：36 条</title><path class="tlw-bar" opacity="0.5" d="M884.1,242.0V94.0Q884.1,92.0,886.1,92.0H891.6Q893.6,92.0,893.6,94.0V242.0Z"/></g>
+<g class="tlw-g" tabindex="0"><title>2026-12：9 条</title><path class="tlw-bar" opacity="0.5" d="M895.6,242.0V206.5Q895.6,204.5,897.6,204.5H903.0Q905.0,204.5,905.0,206.5V242.0Z"/></g>
+<text class="tlw-t tlw-red" x="156.9" y="135.7" font-size="11" font-weight="600" text-anchor="middle">引爆窗口 2021-07-16 至 07-19</text>
+<text class="tlw-t tlw-ink" x="156.9" y="149.7" font-size="11" text-anchor="middle">20 条</text>
+<text class="tlw-t tlw-mut" x="888.8" y="86.0" font-size="10.5" text-anchor="middle">36 条</text>
 </svg>

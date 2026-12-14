@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1iQCszdEWV",
+  "aid": 117766694641124,
+  "title": "不是武峰不给面子",
+  "owner": {
+    "mid": 3546717408463187,
+    "name": "二哥他怕痒"
+  },
+  "pubdate": "2026-12-11T08:29:10Z",
+  "duration_s": 197,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "song-laohu-banquet"
+  ],
+  "scene_evidence": "仅检索词『宋老虎』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "hot",
+  "tier_basis": "播放 2,706,910 ≥ 100万（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i0.hdslb.com/bfs/archive/b9f5032facea9bef02486ff7b5aabf35347c92c9.jpg",
+  "cover_evidence": "mined: api-view@2026-12-14",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "宋老虎",
+    "order": "click",
+    "captured_at": "2026-12-14T09:28:42.582674Z"
+  },
+  "first_seen": "2026-12-14T09:28:42.582674Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-14T09:28:42.582674Z",
+      "endpoint": "api-view",
+      "view": 2706910,
+      "like": 107579,
+      "coin": 8052,
+      "favorite": 18760,
+      "share": 10984,
+      "danmaku": 2334,
+      "reply": 2630
+    }
+  ],
+  "notes": ""
+}

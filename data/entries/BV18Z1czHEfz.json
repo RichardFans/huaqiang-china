@@ -1,0 +1,51 @@
+{
+  "bvid": "BV18Z1czHEfz",
+  "aid": 117673312655447,
+  "title": "迪奥：我和JOJO天下第一好！",
+  "owner": {
+    "mid": 6927351,
+    "name": "橙某"
+  },
+  "pubdate": "2026-11-25T04:00:00Z",
+  "duration_s": 110,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "zhengfu-other"
+  ],
+  "scene_evidence": "仅检索词『征服 鬼畜』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 896,341 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i0.hdslb.com/bfs/archive/98fbe7d7cd6e797be45dd285f943451b0a2e2ad2.jpg",
+  "cover_evidence": "mined: api-view@2026-12-14",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "征服 鬼畜",
+    "order": "click",
+    "captured_at": "2026-12-14T09:28:42.582674Z"
+  },
+  "first_seen": "2026-12-14T09:28:42.582674Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-14T09:28:42.582674Z",
+      "endpoint": "api-view",
+      "view": 896341,
+      "like": 62770,
+      "coin": 3553,
+      "favorite": 16228,
+      "share": 9187,
+      "danmaku": 295,
+      "reply": 2619
+    }
+  ],
+  "notes": ""
+}
