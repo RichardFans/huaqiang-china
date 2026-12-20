@@ -39,75 +39,75 @@ Issues welcome: [submit](.github/ISSUE_TEMPLATE/submit_video.yml) ·
 [takedown](.github/ISSUE_TEMPLATE/takedown.yml).
 
 <!-- zfq:generated:start -->
-**241 derivative works catalogued** (Hall 17 · Hot 147 · Rising 77 · Seed 0) ｜ Human-reviewed 0 · Pending 241 (⚠) ｜ Data snapshot 2026-12-19 (UTC)
+**241 derivative works catalogued** (Hall 17 · Hot 147 · Rising 77 · Seed 0) ｜ Human-reviewed 0 · Pending 241 (⚠) ｜ Data snapshot 2026-12-20 (UTC)
 > Folk wisdom: humanity has unlocked less than 0.1% of Huaqiang's potential. This archive tried to compute a reproducible version and hit a ceiling: search exposes at most 1,000 results per keyword (10 keywords measured, all capped). The denominator is unknowable; the ledger holds 241 entries and keeps counting ([ADR-0009](docs/decisions/0009-development-metric.md))
 
 ## 🏆 Hall of Fame (≥ 10M views, 17 works)
 | # | Work | Creator | Published | Views | Coins | Form | Scene |
 |---|---|---|---|---|---|---|---|
-| 1 | [⚡萨 日 朗！！！⚡](https://www.bilibili.com/video/BV15L411p7M8) ⚠ | [夜雨星繁y](https://space.bilibili.com/39422678) | 2021-07 | 51,251,145 | 1,318,052 | Fan edit | Watermelon scene |
-| 2 | [无 伤 反 杀 刘 华 强](https://www.bilibili.com/video/BV1qb4y1z7ve) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-08 | 24,052,122 | 593,875 | Fan edit | Watermelon scene |
-| 3 | [买 瓜 大 队](https://www.bilibili.com/video/BV1CU4y137FJ) ⚠ | [小猪要吃好果子](https://space.bilibili.com/445423006) | 2021-07 | 22,986,144 | 244,490 | Fan edit | Watermelon scene |
-| 4 | [郝 哥 不 在](https://www.bilibili.com/video/BV1RwdhBmE3M) ⚠ | [岩罗Crv](https://space.bilibili.com/438256074) | 2026-04 | 16,265,341 | 423,006 | Fan edit | Watermelon scene |
-| 5 | [《内 向 顾 客》](https://www.bilibili.com/video/BV1Wv411n7FK) ⚠ | [无牙人](https://space.bilibili.com/509993026) | 2021-07 | 15,973,966 | 216,829 | Fan edit | Watermelon scene |
-| 6 | [你 真 敢 开 枪 啊 ？](https://www.bilibili.com/video/BV17w411R7Eb) ⚠ | [干物快乐宅](https://space.bilibili.com/2074416895) | 2021-07 | 15,359,976 | 74,639 | Fan edit | Watermelon scene |
-| 7 | [超 级 压 缩 毛 巾](https://www.bilibili.com/video/BV1184y1W79V) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2022-12 | 15,035,016 | 175,449 | Fan edit | Watermelon scene |
-| 8 | [《无实物表演》](https://www.bilibili.com/video/BV1NhRMBiEcy) ⚠ | [酸奶煎个蛋](https://space.bilibili.com/50391034) | 2026-05 | 14,214,735 | 64,945 | Fan edit | Watermelon scene |
-| 9 | [哥 谭 厨 师](https://www.bilibili.com/video/BV1Sf4y1T78M) ⚠ | [一大筐会飞的草莓](https://space.bilibili.com/36438715) | 2021-11 | 14,192,025 | 129,952 | Fan edit | Watermelon scene |
-| 10 | [特效炸裂！年度之战！特效小哥大战建模小哥4](https://www.bilibili.com/video/BV1k34y1z7Y6) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-12 | 13,543,818 | 2,253,988 | Fan edit | Watermelon scene |
-| 11 | [这个玩具也太会扭了吧！根本停不下来~哈哈哈哈](https://www.bilibili.com/video/BV1vv411P7CJ) ⚠ | [机智的Kason](https://space.bilibili.com/8549577) | 2021-09 | 12,636,826 | 158,803 | Fan edit | Watermelon scene |
-| 12 | ["只有这样，才知道你比的是厨师比赛"](https://www.bilibili.com/video/BV1kx4y1V78T) ⚠ | [一大筐会飞的草莓](https://space.bilibili.com/36438715) | 2023-02 | 12,192,752 | 263,713 | Fan edit | Watermelon scene |
-| 13 | [水果摊的刀竟然沾糖水？](https://www.bilibili.com/video/BV1RyAVecEJA) ⚠ | [周小闹是周小闹](https://space.bilibili.com/3546640096954436) | 2025-02 | 11,784,785 | 2,066 | Fan edit | Watermelon scene |
-| 14 | [《无能的郝哥》](https://www.bilibili.com/video/BV1kLRXBsE84) ⚠ | [增殖的发呆](https://space.bilibili.com/13641305) | 2026-05 | 11,589,558 | 109,101 | Fan edit | Watermelon scene |
-| 15 | [《梗王之王》多少梗，快来快来数一数，24678...](https://www.bilibili.com/video/BV1Ku411B7XR) ⚠ | [谭乔](https://space.bilibili.com/330415548) | 2022-03 | 11,254,891 | 215,987 | Fan edit | Watermelon scene |
-| 16 | [没 经 费 了](https://www.bilibili.com/video/BV1sP4y1W7Yt) ⚠ | [康师傅红烧甜不辣](https://space.bilibili.com/32837037) | 2021-08 | 10,729,438 | 290,056 | Fan edit | Watermelon scene |
-| 17 | [【互动视频】选择角色，结局由你来定！](https://www.bilibili.com/video/BV1vb4y1r7cg) ⚠ | [Captive柠檬](https://space.bilibili.com/398622703) | 2021-08 | 10,274,265 | 234,521 | Fan edit | Watermelon scene |
+| 1 | [⚡萨 日 朗！！！⚡](https://www.bilibili.com/video/BV15L411p7M8) ⚠ | [夜雨星繁y](https://space.bilibili.com/39422678) | 2021-07 | 51,253,843 | 1,318,094 | Fan edit | Watermelon scene |
+| 2 | [无 伤 反 杀 刘 华 强](https://www.bilibili.com/video/BV1qb4y1z7ve) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-08 | 24,052,421 | 593,879 | Fan edit | Watermelon scene |
+| 3 | [买 瓜 大 队](https://www.bilibili.com/video/BV1CU4y137FJ) ⚠ | [小猪要吃好果子](https://space.bilibili.com/445423006) | 2021-07 | 22,986,701 | 244,493 | Fan edit | Watermelon scene |
+| 4 | [郝 哥 不 在](https://www.bilibili.com/video/BV1RwdhBmE3M) ⚠ | [岩罗Crv](https://space.bilibili.com/438256074) | 2026-04 | 16,306,186 | 423,204 | Fan edit | Watermelon scene |
+| 5 | [《内 向 顾 客》](https://www.bilibili.com/video/BV1Wv411n7FK) ⚠ | [无牙人](https://space.bilibili.com/509993026) | 2021-07 | 15,974,752 | 216,832 | Fan edit | Watermelon scene |
+| 6 | [你 真 敢 开 枪 啊 ？](https://www.bilibili.com/video/BV17w411R7Eb) ⚠ | [干物快乐宅](https://space.bilibili.com/2074416895) | 2021-07 | 15,361,921 | 74,645 | Fan edit | Watermelon scene |
+| 7 | [超 级 压 缩 毛 巾](https://www.bilibili.com/video/BV1184y1W79V) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2022-12 | 15,035,423 | 175,449 | Fan edit | Watermelon scene |
+| 8 | [《无实物表演》](https://www.bilibili.com/video/BV1NhRMBiEcy) ⚠ | [酸奶煎个蛋](https://space.bilibili.com/50391034) | 2026-05 | 14,216,427 | 64,952 | Fan edit | Watermelon scene |
+| 9 | [哥 谭 厨 师](https://www.bilibili.com/video/BV1Sf4y1T78M) ⚠ | [一大筐会飞的草莓](https://space.bilibili.com/36438715) | 2021-11 | 14,192,749 | 129,958 | Fan edit | Watermelon scene |
+| 10 | [特效炸裂！年度之战！特效小哥大战建模小哥4](https://www.bilibili.com/video/BV1k34y1z7Y6) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-12 | 13,543,946 | 2,253,990 | Fan edit | Watermelon scene |
+| 11 | [这个玩具也太会扭了吧！根本停不下来~哈哈哈哈](https://www.bilibili.com/video/BV1vv411P7CJ) ⚠ | [机智的Kason](https://space.bilibili.com/8549577) | 2021-09 | 12,636,899 | 158,805 | Fan edit | Watermelon scene |
+| 12 | ["只有这样，才知道你比的是厨师比赛"](https://www.bilibili.com/video/BV1kx4y1V78T) ⚠ | [一大筐会飞的草莓](https://space.bilibili.com/36438715) | 2023-02 | 12,192,837 | 263,717 | Fan edit | Watermelon scene |
+| 13 | [水果摊的刀竟然沾糖水？](https://www.bilibili.com/video/BV1RyAVecEJA) ⚠ | [周小闹是周小闹](https://space.bilibili.com/3546640096954436) | 2025-02 | 11,785,207 | 2,066 | Fan edit | Watermelon scene |
+| 14 | [《无能的郝哥》](https://www.bilibili.com/video/BV1kLRXBsE84) ⚠ | [增殖的发呆](https://space.bilibili.com/13641305) | 2026-05 | 11,589,996 | 109,107 | Fan edit | Watermelon scene |
+| 15 | [《梗王之王》多少梗，快来快来数一数，24678...](https://www.bilibili.com/video/BV1Ku411B7XR) ⚠ | [谭乔](https://space.bilibili.com/330415548) | 2022-03 | 11,254,950 | 215,989 | Fan edit | Watermelon scene |
+| 16 | [没 经 费 了](https://www.bilibili.com/video/BV1sP4y1W7Yt) ⚠ | [康师傅红烧甜不辣](https://space.bilibili.com/32837037) | 2021-08 | 10,729,565 | 290,058 | Fan edit | Watermelon scene |
+| 17 | [【互动视频】选择角色，结局由你来定！](https://www.bilibili.com/video/BV1vb4y1r7cg) ⚠ | [Captive柠檬](https://space.bilibili.com/398622703) | 2021-08 | 10,274,642 | 234,523 | Fan edit | Watermelon scene |
 
 ## 🍉 The Watermelon Scene · Top 10
 | # | Work | Creator | Published | Views | Coins | Form | Scene |
 |---|---|---|---|---|---|---|---|
-| 1 | [⚡萨 日 朗！！！⚡](https://www.bilibili.com/video/BV15L411p7M8) ⚠ | [夜雨星繁y](https://space.bilibili.com/39422678) | 2021-07 | 51,251,145 | 1,318,052 | Fan edit | Watermelon scene |
-| 2 | [无 伤 反 杀 刘 华 强](https://www.bilibili.com/video/BV1qb4y1z7ve) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-08 | 24,052,122 | 593,875 | Fan edit | Watermelon scene |
-| 3 | [买 瓜 大 队](https://www.bilibili.com/video/BV1CU4y137FJ) ⚠ | [小猪要吃好果子](https://space.bilibili.com/445423006) | 2021-07 | 22,986,144 | 244,490 | Fan edit | Watermelon scene |
-| 4 | [郝 哥 不 在](https://www.bilibili.com/video/BV1RwdhBmE3M) ⚠ | [岩罗Crv](https://space.bilibili.com/438256074) | 2026-04 | 16,265,341 | 423,006 | Fan edit | Watermelon scene |
-| 5 | [《内 向 顾 客》](https://www.bilibili.com/video/BV1Wv411n7FK) ⚠ | [无牙人](https://space.bilibili.com/509993026) | 2021-07 | 15,973,966 | 216,829 | Fan edit | Watermelon scene |
-| 6 | [你 真 敢 开 枪 啊 ？](https://www.bilibili.com/video/BV17w411R7Eb) ⚠ | [干物快乐宅](https://space.bilibili.com/2074416895) | 2021-07 | 15,359,976 | 74,639 | Fan edit | Watermelon scene |
-| 7 | [超 级 压 缩 毛 巾](https://www.bilibili.com/video/BV1184y1W79V) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2022-12 | 15,035,016 | 175,449 | Fan edit | Watermelon scene |
-| 8 | [《无实物表演》](https://www.bilibili.com/video/BV1NhRMBiEcy) ⚠ | [酸奶煎个蛋](https://space.bilibili.com/50391034) | 2026-05 | 14,214,735 | 64,945 | Fan edit | Watermelon scene |
-| 9 | [哥 谭 厨 师](https://www.bilibili.com/video/BV1Sf4y1T78M) ⚠ | [一大筐会飞的草莓](https://space.bilibili.com/36438715) | 2021-11 | 14,192,025 | 129,952 | Fan edit | Watermelon scene |
-| 10 | [特效炸裂！年度之战！特效小哥大战建模小哥4](https://www.bilibili.com/video/BV1k34y1z7Y6) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-12 | 13,543,818 | 2,253,988 | Fan edit | Watermelon scene |
+| 1 | [⚡萨 日 朗！！！⚡](https://www.bilibili.com/video/BV15L411p7M8) ⚠ | [夜雨星繁y](https://space.bilibili.com/39422678) | 2021-07 | 51,253,843 | 1,318,094 | Fan edit | Watermelon scene |
+| 2 | [无 伤 反 杀 刘 华 强](https://www.bilibili.com/video/BV1qb4y1z7ve) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-08 | 24,052,421 | 593,879 | Fan edit | Watermelon scene |
+| 3 | [买 瓜 大 队](https://www.bilibili.com/video/BV1CU4y137FJ) ⚠ | [小猪要吃好果子](https://space.bilibili.com/445423006) | 2021-07 | 22,986,701 | 244,493 | Fan edit | Watermelon scene |
+| 4 | [郝 哥 不 在](https://www.bilibili.com/video/BV1RwdhBmE3M) ⚠ | [岩罗Crv](https://space.bilibili.com/438256074) | 2026-04 | 16,306,186 | 423,204 | Fan edit | Watermelon scene |
+| 5 | [《内 向 顾 客》](https://www.bilibili.com/video/BV1Wv411n7FK) ⚠ | [无牙人](https://space.bilibili.com/509993026) | 2021-07 | 15,974,752 | 216,832 | Fan edit | Watermelon scene |
+| 6 | [你 真 敢 开 枪 啊 ？](https://www.bilibili.com/video/BV17w411R7Eb) ⚠ | [干物快乐宅](https://space.bilibili.com/2074416895) | 2021-07 | 15,361,921 | 74,645 | Fan edit | Watermelon scene |
+| 7 | [超 级 压 缩 毛 巾](https://www.bilibili.com/video/BV1184y1W79V) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2022-12 | 15,035,423 | 175,449 | Fan edit | Watermelon scene |
+| 8 | [《无实物表演》](https://www.bilibili.com/video/BV1NhRMBiEcy) ⚠ | [酸奶煎个蛋](https://space.bilibili.com/50391034) | 2026-05 | 14,216,427 | 64,952 | Fan edit | Watermelon scene |
+| 9 | [哥 谭 厨 师](https://www.bilibili.com/video/BV1Sf4y1T78M) ⚠ | [一大筐会飞的草莓](https://space.bilibili.com/36438715) | 2021-11 | 14,192,749 | 129,958 | Fan edit | Watermelon scene |
+| 10 | [特效炸裂！年度之战！特效小哥大战建模小哥4](https://www.bilibili.com/video/BV1k34y1z7Y6) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-12 | 13,543,946 | 2,253,990 | Fan edit | Watermelon scene |
 
 → Full list (137): [docs/lists/scene-maigua.md](docs/lists/scene-maigua.md) ｜ [Site](https://richardfans.github.io/huaqiang-china/scene/maigua/)
 
 ## 🍜 Song Laohu’s Banquet · Top 10
 | # | Work | Creator | Published | Views | Coins | Form | Scene |
 |---|---|---|---|---|---|---|---|
-| 1 | [胡 言 乱 语](https://www.bilibili.com/video/BV15q4y197TJ) ⚠ | [小朱佩琪66](https://space.bilibili.com/430362460) | 2021-08 | 7,848,169 | 82,820 | Fan edit | Banquet scene |
-| 2 | [华强见宋老虎 但是唱跳RAP 【多梦综合征】【AI音乐宇宙】](https://www.bilibili.com/video/BV1Hy4k64Erk) ⚠ | [多梦综合征](https://space.bilibili.com/110071473) | 2026-08 | 7,288,695 | 263,171 | Fan edit | Banquet scene / Watermelon scene |
-| 3 | [多 动 症 4.0（宋老虎番外篇）](https://www.bilibili.com/video/BV1dhyrzME9J) ⚠ | [岩罗Crv](https://space.bilibili.com/438256074) | 2026-12 | 6,090,835 | 58,471 | Fan edit | Banquet scene / Watermelon scene |
-| 4 | [【梗百科】控告律师是啥梗？扣税国王的后继梗？](https://www.bilibili.com/video/BV1dA4m1c7XM) ⚠ | [梗百科](https://space.bilibili.com/1544008396) | 2024-04 | 6,010,739 | 4,603 | Fan edit | Banquet scene |
-| 5 | [这是我弟弟 我的刀盾](https://www.bilibili.com/video/BV1vnftBUErw) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2026-02 | 4,505,276 | 11,456 | Fan edit | Banquet scene |
-| 6 | [原始人，起洞！](https://www.bilibili.com/video/BV1iu4y1f7SZ) ⚠ | [黑猫的泪水](https://space.bilibili.com/111161461) | 2023-05 | 4,436,485 | 24,160 | Fan edit | Banquet scene |
-| 7 | [这是我弟弟吴京](https://www.bilibili.com/video/BV1QWaCzBE5Q) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2025-09 | 4,163,782 | 17,438 | Fan edit | Banquet scene |
-| 8 | [贾斯汀 · 比瓜](https://www.bilibili.com/video/BV1tv41137Th) ⚠ | [潮汕好男人](https://space.bilibili.com/19071708) | 2021-09 | 4,122,712 | 145,893 | Fan edit | Banquet scene |
-| 9 | [不是武峰不给面子](https://www.bilibili.com/video/BV1iQCszdEWV) ⚠ | [二哥他怕痒](https://space.bilibili.com/3546717408463187) | 2026-12 | 3,630,653 | 11,653 | Fan edit | Banquet scene |
-| 10 | [【梗百科】私人音效是啥梗？](https://www.bilibili.com/video/BV1cw4m1m7uZ) ⚠ | [梗百科](https://space.bilibili.com/1544008396) | 2024-04 | 3,396,391 | 2,017 | Fan edit | Banquet scene |
+| 1 | [胡 言 乱 语](https://www.bilibili.com/video/BV15q4y197TJ) ⚠ | [小朱佩琪66](https://space.bilibili.com/430362460) | 2021-08 | 7,851,419 | 82,825 | Fan edit | Banquet scene |
+| 2 | [华强见宋老虎 但是唱跳RAP 【多梦综合征】【AI音乐宇宙】](https://www.bilibili.com/video/BV1Hy4k64Erk) ⚠ | [多梦综合征](https://space.bilibili.com/110071473) | 2026-08 | 7,294,782 | 263,318 | Fan edit | Banquet scene / Watermelon scene |
+| 3 | [多 动 症 4.0（宋老虎番外篇）](https://www.bilibili.com/video/BV1dhyrzME9J) ⚠ | [岩罗Crv](https://space.bilibili.com/438256074) | 2026-12 | 6,146,307 | 59,231 | Fan edit | Banquet scene / Watermelon scene |
+| 4 | [【梗百科】控告律师是啥梗？扣税国王的后继梗？](https://www.bilibili.com/video/BV1dA4m1c7XM) ⚠ | [梗百科](https://space.bilibili.com/1544008396) | 2024-04 | 6,010,778 | 4,603 | Fan edit | Banquet scene |
+| 5 | [这是我弟弟 我的刀盾](https://www.bilibili.com/video/BV1vnftBUErw) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2026-02 | 4,505,400 | 11,456 | Fan edit | Banquet scene |
+| 6 | [原始人，起洞！](https://www.bilibili.com/video/BV1iu4y1f7SZ) ⚠ | [黑猫的泪水](https://space.bilibili.com/111161461) | 2023-05 | 4,436,531 | 24,160 | Fan edit | Banquet scene |
+| 7 | [这是我弟弟吴京](https://www.bilibili.com/video/BV1QWaCzBE5Q) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2025-09 | 4,163,859 | 17,438 | Fan edit | Banquet scene |
+| 8 | [贾斯汀 · 比瓜](https://www.bilibili.com/video/BV1tv41137Th) ⚠ | [潮汕好男人](https://space.bilibili.com/19071708) | 2021-09 | 4,122,793 | 145,893 | Fan edit | Banquet scene |
+| 9 | [不是武峰不给面子](https://www.bilibili.com/video/BV1iQCszdEWV) ⚠ | [二哥他怕痒](https://space.bilibili.com/3546717408463187) | 2026-12 | 3,677,008 | 11,875 | Fan edit | Banquet scene |
+| 10 | [【梗百科】私人音效是啥梗？](https://www.bilibili.com/video/BV1cw4m1m7uZ) ⚠ | [梗百科](https://space.bilibili.com/1544008396) | 2024-04 | 3,396,411 | 2,017 | Fan edit | Banquet scene |
 
 → Full list (59): [docs/lists/scene-song-laohu-banquet.md](docs/lists/scene-song-laohu-banquet.md) ｜ [Site](https://richardfans.github.io/huaqiang-china/scene/song-laohu-banquet/)
 
 ## 🔪 Feng Biao Scenes · Top 10
 | # | Work | Creator | Published | Views | Coins | Form | Scene |
 |---|---|---|---|---|---|---|---|
-| 1 | [韩剧  朴华强买瓜](https://www.bilibili.com/video/BV1Fq9uBtEYh) ⚠ | [神威-狗剩](https://space.bilibili.com/5432766) | 2026-04 | 3,400,649 | 19,295 | Fan edit | Watermelon scene / Feng Biao scenes |
-| 2 | [快点吃，一会儿华强该来了](https://www.bilibili.com/video/BV1iA411F7N5) ⚠ | [烹鲤鱼](https://space.bilibili.com/2045439) | 2021-09 | 3,248,301 | 2,427 | Fan edit | Feng Biao scenes |
-| 3 | [电视剧《征服》中那些黑老大们的原型，封彪真的下跪叫爷爷了吗？](https://www.bilibili.com/video/BV1Af4y1d7fv) ⚠ | [胆子不小的郑吉祥](https://space.bilibili.com/405036467) | 2020-07 | 2,903,107 | 15,907 | Fan edit | Feng Biao scenes |
-| 4 | [奥德修斯，跟我牛来拼你有这个实力吗？！](https://www.bilibili.com/video/BV1ZE8H6eE5W) ⚠ | [阿游Kidding](https://space.bilibili.com/1650750) | 2026-08 | 2,635,153 | 16,028 | Fan edit | Feng Biao scenes |
-| 5 | [爷料定不中用](https://www.bilibili.com/video/BV1d6421c7uT) ⚠ | [关节拉伤](https://space.bilibili.com/1324510) | 2024-03 | 1,122,092 | 5,726 | Fan edit | Feng Biao scenes |
-| 6 | [听说你这段时间一直在找我！](https://www.bilibili.com/video/BV1rxbAzPEWy) ⚠ | [GK影视Cut](https://space.bilibili.com/1700797777) | 2025-08 | 1,089,181 | 341 | Fan edit | Feng Biao scenes |
-| 7 | [这鹅腿你自己吞进去啊！](https://www.bilibili.com/video/BV1ffE66fEK2) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2026-06 | 823,405 | 2,962 | Fan edit | Feng Biao scenes |
+| 1 | [韩剧  朴华强买瓜](https://www.bilibili.com/video/BV1Fq9uBtEYh) ⚠ | [神威-狗剩](https://space.bilibili.com/5432766) | 2026-04 | 3,400,965 | 19,295 | Fan edit | Watermelon scene / Feng Biao scenes |
+| 2 | [快点吃，一会儿华强该来了](https://www.bilibili.com/video/BV1iA411F7N5) ⚠ | [烹鲤鱼](https://space.bilibili.com/2045439) | 2021-09 | 3,248,905 | 2,429 | Fan edit | Feng Biao scenes |
+| 3 | [电视剧《征服》中那些黑老大们的原型，封彪真的下跪叫爷爷了吗？](https://www.bilibili.com/video/BV1Af4y1d7fv) ⚠ | [胆子不小的郑吉祥](https://space.bilibili.com/405036467) | 2020-07 | 2,903,506 | 15,911 | Fan edit | Feng Biao scenes |
+| 4 | [奥德修斯，跟我牛来拼你有这个实力吗？！](https://www.bilibili.com/video/BV1ZE8H6eE5W) ⚠ | [阿游Kidding](https://space.bilibili.com/1650750) | 2026-08 | 2,635,313 | 16,028 | Fan edit | Feng Biao scenes |
+| 5 | [爷料定不中用](https://www.bilibili.com/video/BV1d6421c7uT) ⚠ | [关节拉伤](https://space.bilibili.com/1324510) | 2024-03 | 1,122,106 | 5,726 | Fan edit | Feng Biao scenes |
+| 6 | [听说你这段时间一直在找我！](https://www.bilibili.com/video/BV1rxbAzPEWy) ⚠ | [GK影视Cut](https://space.bilibili.com/1700797777) | 2025-08 | 1,089,516 | 341 | Fan edit | Feng Biao scenes |
+| 7 | [这鹅腿你自己吞进去啊！](https://www.bilibili.com/video/BV1ffE66fEK2) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2026-06 | 823,475 | 2,962 | Fan edit | Feng Biao scenes |
 | 8 | [「一场为期三年的严打」1996全国第二次严打！重拳出击一锅端（严打期间侦破的世纪大案）](https://www.bilibili.com/video/BV1nkt26MEjL) ⚠ | [能打胜仗-作风优良](https://space.bilibili.com/3690974205184051) | 2026-09 | 641,278 | 2,070 | Fan edit | Feng Biao scenes |
-| 9 | [历史中存在武器代差的战役](https://www.bilibili.com/video/BV1bV1MzvEpJ) ⚠ | [杂史漫谈](https://space.bilibili.com/3546977994279573) | 2026-11 | 526,775 | 157 | Fan edit | Feng Biao scenes |
-| 10 | [各位郝哥 节目叫《非常骚扰》](https://www.bilibili.com/video/BV1VWGJ6kEKo) ⚠ | [韩历飞羽666](https://space.bilibili.com/1172349285) | 2026-05 | 303,509 | 2,050 | Fan edit | Feng Biao scenes |
+| 9 | [历史中存在武器代差的战役](https://www.bilibili.com/video/BV1bV1MzvEpJ) ⚠ | [杂史漫谈](https://space.bilibili.com/3546977994279573) | 2026-11 | 527,930 | 157 | Fan edit | Feng Biao scenes |
+| 10 | [葫芦恶霸【AI MV大赛】](https://www.bilibili.com/video/BV1QHYP6JEmh) ⚠ | [Raymondsese](https://space.bilibili.com/1298657234) | 2026-10 | 304,311 | 192 | AI (other) | Feng Biao scenes |
 
 → Full list (14): [docs/lists/scene-feng-biao.md](docs/lists/scene-feng-biao.md) ｜ [Site](https://richardfans.github.io/huaqiang-china/scene/feng-biao/)
 
