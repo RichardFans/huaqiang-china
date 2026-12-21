@@ -1,0 +1,52 @@
+{
+  "bvid": "BV1SvbL6vEQp",
+  "aid": 117219019201185,
+  "title": "《强氏重工》",
+  "owner": {
+    "mid": 3546836222610374,
+    "name": "锁定天文阵营Lockin"
+  },
+  "pubdate": "2026-09-05T15:02:54Z",
+  "duration_s": 328,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua",
+    "zhengfu-other"
+  ],
+  "scene_evidence": "标题显式命中桥段词（maigua）；检索词『征服 鬼畜』补全",
+  "scene_status": "confirmed",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 146,619 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i1.hdslb.com/bfs/archive/37bbb5589cbd80600f21622484fed00499043151.jpg",
+  "cover_evidence": "mined: api-view@2026-12-21",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "征服 鬼畜",
+    "order": "click",
+    "captured_at": "2026-12-21T00:21:11.320475Z"
+  },
+  "first_seen": "2026-12-21T00:21:11.320475Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-21T00:21:11.320475Z",
+      "endpoint": "api-view",
+      "view": 146619,
+      "like": 6383,
+      "coin": 213,
+      "favorite": 6250,
+      "share": 165,
+      "danmaku": 191,
+      "reply": 110
+    }
+  ],
+  "notes": ""
+}

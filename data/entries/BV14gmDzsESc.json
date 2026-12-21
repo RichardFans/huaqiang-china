@@ -1,0 +1,51 @@
+{
+  "bvid": "BV14gmDzsESc",
+  "aid": 117796037990354,
+  "title": "刘华强到底有多狠？在警方眼皮底下作案，连老牌黑道都敢动？！【一千零一部】",
+  "owner": {
+    "mid": 927587,
+    "name": "木鱼水心"
+  },
+  "pubdate": "2026-12-16T12:53:51Z",
+  "duration_s": 1496,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "仅检索词『刘华强』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 505,854 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i2.hdslb.com/bfs/archive/0ce3c85c424cf6a8e2c48bdc72b93a99c987feb6.jpg",
+  "cover_evidence": "mined: api-view@2026-12-21",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "刘华强",
+    "order": "click",
+    "captured_at": "2026-12-21T00:21:11.320475Z"
+  },
+  "first_seen": "2026-12-21T00:21:11.320475Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-21T00:21:11.320475Z",
+      "endpoint": "api-view",
+      "view": 505854,
+      "like": 30034,
+      "coin": 10935,
+      "favorite": 4861,
+      "share": 692,
+      "danmaku": 2887,
+      "reply": 769
+    }
+  ],
+  "notes": ""
+}

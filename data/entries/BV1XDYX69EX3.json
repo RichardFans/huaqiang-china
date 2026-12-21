@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1XDYX69EX3",
+  "aid": 117257690681486,
+  "title": "⚡星星点瓜⚡",
+  "owner": {
+    "mid": 320911654,
+    "name": "掌控时光之龙"
+  },
+  "pubdate": "2026-09-12T10:55:30Z",
+  "duration_s": 244,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "仅检索词『华强买瓜』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 157,067 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i1.hdslb.com/bfs/archive/d456606e58e83bccca041b3cb4075711c2e408de.jpg",
+  "cover_evidence": "mined: api-view@2026-12-21",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "华强买瓜",
+    "order": "click",
+    "captured_at": "2026-12-21T00:21:11.320475Z"
+  },
+  "first_seen": "2026-12-21T00:21:11.320475Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-21T00:21:11.320475Z",
+      "endpoint": "api-view",
+      "view": 157067,
+      "like": 8823,
+      "coin": 4487,
+      "favorite": 2317,
+      "share": 549,
+      "danmaku": 285,
+      "reply": 304
+    }
+  ],
+  "notes": ""
+}

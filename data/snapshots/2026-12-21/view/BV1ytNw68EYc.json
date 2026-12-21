@@ -1,0 +1,270 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1ytNw68EYc",
+    "aid": 116900554147166,
+    "videos": 1,
+    "tid": 22,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 3,
+    "pic": "http://i0.hdslb.com/bfs/archive/2972c6c46eaf10f40a175f93fe3bdb27cea0e99f.jpg",
+    "title": "你是济公是吧？",
+    "pubdate": 1783761013,
+    "ctime": 1783761014,
+    "desc": "音MAD圈水太深，在大佬的指导下试试ai剧场。处女座，多指教。",
+    "desc_v2": [
+      {
+        "raw_text": "音MAD圈水太深，在大佬的指导下试试ai剧场。处女座，多指教。",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 85,
+    "mission_id": 4067376,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 519083408,
+      "name": "_还会回来吗_",
+      "face": "https://i2.hdslb.com/bfs/face/b9a9dd7f5cdbea3de7bbd9e77693cce468778782.jpg"
+    },
+    "stat": {
+      "aid": 116900554147166,
+      "view": 11792,
+      "danmaku": 12,
+      "reply": 26,
+      "favorite": 172,
+      "coin": 40,
+      "share": 16,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 575,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "含AI生成内容",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 39859913226,
+    "dimension": {
+      "width": 1440,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 8549310,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 39859913226,
+        "page": 1,
+        "from": "vupload",
+        "part": "你是济公是吧？",
+        "duration": 85,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1440,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/_00000b3abtzbvd1pq2tvypnkw1qjp8b_firsti.jpg",
+        "ctime": 1783781346,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 8549310,
+      "title": "AI小剧场",
+      "cover": "https://archive.biliimg.com/bfs/archive/8096d7b5552384101b5e652a21fc7c61b3058ad0.jpg",
+      "mid": 519083408,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 8549310,
+        "view": 11792,
+        "danmaku": 12,
+        "reply": 26,
+        "fav": 172,
+        "coin": 40,
+        "share": 16,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 575,
+        "vt": 0,
+        "vv": 11792
+      },
+      "ep_count": 1,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 8549310,
+          "id": 9523167,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 8549310,
+              "section_id": 9523167,
+              "id": 208003152,
+              "aid": 116900554147166,
+              "cid": 39859913226,
+              "title": "你是济公是吧？",
+              "attribute": 0,
+              "arc": {
+                "aid": 116900554147166,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/2972c6c46eaf10f40a175f93fe3bdb27cea0e99f.jpg",
+                "title": "你是济公是吧？",
+                "pubdate": 1783761013,
+                "ctime": 1783761013,
+                "desc": "",
+                "state": 0,
+                "duration": 85,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 519083408,
+                  "name": "_还会回来吗_",
+                  "face": "https://i2.hdslb.com/bfs/face/b9a9dd7f5cdbea3de7bbd9e77693cce468778782.jpg"
+                },
+                "stat": {
+                  "aid": 116900554147166,
+                  "view": 11792,
+                  "danmaku": 12,
+                  "reply": 26,
+                  "fav": 172,
+                  "coin": 40,
+                  "share": 16,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 575,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 11792
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 39859913226,
+                "page": 1,
+                "from": "vupload",
+                "part": "你是济公是吧？",
+                "duration": 85,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1440,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1ytNw68EYc",
+              "pages": [
+                {
+                  "cid": 39859913226,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "你是济公是吧？",
+                  "duration": 85,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1440,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

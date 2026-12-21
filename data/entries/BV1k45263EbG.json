@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1k45263EbG",
+  "aid": 116568113547387,
+  "title": "你这宝可梦有问题啊！",
+  "owner": {
+    "mid": 593987248,
+    "name": "九夜听风"
+  },
+  "pubdate": "2026-05-13T16:09:51Z",
+  "duration_s": 148,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "仅检索词『华强买瓜』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "hot",
+  "tier_basis": "播放 3,945,687 ≥ 100万（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i0.hdslb.com/bfs/archive/02f0d6d5a9fbfd3919b7e8d0161cd70d813692b7.jpg",
+  "cover_evidence": "mined: api-view@2026-12-21",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "华强买瓜",
+    "order": "click",
+    "captured_at": "2026-12-21T00:21:11.320475Z"
+  },
+  "first_seen": "2026-12-21T00:21:11.320475Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-21T00:21:11.320475Z",
+      "endpoint": "api-view",
+      "view": 3945687,
+      "like": 106599,
+      "coin": 23158,
+      "favorite": 28005,
+      "share": 42274,
+      "danmaku": 2689,
+      "reply": 3539
+    }
+  ],
+  "notes": ""
+}

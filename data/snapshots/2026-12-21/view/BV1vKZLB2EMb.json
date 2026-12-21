@@ -1,0 +1,473 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1vKZLB2EMb",
+    "aid": 116068253174823,
+    "videos": 1,
+    "tid": 216,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i0.hdslb.com/bfs/archive/a82e47146e8e3592e5f9e72d8af09500f87fcd84.jpg",
+    "title": "跟我刘华强拼，你有这个实力吗",
+    "pubdate": 1771061046,
+    "ctime": 1771061046,
+    "desc": "",
+    "desc_v2": null,
+    "state": 0,
+    "duration": 74,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 1,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 2075871844,
+      "name": "Lucky鱼乐",
+      "face": "https://i1.hdslb.com/bfs/face/bb6997057fd5934f115ae69918b43de68f3f5e8d.jpg"
+    },
+    "stat": {
+      "aid": 116068253174823,
+      "view": 472379,
+      "danmaku": 481,
+      "reply": 652,
+      "favorite": 6245,
+      "coin": 1709,
+      "share": 2061,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 18377,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "作者声明：该视频使用人工智能合成技术",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 36061514402,
+    "dimension": {
+      "width": 2560,
+      "height": 1440,
+      "rotate": 0
+    },
+    "season_id": 8751408,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 36061514402,
+        "page": 1,
+        "from": "vupload",
+        "part": "饭店",
+        "duration": 74,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 2560,
+          "height": 1440,
+          "rotate": 0
+        },
+        "first_frame": "http://i0.hdslb.com/bfs/storyff/_00003quo0iahgo5t522ohwy55qsn1fb_firsti.jpg",
+        "ctime": 1771071488,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 8751408,
+      "title": "华强买瓜",
+      "cover": "https://archive.biliimg.com/bfs/archive/24577fd3f16222f52951254452bc47efb27d8684.jpg",
+      "mid": 2075871844,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 8751408,
+        "view": 708635,
+        "danmaku": 891,
+        "reply": 990,
+        "fav": 8850,
+        "coin": 2650,
+        "share": 3227,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 29272,
+        "vt": 0,
+        "vv": 708635
+      },
+      "ep_count": 3,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 8751408,
+          "id": 9753562,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 8751408,
+              "section_id": 9753562,
+              "id": 213798744,
+              "aid": 116208829465872,
+              "cid": 36616929822,
+              "title": "华 强 爱 跳 舞",
+              "attribute": 0,
+              "arc": {
+                "aid": 116208829465872,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/f9a4f9b0d681506388319571c2f21a9c228d2cde.jpg",
+                "title": "华 强 爱 跳 舞",
+                "pubdate": 1773206049,
+                "ctime": 1773206049,
+                "desc": "",
+                "state": 0,
+                "duration": 90,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 2075871844,
+                  "name": "Lucky鱼乐",
+                  "face": "https://i1.hdslb.com/bfs/face/bb6997057fd5934f115ae69918b43de68f3f5e8d.jpg"
+                },
+                "stat": {
+                  "aid": 116208829465872,
+                  "view": 227679,
+                  "danmaku": 400,
+                  "reply": 307,
+                  "fav": 2503,
+                  "coin": 866,
+                  "share": 1141,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 10315,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 227679
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 36616929822,
+                "page": 1,
+                "from": "vupload",
+                "part": "华 强 爱 跳 舞",
+                "duration": 90,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2560,
+                  "height": 1440,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1kacozDE9T",
+              "pages": [
+                {
+                  "cid": 36616929822,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华 强 爱 跳 舞",
+                  "duration": 90,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2560,
+                    "height": 1440,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8751408,
+              "section_id": 9753562,
+              "id": 213798745,
+              "aid": 116068253174823,
+              "cid": 36061514402,
+              "title": "跟我刘华强拼，你有这个实力吗",
+              "attribute": 0,
+              "arc": {
+                "aid": 116068253174823,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/a82e47146e8e3592e5f9e72d8af09500f87fcd84.jpg",
+                "title": "跟我刘华强拼，你有这个实力吗",
+                "pubdate": 1771061046,
+                "ctime": 1771061046,
+                "desc": "",
+                "state": 0,
+                "duration": 74,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 2075871844,
+                  "name": "Lucky鱼乐",
+                  "face": "https://i1.hdslb.com/bfs/face/bb6997057fd5934f115ae69918b43de68f3f5e8d.jpg"
+                },
+                "stat": {
+                  "aid": 116068253174823,
+                  "view": 472379,
+                  "danmaku": 481,
+                  "reply": 652,
+                  "fav": 6245,
+                  "coin": 1709,
+                  "share": 2061,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 18377,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 472379
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 36061514402,
+                "page": 1,
+                "from": "vupload",
+                "part": "饭店",
+                "duration": 74,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2560,
+                  "height": 1440,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1vKZLB2EMb",
+              "pages": [
+                {
+                  "cid": 36061514402,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "饭店",
+                  "duration": 74,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2560,
+                    "height": 1440,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8751408,
+              "section_id": 9753562,
+              "id": 213875223,
+              "aid": 117040643836350,
+              "cid": 40608269745,
+              "title": "瓜摊上的舞者",
+              "attribute": 0,
+              "arc": {
+                "aid": 117040643836350,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/4f0c781e50a7872c20d4fdc233246d7dd5fc8f40.jpg",
+                "title": "瓜摊上的舞者",
+                "pubdate": 1785900600,
+                "ctime": 1785900600,
+                "desc": "",
+                "state": 0,
+                "duration": 106,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 2075871844,
+                  "name": "Lucky鱼乐",
+                  "face": "https://i1.hdslb.com/bfs/face/bb6997057fd5934f115ae69918b43de68f3f5e8d.jpg"
+                },
+                "stat": {
+                  "aid": 117040643836350,
+                  "view": 8577,
+                  "danmaku": 10,
+                  "reply": 31,
+                  "fav": 102,
+                  "coin": 75,
+                  "share": 25,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 580,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 8577
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40608269745,
+                "page": 1,
+                "from": "vupload",
+                "part": "瓜摊上的舞者",
+                "duration": 106,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2560,
+                  "height": 1440,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV19PMr6FEYH",
+              "pages": [
+                {
+                  "cid": 40608269745,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "瓜摊上的舞者",
+                  "duration": 106,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2560,
+                    "height": 1440,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

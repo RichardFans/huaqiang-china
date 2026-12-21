@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1em4s6hEho",
+  "aid": 117578957593580,
+  "title": "法律意识淡薄！政治立场坚定",
+  "owner": {
+    "mid": 87414963,
+    "name": "小艾伦-Eren"
+  },
+  "pubdate": "2026-11-08T04:39:26Z",
+  "duration_s": 134,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "仅检索词『刘华强』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 778,765 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i1.hdslb.com/bfs/archive/d6a907627f4c093f21bc173ea9fbe100c9dea28c.jpg",
+  "cover_evidence": "mined: api-view@2026-12-21",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "刘华强",
+    "order": "click",
+    "captured_at": "2026-12-21T00:21:11.320475Z"
+  },
+  "first_seen": "2026-12-21T00:21:11.320475Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-21T00:21:11.320475Z",
+      "endpoint": "api-view",
+      "view": 778765,
+      "like": 81364,
+      "coin": 601,
+      "favorite": 7200,
+      "share": 300,
+      "danmaku": 171,
+      "reply": 273
+    }
+  ],
+  "notes": ""
+}

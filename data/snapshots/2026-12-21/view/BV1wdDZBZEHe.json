@@ -1,0 +1,480 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1wdDZBZEHe",
+    "aid": 116377876697552,
+    "videos": 1,
+    "tid": 193,
+    "tid_v2": 2207,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i0.hdslb.com/bfs/archive/563041fe798e8b5adb9503b1103a839ed242c758.jpg",
+    "title": "华强买瓜 —— 但是最丝滑版本",
+    "pubdate": 1775786292,
+    "ctime": 1775786292,
+    "desc": "华强买瓜 —— 但是最丝滑版本",
+    "desc_v2": [
+      {
+        "raw_text": "华强买瓜 —— 但是最丝滑版本",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 125,
+    "mission_id": 4062355,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 278801573,
+      "name": "松风君",
+      "face": "https://i2.hdslb.com/bfs/face/02da6510e92e20e2cc26b0e11e146188f8ec42c6.jpg"
+    },
+    "stat": {
+      "aid": 116377876697552,
+      "view": 12320,
+      "danmaku": 13,
+      "reply": 39,
+      "favorite": 239,
+      "coin": 29,
+      "share": 12,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 899,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 37378656092,
+    "dimension": {
+      "width": 3840,
+      "height": 2160,
+      "rotate": 0
+    },
+    "season_id": 7872381,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 37378656092,
+        "page": 1,
+        "from": "vupload",
+        "part": "华强买瓜 —— 但是最丝滑版本",
+        "duration": 125,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 3840,
+          "height": 2160,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/_00000rib5uzu78f9q2cqvkn6uy3nwib_firsti.jpg",
+        "ctime": 1775786292,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 7872381,
+      "title": "全文背诵合集",
+      "cover": "https://archive.biliimg.com/bfs/archive/93595fe3615112c58ed5eb6cd035f44595c2ecb2.jpg",
+      "mid": 278801573,
+      "intro": "全文背诵合集",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 7872381,
+        "view": 288403,
+        "danmaku": 180,
+        "reply": 580,
+        "fav": 4789,
+        "coin": 552,
+        "share": 3219,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 6686,
+        "vt": 0,
+        "vv": 288403
+      },
+      "ep_count": 3,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 7872381,
+          "id": 8745394,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 7872381,
+              "section_id": 8745394,
+              "id": 188145749,
+              "aid": 116377876697552,
+              "cid": 37378656092,
+              "title": "华强买瓜 —— 但是最丝滑版本",
+              "attribute": 0,
+              "arc": {
+                "aid": 116377876697552,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/563041fe798e8b5adb9503b1103a839ed242c758.jpg",
+                "title": "华强买瓜 —— 但是最丝滑版本",
+                "pubdate": 1775786292,
+                "ctime": 1775786292,
+                "desc": "",
+                "state": 0,
+                "duration": 125,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 278801573,
+                  "name": "松风君",
+                  "face": "https://i2.hdslb.com/bfs/face/02da6510e92e20e2cc26b0e11e146188f8ec42c6.jpg"
+                },
+                "stat": {
+                  "aid": 116377876697552,
+                  "view": 12320,
+                  "danmaku": 13,
+                  "reply": 39,
+                  "fav": 239,
+                  "coin": 29,
+                  "share": 12,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 899,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 12320
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37378656092,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜 —— 但是最丝滑版本",
+                "duration": 125,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 2160,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1wdDZBZEHe",
+              "pages": [
+                {
+                  "cid": 37378656092,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜 —— 但是最丝滑版本",
+                  "duration": 125,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 2160,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7872381,
+              "section_id": 8745394,
+              "id": 222565605,
+              "aid": 114059953312275,
+              "cid": 42477356602,
+              "title": "徐州地方",
+              "attribute": 0,
+              "arc": {
+                "aid": 114059953312275,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/0ba5db7a5814ef4e5f37093dfa5769dc4553a8fe.jpg",
+                "title": "徐州地方",
+                "pubdate": 1740416955,
+                "ctime": 1740416955,
+                "desc": "",
+                "state": 0,
+                "duration": 123,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 278801573,
+                  "name": "松风君",
+                  "face": "https://i2.hdslb.com/bfs/face/02da6510e92e20e2cc26b0e11e146188f8ec42c6.jpg"
+                },
+                "stat": {
+                  "aid": 114059953312275,
+                  "view": 158809,
+                  "danmaku": 105,
+                  "reply": 187,
+                  "fav": 2171,
+                  "coin": 282,
+                  "share": 2506,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 3392,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 158809
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 42477356602,
+                "page": 1,
+                "from": "vupload",
+                "part": "蒋介石120",
+                "duration": 123,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 2160,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1a2P4ecECS",
+              "pages": [
+                {
+                  "cid": 42477356602,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "蒋介石120",
+                  "duration": 123,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 2160,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 7872381,
+              "section_id": 8745394,
+              "id": 235927382,
+              "aid": 117302636846926,
+              "cid": 42052815107,
+              "title": "世界伍佰墙起夜",
+              "attribute": 0,
+              "arc": {
+                "aid": 117302636846926,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/417061232dd68c0b3e8679570377e04d7bda25cd.jpg",
+                "title": "世界伍佰墙起夜",
+                "pubdate": 1789896936,
+                "ctime": 1789896936,
+                "desc": "",
+                "state": 0,
+                "duration": 295,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 278801573,
+                  "name": "松风君",
+                  "face": "https://i2.hdslb.com/bfs/face/02da6510e92e20e2cc26b0e11e146188f8ec42c6.jpg"
+                },
+                "stat": {
+                  "aid": 117302636846926,
+                  "view": 117274,
+                  "danmaku": 62,
+                  "reply": 354,
+                  "fav": 2379,
+                  "coin": 241,
+                  "share": 701,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 2395,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 117274
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 42052815107,
+                "page": 1,
+                "from": "vupload",
+                "part": "全文背诵~~~",
+                "duration": 295,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 2160,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1HGeq6bEuo",
+              "pages": [
+                {
+                  "cid": 42052815107,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "全文背诵~~~",
+                  "duration": 295,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 2160,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1gM4m1U7R7",
+    "aid": 1305945416,
+    "videos": 1,
+    "tid": 216,
+    "tid_v2": 2060,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i0.hdslb.com/bfs/archive/f18412111e116f1395c51c91c8b36218bf706552.jpg",
+    "title": "有一堆F1选手前来买瓜",
+    "pubdate": 1718768700,
+    "ctime": 1718700167,
+    "desc": "纯属鬼畜整活娱乐",
+    "desc_v2": [
+      {
+        "raw_text": "纯属鬼畜整活娱乐",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 62,
+    "mission_id": 1722371,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 25025586,
+      "name": "整活鬼畜狮",
+      "face": "https://i0.hdslb.com/bfs/face/981c9913884301d8ad28c285a782b1ef68b76725.jpg"
+    },
+    "stat": {
+      "aid": 1305945416,
+      "view": 80720,
+      "danmaku": 151,
+      "reply": 89,
+      "favorite": 1834,
+      "coin": 319,
+      "share": 286,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 8774,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 1586588880,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "premiere": null,
+    "teenage_mode": 0,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 1586588880,
+        "page": 1,
+        "from": "vupload",
+        "part": "有一堆F1选手前来买瓜",
+        "duration": 62,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/n240618sagoq35nupz1e1z9eiz88xa5u_firsti.jpg",
+        "ctime": 1718700167
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "is_season_display": false,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}
