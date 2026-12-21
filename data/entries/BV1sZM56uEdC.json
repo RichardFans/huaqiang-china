@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1sZM56uEdC",
+  "aid": 116885521765941,
+  "title": "睦子米卖瓜！",
+  "owner": {
+    "mid": 430551874,
+    "name": "夏不了一丶"
+  },
+  "pubdate": "2026-07-09T01:00:00Z",
+  "duration_s": 187,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "标题显式命中桥段词（maigua）；检索词『华强买瓜』补全",
+  "scene_status": "confirmed",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 240,737 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i2.hdslb.com/bfs/archive/6b2008bbd0f41e2a101acb26fb6346a9c80a1579.jpg",
+  "cover_evidence": "mined: api-view@2026-12-21",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "华强买瓜",
+    "order": "click",
+    "captured_at": "2026-12-21T00:21:11.320475Z"
+  },
+  "first_seen": "2026-12-21T00:21:11.320475Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-21T00:21:11.320475Z",
+      "endpoint": "api-view",
+      "view": 240737,
+      "like": 27254,
+      "coin": 2581,
+      "favorite": 11006,
+      "share": 4531,
+      "danmaku": 250,
+      "reply": 1052
+    }
+  ],
+  "notes": ""
+}

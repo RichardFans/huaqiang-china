@@ -1,0 +1,126 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1Gnj2zVEyK",
+    "aid": 114572564372999,
+    "videos": 1,
+    "tid": 183,
+    "tid_v2": 2001,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i1.hdslb.com/bfs/archive/4426b4ffb6ae5404e21f3dc9d67f516cc5c42845.jpg",
+    "title": "刘华强的落幕时刻，封飚总算能睡个安稳觉了。 \"征服 \"刘华强",
+    "pubdate": 1748238810,
+    "ctime": 1748238599,
+    "desc": "-",
+    "desc_v2": [
+      {
+        "raw_text": "-",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 201,
+    "mission_id": 4034775,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 1,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 3546748658125792,
+      "name": "国宝影视馆",
+      "face": "https://i1.hdslb.com/bfs/face/c63d7b2c7b340f2277e870fcedd746f1ac1b3011.jpg"
+    },
+    "stat": {
+      "aid": 114572564372999,
+      "view": 233673,
+      "danmaku": 226,
+      "reply": 169,
+      "favorite": 853,
+      "coin": 44,
+      "share": 29,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 9187,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 30157702254,
+    "dimension": {
+      "width": 1440,
+      "height": 1080,
+      "rotate": 0
+    },
+    "premiere": null,
+    "teenage_mode": 0,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 30157702254,
+        "page": 1,
+        "from": "vupload",
+        "part": "1748238380723",
+        "duration": 201,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1440,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i0.hdslb.com/bfs/storyff/n250526tx2dl0nq283f0ua23jscexs5t_firsti.jpg",
+        "ctime": 1748238599
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "is_season_display": false,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

@@ -1,0 +1,1523 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1384y127zF",
+    "aid": 619601083,
+    "videos": 1,
+    "tid": 216,
+    "tid_v2": 2060,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i2.hdslb.com/bfs/archive/6a3416658c157f98e5a1a700bf735dda523b08cd.jpg",
+    "title": "【反转】刘华强亲自来给封彪道歉",
+    "pubdate": 1696932869,
+    "ctime": 1696932869,
+    "desc": "",
+    "desc_v2": null,
+    "state": 0,
+    "duration": 241,
+    "mission_id": 1698362,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 495984423,
+      "name": "河南进口老牛皮",
+      "face": "https://i0.hdslb.com/bfs/face/6f2650163d4f6bf043042054ee2e8b1220206681.jpg"
+    },
+    "stat": {
+      "aid": 619601083,
+      "view": 14903,
+      "danmaku": 55,
+      "reply": 44,
+      "favorite": 132,
+      "coin": 56,
+      "share": 32,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 450,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 1294980985,
+    "dimension": {
+      "width": 1440,
+      "height": 780,
+      "rotate": 0
+    },
+    "season_id": 338205,
+    "premiere": null,
+    "teenage_mode": 0,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 1294980985,
+        "page": 1,
+        "from": "vupload",
+        "part": "【反转】刘华强亲自来给封彪道歉",
+        "duration": 241,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1440,
+          "height": 780,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/n231010sa3tpo9nkpv38302d77ls8pol_firsti.jpg",
+        "ctime": 1696932869
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 338205,
+      "title": "百变华强",
+      "cover": "https://archive.biliimg.com/bfs/archive/ac4decfb3ddd4d4fcf0578fa4d9a54c0ed46919a.jpg",
+      "mid": 495984423,
+      "intro": "华强买瓜变变变",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 338205,
+        "view": 1293490,
+        "danmaku": 3624,
+        "reply": 1236,
+        "fav": 9658,
+        "coin": 3656,
+        "share": 4450,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 51396,
+        "vt": 0,
+        "vv": 1293490
+      },
+      "ep_count": 13,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 338205,
+          "id": 390369,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 338205,
+              "section_id": 390369,
+              "id": 4161468,
+              "aid": 810652620,
+              "cid": 575645184,
+              "title": "前来买天然气的华强",
+              "attribute": 0,
+              "arc": {
+                "aid": 810652620,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/a448bfa522d2295a9a67039e5468139dfffccd64.jpg",
+                "title": "前来买天然气的华强",
+                "pubdate": 1649923979,
+                "ctime": 1649923979,
+                "desc": "",
+                "state": 0,
+                "duration": 229,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 495984423,
+                  "name": "河南进口老牛皮",
+                  "face": "https://i0.hdslb.com/bfs/face/6f2650163d4f6bf043042054ee2e8b1220206681.jpg"
+                },
+                "stat": {
+                  "aid": 810652620,
+                  "view": 10181,
+                  "danmaku": 15,
+                  "reply": 10,
+                  "fav": 32,
+                  "coin": 26,
+                  "share": 7,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 247,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 10181
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 575645184,
+                "page": 1,
+                "from": "vupload",
+                "part": "有一个人前来买天然气，但只能用卢布",
+                "duration": 229,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1280,
+                  "height": 720,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1x34y1v72c",
+              "pages": [
+                {
+                  "cid": 575645184,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "有一个人前来买天然气，但只能用卢布",
+                  "duration": 229,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1280,
+                    "height": 720,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 338205,
+              "section_id": 390369,
+              "id": 4161469,
+              "aid": 339705785,
+              "cid": 546020169,
+              "title": "高级特工刘华强潜入缅北诈骗集团",
+              "attribute": 0,
+              "arc": {
+                "aid": 339705785,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/593e9064de09fe8ed59e5ed868de2f6993e74dbf.jpg",
+                "title": "高级特工刘华强潜入缅北诈骗集团",
+                "pubdate": 1646888378,
+                "ctime": 1646888378,
+                "desc": "",
+                "state": 0,
+                "duration": 271,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 495984423,
+                  "name": "河南进口老牛皮",
+                  "face": "https://i0.hdslb.com/bfs/face/6f2650163d4f6bf043042054ee2e8b1220206681.jpg"
+                },
+                "stat": {
+                  "aid": 339705785,
+                  "view": 46141,
+                  "danmaku": 240,
+                  "reply": 103,
+                  "fav": 619,
+                  "coin": 354,
+                  "share": 113,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 2982,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 46141
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 546020169,
+                "page": 1,
+                "from": "vupload",
+                "part": "刘华强特工",
+                "duration": 271,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1280,
+                  "height": 720,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1LR4y1V73j",
+              "pages": [
+                {
+                  "cid": 546020169,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "刘华强特工",
+                  "duration": 271,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1280,
+                    "height": 720,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 338205,
+              "section_id": 390369,
+              "id": 14710295,
+              "aid": 432145155,
+              "cid": 879797490,
+              "title": "【误导向】刘华强副校长视察校内平价水果商店",
+              "attribute": 0,
+              "arc": {
+                "aid": 432145155,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/3cbb1e48a33b213ec9ddb31da27971200b05bbcb.jpg",
+                "title": "【误导向】刘华强副校长视察校内平价水果商店",
+                "pubdate": 1667443906,
+                "ctime": 1667443906,
+                "desc": "",
+                "state": 0,
+                "duration": 136,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 495984423,
+                  "name": "河南进口老牛皮",
+                  "face": "https://i0.hdslb.com/bfs/face/6f2650163d4f6bf043042054ee2e8b1220206681.jpg"
+                },
+                "stat": {
+                  "aid": 432145155,
+                  "view": 11442,
+                  "danmaku": 225,
+                  "reply": 27,
+                  "fav": 75,
+                  "coin": 54,
+                  "share": 23,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 516,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 11442
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 879797490,
+                "page": 1,
+                "from": "vupload",
+                "part": "【误导向】刘华强副校长视察校内平价水果商店",
+                "duration": 136,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1280,
+                  "height": 720,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1CG411A7js",
+              "pages": [
+                {
+                  "cid": 879797490,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "【误导向】刘华强副校长视察校内平价水果商店",
+                  "duration": 136,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1280,
+                    "height": 720,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 338205,
+              "section_id": 390369,
+              "id": 13893376,
+              "aid": 431762607,
+              "cid": 866866387,
+              "title": "【误导向】刘华强副校长突击视察学校饭堂",
+              "attribute": 0,
+              "arc": {
+                "aid": 431762607,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/77790f2d4982edec8eb2028e73015ad7d49e5854.jpg",
+                "title": "【误导向】刘华强副校长突击视察学校饭堂",
+                "pubdate": 1666253610,
+                "ctime": 1666253610,
+                "desc": "",
+                "state": 0,
+                "duration": 209,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 495984423,
+                  "name": "河南进口老牛皮",
+                  "face": "https://i0.hdslb.com/bfs/face/6f2650163d4f6bf043042054ee2e8b1220206681.jpg"
+                },
+                "stat": {
+                  "aid": 431762607,
+                  "view": 262977,
+                  "danmaku": 564,
+                  "reply": 170,
+                  "fav": 1891,
+                  "coin": 503,
+                  "share": 656,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 11275,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 262977
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 866866387,
+                "page": 1,
+                "from": "vupload",
+                "part": "【误导向】刘华强副校长突击视察学校饭堂",
+                "duration": 209,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1440,
+                  "height": 720,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1uG411L7Rp",
+              "pages": [
+                {
+                  "cid": 866866387,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "【误导向】刘华强副校长突击视察学校饭堂",
+                  "duration": 209,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1440,
+                    "height": 720,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 338205,
+              "section_id": 390369,
+              "id": 13124561,
+              "aid": 473850021,
+              "cid": 854506163,
+              "title": "【误导向】教导主任刘华强严查国庆擅自出校学生",
+              "attribute": 0,
+              "arc": {
+                "aid": 473850021,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/2783361c3cb37fc5bc8ae5058eac2895758fac70.jpg",
+                "title": "【误导向】教导主任刘华强严查国庆擅自出校学生",
+                "pubdate": 1665107262,
+                "ctime": 1665107262,
+                "desc": "",
+                "state": 0,
+                "duration": 209,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 495984423,
+                  "name": "河南进口老牛皮",
+                  "face": "https://i0.hdslb.com/bfs/face/6f2650163d4f6bf043042054ee2e8b1220206681.jpg"
+                },
+                "stat": {
+                  "aid": 473850021,
+                  "view": 349326,
+                  "danmaku": 589,
+                  "reply": 316,
+                  "fav": 2945,
+                  "coin": 902,
+                  "share": 958,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 16416,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 349326
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 854506163,
+                "page": 1,
+                "from": "vupload",
+                "part": "【误导向】教导主任刘华强严查国庆擅自出校学生",
+                "duration": 209,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1040,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1UT411P7xr",
+              "pages": [
+                {
+                  "cid": 854506163,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "【误导向】教导主任刘华强严查国庆擅自出校学生",
+                  "duration": 209,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1040,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 338205,
+              "section_id": 390369,
+              "id": 15962832,
+              "aid": 945433179,
+              "cid": 899009287,
+              "title": "郝哥西瓜摊传奇",
+              "attribute": 0,
+              "arc": {
+                "aid": 945433179,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/1e835724778a4b80de7803d5a34b9812c0c9a0b8.jpg",
+                "title": "郝哥西瓜摊传奇",
+                "pubdate": 1669081174,
+                "ctime": 1669081174,
+                "desc": "",
+                "state": 0,
+                "duration": 105,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 495984423,
+                  "name": "河南进口老牛皮",
+                  "face": "https://i0.hdslb.com/bfs/face/6f2650163d4f6bf043042054ee2e8b1220206681.jpg"
+                },
+                "stat": {
+                  "aid": 945433179,
+                  "view": 6114,
+                  "danmaku": 110,
+                  "reply": 7,
+                  "fav": 39,
+                  "coin": 11,
+                  "share": 7,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 131,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 6114
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 899009287,
+                "page": 1,
+                "from": "vupload",
+                "part": "郝哥西瓜摊传奇",
+                "duration": 105,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1280,
+                  "height": 720,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1SW4y1W7bF",
+              "pages": [
+                {
+                  "cid": 899009287,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "郝哥西瓜摊传奇",
+                  "duration": 105,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1280,
+                    "height": 720,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 338205,
+              "section_id": 390369,
+              "id": 16486937,
+              "aid": 903170460,
+              "cid": 906894807,
+              "title": "【误导向】刘华强同学备战大学英语四级考试",
+              "attribute": 0,
+              "arc": {
+                "aid": 903170460,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/ca917b66eba81d1a373423efca567a2a5d6962bc.jpg",
+                "title": "【误导向】刘华强同学备战大学英语四级考试",
+                "pubdate": 1669714419,
+                "ctime": 1669714419,
+                "desc": "",
+                "state": 0,
+                "duration": 286,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 495984423,
+                  "name": "河南进口老牛皮",
+                  "face": "https://i0.hdslb.com/bfs/face/6f2650163d4f6bf043042054ee2e8b1220206681.jpg"
+                },
+                "stat": {
+                  "aid": 903170460,
+                  "view": 28118,
+                  "danmaku": 330,
+                  "reply": 84,
+                  "fav": 312,
+                  "coin": 199,
+                  "share": 195,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1440,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 28118
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 906894807,
+                "page": 1,
+                "from": "vupload",
+                "part": "【误导向】刘华强同学备战大学英语四级考试",
+                "duration": 286,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1918,
+                  "height": 1038,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1QP4y1X78H",
+              "pages": [
+                {
+                  "cid": 906894807,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "【误导向】刘华强同学备战大学英语四级考试",
+                  "duration": 286,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1918,
+                    "height": 1038,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 338205,
+              "section_id": 390369,
+              "id": 26550616,
+              "aid": 654676229,
+              "cid": 1087656268,
+              "title": "【误导向】博士生导师刘华强教授",
+              "attribute": 0,
+              "arc": {
+                "aid": 654676229,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/a4bfe864f382fc9a4728bdc5bb363c93e9b035f7.jpg",
+                "title": "【误导向】博士生导师刘华强教授",
+                "pubdate": 1680939204,
+                "ctime": 1680939204,
+                "desc": "",
+                "state": 0,
+                "duration": 354,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 495984423,
+                  "name": "河南进口老牛皮",
+                  "face": "https://i0.hdslb.com/bfs/face/6f2650163d4f6bf043042054ee2e8b1220206681.jpg"
+                },
+                "stat": {
+                  "aid": 654676229,
+                  "view": 152966,
+                  "danmaku": 702,
+                  "reply": 178,
+                  "fav": 1465,
+                  "coin": 671,
+                  "share": 1081,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 5226,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 152966
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 1087656268,
+                "page": 1,
+                "from": "vupload",
+                "part": "【误导向】博士生导师刘华强教授",
+                "duration": 354,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1918,
+                  "height": 1038,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1Aa4y1T7aP",
+              "pages": [
+                {
+                  "cid": 1087656268,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "【误导向】博士生导师刘华强教授",
+                  "duration": 354,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1918,
+                    "height": 1038,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 338205,
+              "section_id": 390369,
+              "id": 28772356,
+              "aid": 400844006,
+              "cid": 1119141143,
+              "title": "【误导向】刘华强记者曝光五一假期宰客酒店",
+              "attribute": 0,
+              "arc": {
+                "aid": 400844006,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/d206813a50d2778b13ac448655c03834ab150d71.jpg",
+                "title": "【误导向】刘华强记者曝光五一假期宰客酒店",
+                "pubdate": 1683269852,
+                "ctime": 1683269852,
+                "desc": "",
+                "state": 0,
+                "duration": 458,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 495984423,
+                  "name": "河南进口老牛皮",
+                  "face": "https://i0.hdslb.com/bfs/face/6f2650163d4f6bf043042054ee2e8b1220206681.jpg"
+                },
+                "stat": {
+                  "aid": 400844006,
+                  "view": 13323,
+                  "danmaku": 186,
+                  "reply": 53,
+                  "fav": 95,
+                  "coin": 48,
+                  "share": 16,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 426,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 13323
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 1119141143,
+                "page": 1,
+                "from": "vupload",
+                "part": "【误导向】刘华强记者曝光五一假期宰客酒店",
+                "duration": 458,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1918,
+                  "height": 1038,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1wo4y1c7M2",
+              "pages": [
+                {
+                  "cid": 1119141143,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "【误导向】刘华强记者曝光五一假期宰客酒店",
+                  "duration": 458,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1918,
+                    "height": 1038,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 338205,
+              "section_id": 390369,
+              "id": 33883109,
+              "aid": 955791806,
+              "cid": 1191551094,
+              "title": "【宋老虎】医者仁心宋医生",
+              "attribute": 0,
+              "arc": {
+                "aid": 955791806,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/a94452449519579a2f24174b972bb1078670c765.jpg",
+                "title": "【宋老虎】医者仁心宋医生",
+                "pubdate": 1688975455,
+                "ctime": 1688975455,
+                "desc": "",
+                "state": 0,
+                "duration": 160,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 495984423,
+                  "name": "河南进口老牛皮",
+                  "face": "https://i0.hdslb.com/bfs/face/6f2650163d4f6bf043042054ee2e8b1220206681.jpg"
+                },
+                "stat": {
+                  "aid": 955791806,
+                  "view": 148500,
+                  "danmaku": 290,
+                  "reply": 102,
+                  "fav": 868,
+                  "coin": 339,
+                  "share": 257,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 4556,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 148500
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 1191551094,
+                "page": 1,
+                "from": "vupload",
+                "part": "【宋老虎】医者仁心宋医生",
+                "duration": 160,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1100,
+                  "height": 624,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1sW4y1o7XL",
+              "pages": [
+                {
+                  "cid": 1191551094,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "【宋老虎】医者仁心宋医生",
+                  "duration": 160,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1100,
+                    "height": 624,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 338205,
+              "section_id": 390369,
+              "id": 38994165,
+              "aid": 320812487,
+              "cid": 1262670781,
+              "title": "【误导向】博士生导师刘华强教授（2）",
+              "attribute": 0,
+              "arc": {
+                "aid": 320812487,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/ec2c041635b39e1b2bbde71f1252f712cfbdd114.jpg",
+                "title": "【误导向】博士生导师刘华强教授（2）",
+                "pubdate": 1694308074,
+                "ctime": 1694308074,
+                "desc": "",
+                "state": 0,
+                "duration": 256,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 495984423,
+                  "name": "河南进口老牛皮",
+                  "face": "https://i0.hdslb.com/bfs/face/6f2650163d4f6bf043042054ee2e8b1220206681.jpg"
+                },
+                "stat": {
+                  "aid": 320812487,
+                  "view": 247628,
+                  "danmaku": 311,
+                  "reply": 137,
+                  "fav": 1176,
+                  "coin": 490,
+                  "share": 1101,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 7701,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 247628
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 1262670781,
+                "page": 1,
+                "from": "vupload",
+                "part": "【误导向】博士生导师刘华强教授（2）",
+                "duration": 256,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1440,
+                  "height": 780,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1ww411S7EY",
+              "pages": [
+                {
+                  "cid": 1262670781,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "【误导向】博士生导师刘华强教授（2）",
+                  "duration": 256,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1440,
+                    "height": 780,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 338205,
+              "section_id": 390369,
+              "id": 40888032,
+              "aid": 364132348,
+              "cid": 1287371838,
+              "title": "【刘华强】刘 本 海 默",
+              "attribute": 0,
+              "arc": {
+                "aid": 364132348,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/94ae509319b9ad3f4f329aebdb8c914cb7b90050.jpg",
+                "title": "【刘华强】刘 本 海 默",
+                "pubdate": 1696308067,
+                "ctime": 1696308067,
+                "desc": "",
+                "state": 0,
+                "duration": 184,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 495984423,
+                  "name": "河南进口老牛皮",
+                  "face": "https://i0.hdslb.com/bfs/face/6f2650163d4f6bf043042054ee2e8b1220206681.jpg"
+                },
+                "stat": {
+                  "aid": 364132348,
+                  "view": 1872,
+                  "danmaku": 7,
+                  "reply": 5,
+                  "fav": 9,
+                  "coin": 3,
+                  "share": 4,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 30,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1872
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 1287371838,
+                "page": 1,
+                "from": "vupload",
+                "part": "【刘华强】刘 本 海 默",
+                "duration": 184,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1880,
+                  "height": 1038,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1w94y1h7sa",
+              "pages": [
+                {
+                  "cid": 1287371838,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "【刘华强】刘 本 海 默",
+                  "duration": 184,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1880,
+                    "height": 1038,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 338205,
+              "section_id": 390369,
+              "id": 41353457,
+              "aid": 619601083,
+              "cid": 1294980985,
+              "title": "【反转】刘华强亲自来给封彪道歉",
+              "attribute": 0,
+              "arc": {
+                "aid": 619601083,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/6a3416658c157f98e5a1a700bf735dda523b08cd.jpg",
+                "title": "【反转】刘华强亲自来给封彪道歉",
+                "pubdate": 1696932869,
+                "ctime": 1696932869,
+                "desc": "",
+                "state": 0,
+                "duration": 241,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 495984423,
+                  "name": "河南进口老牛皮",
+                  "face": "https://i0.hdslb.com/bfs/face/6f2650163d4f6bf043042054ee2e8b1220206681.jpg"
+                },
+                "stat": {
+                  "aid": 619601083,
+                  "view": 14903,
+                  "danmaku": 55,
+                  "reply": 44,
+                  "fav": 132,
+                  "coin": 56,
+                  "share": 32,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 450,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 14903
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 1294980985,
+                "page": 1,
+                "from": "vupload",
+                "part": "【反转】刘华强亲自来给封彪道歉",
+                "duration": 241,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1440,
+                  "height": 780,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1384y127zF",
+              "pages": [
+                {
+                  "cid": 1294980985,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "【反转】刘华强亲自来给封彪道歉",
+                  "duration": 241,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1440,
+                    "height": 780,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

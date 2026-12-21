@@ -1,0 +1,690 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV11R17ztEZH",
+    "aid": 117682171020742,
+    "videos": 1,
+    "tid": 47,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i0.hdslb.com/bfs/archive/3a3715ab9943bd8e7c7e11faca0a1b3ebece2b5d.jpg",
+    "title": "小跳瓜",
+    "pubdate": 1795687644,
+    "ctime": 1795687644,
+    "desc": "原曲：小跳蛙\n调音&剪辑：化成鸽儿",
+    "desc_v2": [
+      {
+        "raw_text": "原曲：小跳蛙\n调音&剪辑：化成鸽儿",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 86,
+    "mission_id": 4071424,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 3493084381842230,
+      "name": "化成鸽儿",
+      "face": "https://i2.hdslb.com/bfs/face/ccb05ff6c232f28d90e27d7a5d7f94a572bff7b0.jpg"
+    },
+    "stat": {
+      "aid": 117682171020742,
+      "view": 17727,
+      "danmaku": 304,
+      "reply": 96,
+      "favorite": 1257,
+      "coin": 190,
+      "share": 223,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 1817,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "含AI生成内容",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 43940841246,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 8265108,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 43940841246,
+        "page": 1,
+        "from": "vupload",
+        "part": "小跳瓜",
+        "duration": 86,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/_00000mz2njfpak1ht2qkpv1vewcto5b_firsti.jpg",
+        "ctime": 1795687644,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 8265108,
+      "title": "华强买瓜",
+      "cover": "https://archive.biliimg.com/bfs/archive/e16d4c0118377ee05847ac1bbe2d12c8e21be943.jpg",
+      "mid": 3493084381842230,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 8265108,
+        "view": 62567,
+        "danmaku": 402,
+        "reply": 324,
+        "fav": 2602,
+        "coin": 847,
+        "share": 427,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 4812,
+        "vt": 0,
+        "vv": 62567
+      },
+      "ep_count": 5,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 8265108,
+          "id": 9187185,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 8265108,
+              "section_id": 9187185,
+              "id": 199667721,
+              "aid": 116683708564066,
+              "cid": 38814944988,
+              "title": "⚡️《老师我肚子开了》⚡️",
+              "attribute": 0,
+              "arc": {
+                "aid": 116683708564066,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/e8ad28c326c21160a1b66cda392575401b8d6b53.jpg",
+                "title": "⚡️《老师我肚子开了》⚡️",
+                "pubdate": 1780452253,
+                "ctime": 1780452253,
+                "desc": "",
+                "state": 0,
+                "duration": 106,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3493084381842230,
+                  "name": "化成鸽儿",
+                  "face": "https://i2.hdslb.com/bfs/face/ccb05ff6c232f28d90e27d7a5d7f94a572bff7b0.jpg"
+                },
+                "stat": {
+                  "aid": 116683708564066,
+                  "view": 3154,
+                  "danmaku": 7,
+                  "reply": 21,
+                  "fav": 110,
+                  "coin": 18,
+                  "share": 11,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 178,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 3154
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38814944988,
+                "page": 1,
+                "from": "vupload",
+                "part": "HnVideoEditor_2026_06_03_095559209",
+                "duration": 106,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1CqV266Em2",
+              "pages": [
+                {
+                  "cid": 38814944988,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "HnVideoEditor_2026_06_03_095559209",
+                  "duration": 106,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8265108,
+              "section_id": 9187185,
+              "id": 199667724,
+              "aid": 116564774881362,
+              "cid": 38292033136,
+              "title": "⚡️买西瓜也用券⚡️",
+              "attribute": 0,
+              "arc": {
+                "aid": 116564774881362,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/27b03d4573f9895a453e862b2a89f9bdd607b9dc.jpg",
+                "title": "⚡️买西瓜也用券⚡️",
+                "pubdate": 1778637407,
+                "ctime": 1778637407,
+                "desc": "",
+                "state": 0,
+                "duration": 106,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3493084381842230,
+                  "name": "化成鸽儿",
+                  "face": "https://i2.hdslb.com/bfs/face/ccb05ff6c232f28d90e27d7a5d7f94a572bff7b0.jpg"
+                },
+                "stat": {
+                  "aid": 116564774881362,
+                  "view": 32803,
+                  "danmaku": 65,
+                  "reply": 146,
+                  "fav": 943,
+                  "coin": 527,
+                  "share": 142,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 2146,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 32803
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38292033136,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1778588864349",
+                "duration": 106,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1xA5L64EWU",
+              "pages": [
+                {
+                  "cid": 38292033136,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1778588864349",
+                  "duration": 106,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8265108,
+              "section_id": 9187185,
+              "id": 204180038,
+              "aid": 116804236086864,
+              "cid": 39364724068,
+              "title": "⚡️古娜拉劈瓜之神⚡️",
+              "attribute": 0,
+              "arc": {
+                "aid": 116804236086864,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/d499be2c93e5dd728ed7e62d78975a24f59f2342.jpg",
+                "title": "⚡️古娜拉劈瓜之神⚡️",
+                "pubdate": 1782291296,
+                "ctime": 1782291296,
+                "desc": "",
+                "state": 0,
+                "duration": 87,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3493084381842230,
+                  "name": "化成鸽儿",
+                  "face": "https://i2.hdslb.com/bfs/face/ccb05ff6c232f28d90e27d7a5d7f94a572bff7b0.jpg"
+                },
+                "stat": {
+                  "aid": 116804236086864,
+                  "view": 5409,
+                  "danmaku": 13,
+                  "reply": 34,
+                  "fav": 163,
+                  "coin": 53,
+                  "share": 33,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 286,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 5409
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 39364724068,
+                "page": 1,
+                "from": "vupload",
+                "part": "mmexport1782284805128",
+                "duration": 87,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1280,
+                  "height": 720,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1uxjd6DEHV",
+              "pages": [
+                {
+                  "cid": 39364724068,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "mmexport1782284805128",
+                  "duration": 87,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1280,
+                    "height": 720,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8265108,
+              "section_id": 9187185,
+              "id": 216281649,
+              "aid": 117097283718685,
+              "cid": 40924284751,
+              "title": "我曾将瓜摊翻涌成茬，也曾刀尖劈出盛夏",
+              "attribute": 0,
+              "arc": {
+                "aid": 117097283718685,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/5a303daba7e5ac474e9710a5e15bccc7e548d05d.jpg",
+                "title": "我曾将瓜摊翻涌成茬，也曾刀尖劈出盛夏",
+                "pubdate": 1786762801,
+                "ctime": 1786762801,
+                "desc": "",
+                "state": 0,
+                "duration": 107,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3493084381842230,
+                  "name": "化成鸽儿",
+                  "face": "https://i2.hdslb.com/bfs/face/ccb05ff6c232f28d90e27d7a5d7f94a572bff7b0.jpg"
+                },
+                "stat": {
+                  "aid": 117097283718685,
+                  "view": 3475,
+                  "danmaku": 13,
+                  "reply": 27,
+                  "fav": 129,
+                  "coin": 59,
+                  "share": 18,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 385,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 3475
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40924284751,
+                "page": 1,
+                "from": "vupload",
+                "part": "我曾将瓜摊翻涌成茬，也曾刀尖劈出盛夏",
+                "duration": 107,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1rgg36hEyZ",
+              "pages": [
+                {
+                  "cid": 40924284751,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "我曾将瓜摊翻涌成茬，也曾刀尖劈出盛夏",
+                  "duration": 107,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8265108,
+              "section_id": 9187185,
+              "id": 235738962,
+              "aid": 117682171020742,
+              "cid": 43940841246,
+              "title": "小跳瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 117682171020742,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/3a3715ab9943bd8e7c7e11faca0a1b3ebece2b5d.jpg",
+                "title": "小跳瓜",
+                "pubdate": 1795687644,
+                "ctime": 1795687644,
+                "desc": "",
+                "state": 0,
+                "duration": 86,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3493084381842230,
+                  "name": "化成鸽儿",
+                  "face": "https://i2.hdslb.com/bfs/face/ccb05ff6c232f28d90e27d7a5d7f94a572bff7b0.jpg"
+                },
+                "stat": {
+                  "aid": 117682171020742,
+                  "view": 17727,
+                  "danmaku": 304,
+                  "reply": 96,
+                  "fav": 1257,
+                  "coin": 190,
+                  "share": 223,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1817,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 17727
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 43940841246,
+                "page": 1,
+                "from": "vupload",
+                "part": "小跳瓜",
+                "duration": 86,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV11R17ztEZH",
+              "pages": [
+                {
+                  "cid": 43940841246,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "小跳瓜",
+                  "duration": 86,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

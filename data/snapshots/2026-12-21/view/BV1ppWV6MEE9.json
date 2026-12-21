@@ -1,0 +1,1004 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1ppWV6MEE9",
+    "aid": 117593084004027,
+    "videos": 1,
+    "tid": 183,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 3,
+    "pic": "http://i2.hdslb.com/bfs/archive/2524e4b5233254c8289c5d8b737d260e326c729d.jpg",
+    "title": "“强子，你也有今天啊”",
+    "pubdate": 1794370200,
+    "ctime": 1794328327,
+    "desc": "刘华强的报应，天道好轮回，大快人心！",
+    "desc_v2": [
+      {
+        "raw_text": "刘华强的报应，天道好轮回，大快人心！",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 284,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 282177610,
+      "name": "天天揍华强",
+      "face": "https://i1.hdslb.com/bfs/face/9839b6487064707394cfe9646d0f565029aaca77.jpg"
+    },
+    "stat": {
+      "aid": 117593084004027,
+      "view": 55823,
+      "danmaku": 161,
+      "reply": 43,
+      "favorite": 891,
+      "coin": 32,
+      "share": 38,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 5363,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "含AI生成内容",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 43496508623,
+    "dimension": {
+      "width": 1248,
+      "height": 720,
+      "rotate": 0
+    },
+    "season_id": 9343252,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 43496508623,
+        "page": 1,
+        "from": "vupload",
+        "part": "“强子，你也有今天啊”",
+        "duration": 284,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1248,
+          "height": 720,
+          "rotate": 0
+        },
+        "first_frame": "http://i0.hdslb.com/bfs/storyff/_0000327jonghwrfvb27kwirz1yiubeb_firsti.jpg",
+        "ctime": 1794328327,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 9343252,
+      "title": "豹2哥の创意工坊",
+      "cover": "https://archive.biliimg.com/bfs/archive/0cb29b80c421b84f40d0be0520d1718b64ec9bab.jpg",
+      "mid": 282177610,
+      "intro": "所有灵感、剧情、抽象都会聚集在此",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 9343252,
+        "view": 160137,
+        "danmaku": 504,
+        "reply": 261,
+        "fav": 2174,
+        "coin": 135,
+        "share": 446,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 12483,
+        "vt": 0,
+        "vv": 160137
+      },
+      "ep_count": 8,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 9343252,
+          "id": 10455324,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 9343252,
+              "section_id": 10455324,
+              "id": 228142899,
+              "aid": 116816080799550,
+              "cid": 39427245511,
+              "title": "刘 华 强 战 斗 力 最 低 的 一 集",
+              "attribute": 0,
+              "arc": {
+                "aid": 116816080799550,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/07103ca0ef32ced849092a4e78960efbb2b42ad4.jpg",
+                "title": "刘 华 强 战 斗 力 最 低 的 一 集",
+                "pubdate": 1782472563,
+                "ctime": 1782472563,
+                "desc": "",
+                "state": 0,
+                "duration": 215,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 282177610,
+                  "name": "天天揍华强",
+                  "face": "https://i1.hdslb.com/bfs/face/9839b6487064707394cfe9646d0f565029aaca77.jpg"
+                },
+                "stat": {
+                  "aid": 116816080799550,
+                  "view": 13384,
+                  "danmaku": 46,
+                  "reply": 35,
+                  "fav": 114,
+                  "coin": 26,
+                  "share": 15,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 294,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 13384
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 39427245511,
+                "page": 1,
+                "from": "vupload",
+                "part": "1782471323119",
+                "duration": 215,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 1920,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1hj756zE23",
+              "pages": [
+                {
+                  "cid": 39427245511,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "1782471323119",
+                  "duration": 215,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 1920,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9343252,
+              "section_id": 10455324,
+              "id": 228142910,
+              "aid": 117443984886220,
+              "cid": 42761916174,
+              "title": "“华强啊华强，郝哥断不了情根”（1）",
+              "attribute": 0,
+              "arc": {
+                "aid": 117443984886220,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/5d75067c569a1d9e0fef4b34e41a262563f7ce3b.jpg",
+                "title": "“华强啊华强，郝哥断不了情根”（1）",
+                "pubdate": 1792053780,
+                "ctime": 1792053780,
+                "desc": "",
+                "state": 0,
+                "duration": 19,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 282177610,
+                  "name": "天天揍华强",
+                  "face": "https://i1.hdslb.com/bfs/face/9839b6487064707394cfe9646d0f565029aaca77.jpg"
+                },
+                "stat": {
+                  "aid": 117443984886220,
+                  "view": 62373,
+                  "danmaku": 275,
+                  "reply": 142,
+                  "fav": 951,
+                  "coin": 45,
+                  "share": 371,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 4736,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 62373
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 42761916174,
+                "page": 1,
+                "from": "vupload",
+                "part": "lv_0_20261015162118",
+                "duration": 19,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1890,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV11JJ16RE88",
+              "pages": [
+                {
+                  "cid": 42761916174,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "lv_0_20261015162118",
+                  "duration": 19,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1890,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9343252,
+              "section_id": 10455324,
+              "id": 228142918,
+              "aid": 117448548287373,
+              "cid": 42782819519,
+              "title": "“华强啊华强，郝哥断不了情根”（2）",
+              "attribute": 0,
+              "arc": {
+                "aid": 117448548287373,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/5bc8a27693e7a0f2f567f7ad832d1da495ffe15a.jpg",
+                "title": "“华强啊华强，郝哥断不了情根”（2）",
+                "pubdate": 1792123200,
+                "ctime": 1792123200,
+                "desc": "",
+                "state": 0,
+                "duration": 31,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 282177610,
+                  "name": "天天揍华强",
+                  "face": "https://i1.hdslb.com/bfs/face/9839b6487064707394cfe9646d0f565029aaca77.jpg"
+                },
+                "stat": {
+                  "aid": 117448548287373,
+                  "view": 8973,
+                  "danmaku": 0,
+                  "reply": 12,
+                  "fav": 62,
+                  "coin": 8,
+                  "share": 9,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 161,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 8973
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 42782819519,
+                "page": 1,
+                "from": "vupload",
+                "part": "lv_0_20261016114605",
+                "duration": 31,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1080,
+                  "height": 1890,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1mtJQ6CERb",
+              "pages": [
+                {
+                  "cid": 42782819519,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "lv_0_20261016114605",
+                  "duration": 31,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1080,
+                    "height": 1890,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9343252,
+              "section_id": 10455324,
+              "id": 232883976,
+              "aid": 117593084004027,
+              "cid": 43496508623,
+              "title": "“强子，你也有今天啊”",
+              "attribute": 0,
+              "arc": {
+                "aid": 117593084004027,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/2524e4b5233254c8289c5d8b737d260e326c729d.jpg",
+                "title": "“强子，你也有今天啊”",
+                "pubdate": 1794370200,
+                "ctime": 1794370200,
+                "desc": "",
+                "state": 0,
+                "duration": 284,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 282177610,
+                  "name": "天天揍华强",
+                  "face": "https://i1.hdslb.com/bfs/face/9839b6487064707394cfe9646d0f565029aaca77.jpg"
+                },
+                "stat": {
+                  "aid": 117593084004027,
+                  "view": 55823,
+                  "danmaku": 161,
+                  "reply": 43,
+                  "fav": 891,
+                  "coin": 32,
+                  "share": 38,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 5363,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 55823
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 43496508623,
+                "page": 1,
+                "from": "vupload",
+                "part": "“强子，你也有今天啊”",
+                "duration": 284,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1248,
+                  "height": 720,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1ppWV6MEE9",
+              "pages": [
+                {
+                  "cid": 43496508623,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "“强子，你也有今天啊”",
+                  "duration": 284,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1248,
+                    "height": 720,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9343252,
+              "section_id": 10455324,
+              "id": 233807389,
+              "aid": 117620430865172,
+              "cid": 43630397114,
+              "title": "制裁强子战役胜利结算MVP",
+              "attribute": 0,
+              "arc": {
+                "aid": 117620430865172,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/681da7ad57ac43965855295734960c0965495294.jpg",
+                "title": "制裁强子战役胜利结算MVP",
+                "pubdate": 1794746667,
+                "ctime": 1794746667,
+                "desc": "",
+                "state": 0,
+                "duration": 60,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 282177610,
+                  "name": "天天揍华强",
+                  "face": "https://i1.hdslb.com/bfs/face/9839b6487064707394cfe9646d0f565029aaca77.jpg"
+                },
+                "stat": {
+                  "aid": 117620430865172,
+                  "view": 9330,
+                  "danmaku": 6,
+                  "reply": 14,
+                  "fav": 126,
+                  "coin": 4,
+                  "share": 2,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1819,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 9330
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 43630397114,
+                "page": 1,
+                "from": "vupload",
+                "part": "mmexport1794744415833",
+                "duration": 60,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 720,
+                  "height": 1280,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1EesH6dEif",
+              "pages": [
+                {
+                  "cid": 43630397114,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "mmexport1794744415833",
+                  "duration": 60,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 720,
+                    "height": 1280,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9343252,
+              "section_id": 10455324,
+              "id": 233899528,
+              "aid": 117623987700852,
+              "cid": 43644092482,
+              "title": "安东和bvvd的小故事（合集）",
+              "attribute": 0,
+              "arc": {
+                "aid": 117623987700852,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/dc2f28b7bfff49ee95948c8f2bee4bb48ed4a892.jpg",
+                "title": "安东和bvvd的小故事（合集）",
+                "pubdate": 1794800025,
+                "ctime": 1794800025,
+                "desc": "",
+                "state": 0,
+                "duration": 68,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 282177610,
+                  "name": "天天揍华强",
+                  "face": "https://i1.hdslb.com/bfs/face/9839b6487064707394cfe9646d0f565029aaca77.jpg"
+                },
+                "stat": {
+                  "aid": 117623987700852,
+                  "view": 2942,
+                  "danmaku": 7,
+                  "reply": 4,
+                  "fav": 10,
+                  "coin": 3,
+                  "share": 5,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 34,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 2942
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 43644092482,
+                "page": 1,
+                "from": "vupload",
+                "part": "mmexport1794799296586",
+                "duration": 68,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 960,
+                  "height": 720,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1fGsF6hEZ3",
+              "pages": [
+                {
+                  "cid": 43644092482,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "mmexport1794799296586",
+                  "duration": 68,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 960,
+                    "height": 720,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9343252,
+              "section_id": 10455324,
+              "id": 235058214,
+              "aid": 117660830403728,
+              "cid": 43835460788,
+              "title": "非凡魔丸、非凡反制",
+              "attribute": 0,
+              "arc": {
+                "aid": 117660830403728,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/4b7aef4ade734a0436e47171118bf3ceb6961ee0.jpg",
+                "title": "非凡魔丸、非凡反制",
+                "pubdate": 1795361956,
+                "ctime": 1795361956,
+                "desc": "",
+                "state": 0,
+                "duration": 111,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 282177610,
+                  "name": "天天揍华强",
+                  "face": "https://i1.hdslb.com/bfs/face/9839b6487064707394cfe9646d0f565029aaca77.jpg"
+                },
+                "stat": {
+                  "aid": 117660830403728,
+                  "view": 7006,
+                  "danmaku": 9,
+                  "reply": 11,
+                  "fav": 19,
+                  "coin": 13,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 65,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 7006
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 43835460788,
+                "page": 1,
+                "from": "vupload",
+                "part": "1795361738360",
+                "duration": 111,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV13Vy7zYELk",
+              "pages": [
+                {
+                  "cid": 43835460788,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "1795361738360",
+                  "duration": 111,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9343252,
+              "section_id": 10455324,
+              "id": 240161639,
+              "aid": 117811506577712,
+              "cid": 44578898203,
+              "title": "67餐厅小丑教你做美食",
+              "attribute": 0,
+              "arc": {
+                "aid": 117811506577712,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/97d5347329dc73f09d85deb1c48cc7ccdb58ca69.jpg",
+                "title": "67餐厅小丑教你做美食",
+                "pubdate": 1797661021,
+                "ctime": 1797661021,
+                "desc": "",
+                "state": 0,
+                "duration": 159,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 282177610,
+                  "name": "天天揍华强",
+                  "face": "https://i1.hdslb.com/bfs/face/9839b6487064707394cfe9646d0f565029aaca77.jpg"
+                },
+                "stat": {
+                  "aid": 117811506577712,
+                  "view": 306,
+                  "danmaku": 0,
+                  "reply": 0,
+                  "fav": 1,
+                  "coin": 4,
+                  "share": 5,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 12,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 306
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 44578898203,
+                "page": 1,
+                "from": "vupload",
+                "part": "67餐厅小丑教你做美食",
+                "duration": 159,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 480,
+                  "height": 864,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1kEUVz7EQy",
+              "pages": [
+                {
+                  "cid": 44578898203,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "67餐厅小丑教你做美食",
+                  "duration": 159,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 480,
+                    "height": 864,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

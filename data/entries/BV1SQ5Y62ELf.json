@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1SQ5Y62ELf",
+  "aid": 116576636377948,
+  "title": "老虎点了最便宜的套餐",
+  "owner": {
+    "mid": 91790758,
+    "name": "伊介书生"
+  },
+  "pubdate": "2026-05-15T04:16:20Z",
+  "duration_s": 168,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "song-laohu-banquet"
+  ],
+  "scene_evidence": "仅检索词『宋老虎』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "hot",
+  "tier_basis": "播放 1,237,632 ≥ 100万（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i1.hdslb.com/bfs/archive/4e692edceb79aada2a1b7674f9931ba4261b7d7a.jpg",
+  "cover_evidence": "mined: api-view@2026-12-21",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "宋老虎",
+    "order": "click",
+    "captured_at": "2026-12-21T00:21:11.320475Z"
+  },
+  "first_seen": "2026-12-21T00:21:11.320475Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-21T00:21:11.320475Z",
+      "endpoint": "api-view",
+      "view": 1237632,
+      "like": 50610,
+      "coin": 4811,
+      "favorite": 14362,
+      "share": 3578,
+      "danmaku": 1617,
+      "reply": 816
+    }
+  ],
+  "notes": ""
+}

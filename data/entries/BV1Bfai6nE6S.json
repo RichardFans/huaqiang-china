@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1Bfai6nE6S",
+  "aid": 117346643478993,
+  "title": "华强买瓜，但是蒋校长",
+  "owner": {
+    "mid": 156392004,
+    "name": "重庆塔司电脑定制批发"
+  },
+  "pubdate": "2026-09-28T04:01:30Z",
+  "duration_s": 249,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "标题显式命中桥段词（maigua）；检索词『刘华强』补全",
+  "scene_status": "confirmed",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 130,415 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i0.hdslb.com/bfs/archive/3e623a55b7e875875631c4b3e17942d5e68f47aa.jpg",
+  "cover_evidence": "mined: api-view@2026-12-21",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "刘华强",
+    "order": "click",
+    "captured_at": "2026-12-21T00:21:11.320475Z"
+  },
+  "first_seen": "2026-12-21T00:21:11.320475Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-21T00:21:11.320475Z",
+      "endpoint": "api-view",
+      "view": 130415,
+      "like": 2577,
+      "coin": 122,
+      "favorite": 1695,
+      "share": 182,
+      "danmaku": 258,
+      "reply": 139
+    }
+  ],
+  "notes": ""
+}
