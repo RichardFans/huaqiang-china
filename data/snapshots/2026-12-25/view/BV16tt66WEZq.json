@@ -1,0 +1,795 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV16tt66WEZq",
+    "aid": 117213164014563,
+    "videos": 1,
+    "tid": 216,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 3,
+    "pic": "http://i2.hdslb.com/bfs/archive/0b2bee071274645ec7566ca9e28133babbddf9f0.jpg",
+    "title": "每说一个“瓜”字，郝哥变华强10%",
+    "pubdate": 1788531409,
+    "ctime": 1788531409,
+    "desc": "-",
+    "desc_v2": [
+      {
+        "raw_text": "-",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 215,
+    "mission_id": 4067773,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 277742423,
+      "name": "拾柿是十四",
+      "face": "https://i2.hdslb.com/bfs/face/001e8b107d47dffb00956273b2ad99edd4111b03.jpg"
+    },
+    "stat": {
+      "aid": 117213164014563,
+      "view": 285996,
+      "danmaku": 317,
+      "reply": 193,
+      "favorite": 2563,
+      "coin": 315,
+      "share": 228,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 8052,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "含AI生成内容",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 41626700995,
+    "dimension": {
+      "width": 3840,
+      "height": 2160,
+      "rotate": 0
+    },
+    "season_id": 9021487,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 41626700995,
+        "page": 1,
+        "from": "vupload",
+        "part": "华强买瓜",
+        "duration": 215,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 3840,
+          "height": 2160,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/_00002s9j21k2ckzxg2mhrw3k7z4dwyb_firsti.jpg",
+        "ctime": 1788665374,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 9021487,
+      "title": "“瓜”",
+      "cover": "https://archive.biliimg.com/bfs/archive/1f1b7cc228e397928454ed3cd2f689278ca5021d.jpg",
+      "mid": 277742423,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 9021487,
+        "view": 3150619,
+        "danmaku": 6655,
+        "reply": 4115,
+        "fav": 38863,
+        "coin": 14292,
+        "share": 14889,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 120928,
+        "vt": 0,
+        "vv": 3150619
+      },
+      "ep_count": 6,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 9021487,
+          "id": 10068891,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 9021487,
+              "section_id": 10068891,
+              "id": 220727805,
+              "aid": 116550547801617,
+              "cid": 38240388093,
+              "title": "劈  瓜  杀  手",
+              "attribute": 0,
+              "arc": {
+                "aid": 116550547801617,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/c7b2f97495b5afaece6222b390ed97de5329e079.jpg",
+                "title": "劈  瓜  杀  手",
+                "pubdate": 1778421701,
+                "ctime": 1778421701,
+                "desc": "",
+                "state": 0,
+                "duration": 521,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 277742423,
+                  "name": "拾柿是十四",
+                  "face": "https://i2.hdslb.com/bfs/face/001e8b107d47dffb00956273b2ad99edd4111b03.jpg"
+                },
+                "stat": {
+                  "aid": 116550547801617,
+                  "view": 33839,
+                  "danmaku": 125,
+                  "reply": 75,
+                  "fav": 806,
+                  "coin": 241,
+                  "share": 147,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1508,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 33839
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38240388093,
+                "page": 1,
+                "from": "vupload",
+                "part": "劈  瓜  杀  手",
+                "duration": 521,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 2160,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1QH5n6UE8M",
+              "pages": [
+                {
+                  "cid": 38240388093,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "劈  瓜  杀  手",
+                  "duration": 521,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 2160,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9021487,
+              "section_id": 10068891,
+              "id": 220727821,
+              "aid": 116619200169782,
+              "cid": 38536612902,
+              "title": "孤 独 の 瓜 食 家",
+              "attribute": 0,
+              "arc": {
+                "aid": 116619200169782,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/481ab3ddf83d90ddff559ec9e73d8ad4cfc77670.jpg",
+                "title": "孤 独 の 瓜 食 家",
+                "pubdate": 1779467950,
+                "ctime": 1779467950,
+                "desc": "",
+                "state": 0,
+                "duration": 330,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 277742423,
+                  "name": "拾柿是十四",
+                  "face": "https://i2.hdslb.com/bfs/face/001e8b107d47dffb00956273b2ad99edd4111b03.jpg"
+                },
+                "stat": {
+                  "aid": 116619200169782,
+                  "view": 148181,
+                  "danmaku": 949,
+                  "reply": 448,
+                  "fav": 4039,
+                  "coin": 1903,
+                  "share": 3201,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 10393,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 148181
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38536612902,
+                "page": 1,
+                "from": "vupload",
+                "part": "孤 独 の 瓜 食 家",
+                "duration": 330,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 2160,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1CHGa6hERi",
+              "pages": [
+                {
+                  "cid": 38536612902,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "孤 独 の 瓜 食 家",
+                  "duration": 330,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 2160,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9021487,
+              "section_id": 10068891,
+              "id": 220727887,
+              "aid": 116709545477955,
+              "cid": 38939394105,
+              "title": "瓜 の 极 道",
+              "attribute": 0,
+              "arc": {
+                "aid": 116709545477955,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/c6d0d84b4ce5bca0c6e73c6310b9f5938356a5aa.jpg",
+                "title": "瓜 の 极 道",
+                "pubdate": 1780846655,
+                "ctime": 1780846655,
+                "desc": "",
+                "state": 0,
+                "duration": 222,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 277742423,
+                  "name": "拾柿是十四",
+                  "face": "https://i2.hdslb.com/bfs/face/001e8b107d47dffb00956273b2ad99edd4111b03.jpg"
+                },
+                "stat": {
+                  "aid": 116709545477955,
+                  "view": 193938,
+                  "danmaku": 611,
+                  "reply": 384,
+                  "fav": 3040,
+                  "coin": 806,
+                  "share": 873,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 8730,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 193938
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38939394105,
+                "page": 1,
+                "from": "vupload",
+                "part": "瓜 の 极 道",
+                "duration": 222,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3762,
+                  "height": 2160,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1BHEh6PExg",
+              "pages": [
+                {
+                  "cid": 38939394105,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "瓜 の 极 道",
+                  "duration": 222,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3762,
+                    "height": 2160,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9021487,
+              "section_id": 10068891,
+              "id": 220727901,
+              "aid": 117088844778863,
+              "cid": 40882667750,
+              "title": "每说一个“瓜”字，地球文明倒退10%",
+              "attribute": 0,
+              "arc": {
+                "aid": 117088844778863,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/013e9c5abb63c26eae8053ea050bc6dba75292be.jpg",
+                "title": "每说一个“瓜”字，地球文明倒退10%",
+                "pubdate": 1786634195,
+                "ctime": 1786634195,
+                "desc": "",
+                "state": 0,
+                "duration": 162,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 277742423,
+                  "name": "拾柿是十四",
+                  "face": "https://i2.hdslb.com/bfs/face/001e8b107d47dffb00956273b2ad99edd4111b03.jpg"
+                },
+                "stat": {
+                  "aid": 117088844778863,
+                  "view": 2221087,
+                  "danmaku": 4005,
+                  "reply": 2676,
+                  "fav": 24957,
+                  "coin": 10057,
+                  "share": 9841,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 84653,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 2221087
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40882667750,
+                "page": 1,
+                "from": "vupload",
+                "part": "每说一个“瓜”字，地球文明倒退10%",
+                "duration": 162,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 2160,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1Lxgs6ZEdG",
+              "pages": [
+                {
+                  "cid": 40882667750,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "每说一个“瓜”字，地球文明倒退10%",
+                  "duration": 162,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 2160,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9021487,
+              "section_id": 10068891,
+              "id": 220727923,
+              "aid": 117213164014563,
+              "cid": 41626700995,
+              "title": "每说一个“瓜”字，郝哥变华强10%",
+              "attribute": 0,
+              "arc": {
+                "aid": 117213164014563,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/0b2bee071274645ec7566ca9e28133babbddf9f0.jpg",
+                "title": "每说一个“瓜”字，郝哥变华强10%",
+                "pubdate": 1788531409,
+                "ctime": 1788531409,
+                "desc": "",
+                "state": 0,
+                "duration": 215,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 277742423,
+                  "name": "拾柿是十四",
+                  "face": "https://i2.hdslb.com/bfs/face/001e8b107d47dffb00956273b2ad99edd4111b03.jpg"
+                },
+                "stat": {
+                  "aid": 117213164014563,
+                  "view": 285996,
+                  "danmaku": 317,
+                  "reply": 193,
+                  "fav": 2563,
+                  "coin": 315,
+                  "share": 228,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 8052,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 285996
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 41626700995,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜",
+                "duration": 215,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 2160,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV16tt66WEZq",
+              "pages": [
+                {
+                  "cid": 41626700995,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜",
+                  "duration": 215,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 2160,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 9021487,
+              "section_id": 10068891,
+              "id": 222446779,
+              "aid": 117273964645129,
+              "cid": 41912370333,
+              "title": "华强买瓜，但恐怖游轮",
+              "attribute": 0,
+              "arc": {
+                "aid": 117273964645129,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/66a47d4f1d5e6c12c9af8aa48716e0cda032a5dd.jpg",
+                "title": "华强买瓜，但恐怖游轮",
+                "pubdate": 1789458717,
+                "ctime": 1789458717,
+                "desc": "",
+                "state": 0,
+                "duration": 521,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 277742423,
+                  "name": "拾柿是十四",
+                  "face": "https://i2.hdslb.com/bfs/face/001e8b107d47dffb00956273b2ad99edd4111b03.jpg"
+                },
+                "stat": {
+                  "aid": 117273964645129,
+                  "view": 267578,
+                  "danmaku": 648,
+                  "reply": 339,
+                  "fav": 3458,
+                  "coin": 970,
+                  "share": 599,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 7592,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 267578
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 41912370333,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但恐怖游轮",
+                "duration": 521,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1bweE6WEpm",
+              "pages": [
+                {
+                  "cid": 41912370333,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但恐怖游轮",
+                  "duration": 521,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}
