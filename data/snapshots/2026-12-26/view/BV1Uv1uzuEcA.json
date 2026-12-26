@@ -1,0 +1,126 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1Uv1uzuEcA",
+    "aid": 117694418388186,
+    "videos": 1,
+    "tid": 27,
+    "tid_v2": 2023,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 3,
+    "pic": "http://i0.hdslb.com/bfs/archive/eb53b643845839f59ebc34abb2ae121fe17c33f7.jpg",
+    "title": "郝哥：起来，你给我起来 《睡服》起床战争·倒反天罡",
+    "pubdate": 1795874749,
+    "ctime": 1795874750,
+    "desc": "视频使用tunee ai制作",
+    "desc_v2": [
+      {
+        "raw_text": "视频使用tunee ai制作",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 62,
+    "mission_id": 4071944,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 340307045,
+      "name": "柠小檬Max",
+      "face": "https://i2.hdslb.com/bfs/face/82846cb351ed7fee5939ca6fffa358b8a9a051f4.jpg"
+    },
+    "stat": {
+      "aid": 117694418388186,
+      "view": 187769,
+      "danmaku": 118,
+      "reply": 13,
+      "favorite": 935,
+      "coin": 28,
+      "share": 88,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 1604,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "含AI生成内容",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 44000411767,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 44000411767,
+        "page": 1,
+        "from": "vupload",
+        "part": "华强起床之《睡服》倒反天罡",
+        "duration": 62,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i0.hdslb.com/bfs/storyff/_00001mgmuorj1rt1824owo5v57euhob_firsti.jpg",
+        "ctime": 1795874750
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "is_season_display": false,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}
