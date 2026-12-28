@@ -1,0 +1,584 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1dRGb63EN9",
+    "aid": 116618663297581,
+    "videos": 1,
+    "tid": 216,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 3,
+    "pic": "http://i1.hdslb.com/bfs/archive/7c2e7db18c42b699e7225059bb86c8c2ca1cfad7.jpg",
+    "title": "有“一家人”前来买瓜",
+    "pubdate": 1779505200,
+    "ctime": 1779459645,
+    "desc": "有“一家人”前来买瓜",
+    "desc_v2": [
+      {
+        "raw_text": "有“一家人”前来买瓜",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 149,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 1697754825,
+      "name": "走音的五月",
+      "face": "https://i0.hdslb.com/bfs/face/f846c782800619b1e15dc7c7838ae50f14983e11.jpg"
+    },
+    "stat": {
+      "aid": 116618663297581,
+      "view": 170958,
+      "danmaku": 324,
+      "reply": 218,
+      "favorite": 2102,
+      "coin": 404,
+      "share": 331,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 5424,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "含AI生成内容",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 38533923781,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 8279853,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 38533923781,
+        "page": 1,
+        "from": "vupload",
+        "part": "有“一家人”前来买瓜",
+        "duration": 149,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/_00000zvr9reywm3e92i1og3zw03m1xb_firsti.jpg",
+        "ctime": 1779459645,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 8279853,
+      "title": "华强买瓜",
+      "cover": "https://archive.biliimg.com/bfs/archive/05b38e89bfbc1151838e9ac47fd92bf30cc726aa.jpg",
+      "mid": 1697754825,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 8279853,
+        "view": 236681,
+        "danmaku": 455,
+        "reply": 387,
+        "fav": 2761,
+        "coin": 610,
+        "share": 710,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 7598,
+        "vt": 0,
+        "vv": 236681
+      },
+      "ep_count": 4,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 8279853,
+          "id": 9203887,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 8279853,
+              "section_id": 9203887,
+              "id": 200127597,
+              "aid": 116618663297581,
+              "cid": 38533923781,
+              "title": "有“一家人”前来买瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 116618663297581,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/7c2e7db18c42b699e7225059bb86c8c2ca1cfad7.jpg",
+                "title": "有“一家人”前来买瓜",
+                "pubdate": 1779505200,
+                "ctime": 1779505200,
+                "desc": "",
+                "state": 0,
+                "duration": 149,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1697754825,
+                  "name": "走音的五月",
+                  "face": "https://i0.hdslb.com/bfs/face/f846c782800619b1e15dc7c7838ae50f14983e11.jpg"
+                },
+                "stat": {
+                  "aid": 116618663297581,
+                  "view": 170958,
+                  "danmaku": 324,
+                  "reply": 218,
+                  "fav": 2102,
+                  "coin": 404,
+                  "share": 331,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 5424,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 170958
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38533923781,
+                "page": 1,
+                "from": "vupload",
+                "part": "有“一家人”前来买瓜",
+                "duration": 149,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1dRGb63EN9",
+              "pages": [
+                {
+                  "cid": 38533923781,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "有“一家人”前来买瓜",
+                  "duration": 149,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8279853,
+              "section_id": 9203887,
+              "id": 200127598,
+              "aid": 116588799852982,
+              "cid": 38398132854,
+              "title": "有一个人前来卖瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 116588799852982,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/6e866425e759951c0056adb176c9439340ab21f6.jpg",
+                "title": "有一个人前来卖瓜",
+                "pubdate": 1779012000,
+                "ctime": 1779012000,
+                "desc": "",
+                "state": 0,
+                "duration": 90,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1697754825,
+                  "name": "走音的五月",
+                  "face": "https://i0.hdslb.com/bfs/face/f846c782800619b1e15dc7c7838ae50f14983e11.jpg"
+                },
+                "stat": {
+                  "aid": 116588799852982,
+                  "view": 25713,
+                  "danmaku": 36,
+                  "reply": 31,
+                  "fav": 236,
+                  "coin": 18,
+                  "share": 21,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 628,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 25713
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38398132854,
+                "page": 1,
+                "from": "vupload",
+                "part": "有一个人前来卖瓜",
+                "duration": 90,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1S3LE6rEuX",
+              "pages": [
+                {
+                  "cid": 38398132854,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "有一个人前来卖瓜",
+                  "duration": 90,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8279853,
+              "section_id": 9203887,
+              "id": 200132446,
+              "aid": 116698103484199,
+              "cid": 38888146523,
+              "title": "有一个海贼王前来买恶魔果实",
+              "attribute": 0,
+              "arc": {
+                "aid": 116698103484199,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/2a9ca05b626ef165f96cda9b74c7dd151f488838.jpg",
+                "title": "有一个海贼王前来买恶魔果实",
+                "pubdate": 1780714800,
+                "ctime": 1780714800,
+                "desc": "",
+                "state": 0,
+                "duration": 188,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1697754825,
+                  "name": "走音的五月",
+                  "face": "https://i0.hdslb.com/bfs/face/f846c782800619b1e15dc7c7838ae50f14983e11.jpg"
+                },
+                "stat": {
+                  "aid": 116698103484199,
+                  "view": 34918,
+                  "danmaku": 85,
+                  "reply": 106,
+                  "fav": 262,
+                  "coin": 114,
+                  "share": 286,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1189,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 34918
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38888146523,
+                "page": 1,
+                "from": "vupload",
+                "part": "有一个海贼王前来买恶魔果实",
+                "duration": 188,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1XK7y6ZEag",
+              "pages": [
+                {
+                  "cid": 38888146523,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "有一个海贼王前来买恶魔果实",
+                  "duration": 188,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8279853,
+              "section_id": 9203887,
+              "id": 204466383,
+              "aid": 116811097967068,
+              "cid": 39402868656,
+              "title": "⚡华强我们的感情好像生瓜蛋⚡",
+              "attribute": 0,
+              "arc": {
+                "aid": 116811097967068,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/0b5a4414262e637535f3c6a072d41cdd350ec501.jpg",
+                "title": "⚡华强我们的感情好像生瓜蛋⚡",
+                "pubdate": 1782464400,
+                "ctime": 1782464400,
+                "desc": "",
+                "state": 0,
+                "duration": 97,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 1697754825,
+                  "name": "走音的五月",
+                  "face": "https://i0.hdslb.com/bfs/face/f846c782800619b1e15dc7c7838ae50f14983e11.jpg"
+                },
+                "stat": {
+                  "aid": 116811097967068,
+                  "view": 5092,
+                  "danmaku": 10,
+                  "reply": 32,
+                  "fav": 161,
+                  "coin": 74,
+                  "share": 72,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 357,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 5092
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 39402868656,
+                "page": 1,
+                "from": "vupload",
+                "part": "⚡华强我们的感情好像生瓜蛋⚡",
+                "duration": 97,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1jj7a6YEz3",
+              "pages": [
+                {
+                  "cid": 39402868656,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "⚡华强我们的感情好像生瓜蛋⚡",
+                  "duration": 97,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

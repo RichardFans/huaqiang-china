@@ -39,8 +39,8 @@ Issues welcome: [submit](.github/ISSUE_TEMPLATE/submit_video.yml) ·
 [takedown](.github/ISSUE_TEMPLATE/takedown.yml).
 
 <!-- zfq:generated:start -->
-**259 derivative works catalogued** (Hall 17 · Hot 152 · Rising 90 · Seed 0) ｜ Human-reviewed 0 · Pending 259 (⚠) ｜ Data snapshot 2026-12-28 (UTC)
-> Folk wisdom: humanity has unlocked less than 0.1% of Huaqiang's potential. This archive tried to compute a reproducible version and hit a ceiling: search exposes at most 1,000 results per keyword (10 keywords measured, all capped). The denominator is unknowable; the ledger holds 259 entries and keeps counting ([ADR-0009](docs/decisions/0009-development-metric.md))
+**271 derivative works catalogued** (Hall 17 · Hot 156 · Rising 98 · Seed 0) ｜ Human-reviewed 0 · Pending 271 (⚠) ｜ Data snapshot 2026-12-28 (UTC)
+> Folk wisdom: humanity has unlocked less than 0.1% of Huaqiang's potential. This archive tried to compute a reproducible version and hit a ceiling: search exposes at most 1,000 results per keyword (10 keywords measured, all capped). The denominator is unknowable; the ledger holds 271 entries and keeps counting ([ADR-0009](docs/decisions/0009-development-metric.md))
 
 ## 🏆 Hall of Fame (≥ 10M views, 17 works)
 | # | Work | Creator | Published | Views | Coins | Form | Scene |
@@ -77,7 +77,7 @@ Issues welcome: [submit](.github/ISSUE_TEMPLATE/submit_video.yml) ·
 | 9 | [哥 谭 厨 师](https://www.bilibili.com/video/BV1Sf4y1T78M) ⚠ | [一大筐会飞的草莓](https://space.bilibili.com/36438715) | 2021-11 | 14,196,984 | 129,989 | Fan edit | Watermelon scene |
 | 10 | [特效炸裂！年度之战！特效小哥大战建模小哥4](https://www.bilibili.com/video/BV1k34y1z7Y6) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-12 | 13,544,873 | 2,254,012 | Fan edit | Watermelon scene |
 
-→ Full list (150): [docs/lists/scene-maigua.md](docs/lists/scene-maigua.md) ｜ [Site](https://richardfans.github.io/huaqiang-china/scene/maigua/)
+→ Full list (157): [docs/lists/scene-maigua.md](docs/lists/scene-maigua.md) ｜ [Site](https://richardfans.github.io/huaqiang-china/scene/maigua/)
 
 ## 🍜 Song Laohu’s Banquet · Top 10
 | # | Work | Creator | Published | Views | Coins | Form | Scene |
@@ -91,9 +91,9 @@ Issues welcome: [submit](.github/ISSUE_TEMPLATE/submit_video.yml) ·
 | 7 | [这是我弟弟吴京](https://www.bilibili.com/video/BV1QWaCzBE5Q) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2025-09 | 4,164,456 | 17,440 | Fan edit | Banquet scene |
 | 8 | [贾斯汀 · 比瓜](https://www.bilibili.com/video/BV1tv41137Th) ⚠ | [潮汕好男人](https://space.bilibili.com/19071708) | 2021-09 | 4,123,223 | 145,893 | Fan edit | Banquet scene |
 | 9 | [不是武峰不给面子](https://www.bilibili.com/video/BV1iQCszdEWV) ⚠ | [二哥他怕痒](https://space.bilibili.com/3546717408463187) | 2026-12 | 3,932,140 | 13,025 | Fan edit | Banquet scene |
-| 10 | [买瓜剧组的日常](https://www.bilibili.com/video/BV1czkzzMEip) ⚠ | [猫屎花生](https://space.bilibili.com/2115443931) | 2026-12 | 3,496,990 | 166,964 | Fan edit | Watermelon scene / Banquet scene |
+| 10 | [“还是会想你，还是想登你”](https://www.bilibili.com/video/BV1x3pJe2ELJ) ⚠ | [无事可做乐子人](https://space.bilibili.com/1965633476) | 2024-09 | 3,750,584 | 58,344 | Fan edit | Banquet scene |
 
-→ Full list (63): [docs/lists/scene-song-laohu-banquet.md](docs/lists/scene-song-laohu-banquet.md) ｜ [Site](https://richardfans.github.io/huaqiang-china/scene/song-laohu-banquet/)
+→ Full list (65): [docs/lists/scene-song-laohu-banquet.md](docs/lists/scene-song-laohu-banquet.md) ｜ [Site](https://richardfans.github.io/huaqiang-china/scene/song-laohu-banquet/)
 
 ## 🔪 Feng Biao Scenes · Top 10
 | # | Work | Creator | Published | Views | Coins | Form | Scene |
@@ -102,14 +102,14 @@ Issues welcome: [submit](.github/ISSUE_TEMPLATE/submit_video.yml) ·
 | 2 | [快点吃，一会儿华强该来了](https://www.bilibili.com/video/BV1iA411F7N5) ⚠ | [烹鲤鱼](https://space.bilibili.com/2045439) | 2021-09 | 3,253,683 | 2,429 | Fan edit | Feng Biao scenes |
 | 3 | [电视剧《征服》中那些黑老大们的原型，封彪真的下跪叫爷爷了吗？](https://www.bilibili.com/video/BV1Af4y1d7fv) ⚠ | [胆子不小的郑吉祥](https://space.bilibili.com/405036467) | 2020-07 | 2,906,184 | 15,917 | Fan edit | Feng Biao scenes |
 | 4 | [奥德修斯，跟我牛来拼你有这个实力吗？！](https://www.bilibili.com/video/BV1ZE8H6eE5W) ⚠ | [阿游Kidding](https://space.bilibili.com/1650750) | 2026-08 | 2,636,464 | 16,031 | Fan edit | Feng Biao scenes |
-| 5 | [爷料定不中用](https://www.bilibili.com/video/BV1d6421c7uT) ⚠ | [关节拉伤](https://space.bilibili.com/1324510) | 2024-03 | 1,122,227 | 5,726 | Fan edit | Feng Biao scenes |
-| 6 | [听说你这段时间一直在找我！](https://www.bilibili.com/video/BV1rxbAzPEWy) ⚠ | [GK影视Cut](https://space.bilibili.com/1700797777) | 2025-08 | 1,090,888 | 341 | Fan edit | Feng Biao scenes |
-| 7 | [这鹅腿你自己吞进去啊！](https://www.bilibili.com/video/BV1ffE66fEK2) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2026-06 | 823,792 | 2,962 | Fan edit | Feng Biao scenes |
-| 8 | [「一场为期三年的严打」1996全国第二次严打！重拳出击一锅端（严打期间侦破的世纪大案）](https://www.bilibili.com/video/BV1nkt26MEjL) ⚠ | [能打胜仗-作风优良](https://space.bilibili.com/3690974205184051) | 2026-09 | 641,278 | 2,070 | Fan edit | Feng Biao scenes |
-| 9 | [历史中存在武器代差的战役](https://www.bilibili.com/video/BV1bV1MzvEpJ) ⚠ | [杂史漫谈](https://space.bilibili.com/3546977994279573) | 2026-11 | 536,298 | 161 | Fan edit | Feng Biao scenes |
-| 10 | [外出登dua郎的杰哥](https://www.bilibili.com/video/BV16FTt6aE8s) ⚠ | [神威-狗剩](https://space.bilibili.com/5432766) | 2026-07 | 311,943 | 2,484 | Fan edit | Feng Biao scenes |
+| 5 | [同样的机会刘华强能把握住吗？](https://www.bilibili.com/video/BV13njGzLEad) ⚠ | [泰裤辣C总](https://space.bilibili.com/35656614) | 2025-05 | 1,169,752 | 3,532 | Fan edit | Feng Biao scenes |
+| 6 | [爷料定不中用](https://www.bilibili.com/video/BV1d6421c7uT) ⚠ | [关节拉伤](https://space.bilibili.com/1324510) | 2024-03 | 1,122,227 | 5,726 | Fan edit | Feng Biao scenes |
+| 7 | [听说你这段时间一直在找我！](https://www.bilibili.com/video/BV1rxbAzPEWy) ⚠ | [GK影视Cut](https://space.bilibili.com/1700797777) | 2025-08 | 1,090,888 | 341 | Fan edit | Feng Biao scenes |
+| 8 | [这鹅腿你自己吞进去啊！](https://www.bilibili.com/video/BV1ffE66fEK2) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2026-06 | 823,792 | 2,962 | Fan edit | Feng Biao scenes |
+| 9 | [「一场为期三年的严打」1996全国第二次严打！重拳出击一锅端（严打期间侦破的世纪大案）](https://www.bilibili.com/video/BV1nkt26MEjL) ⚠ | [能打胜仗-作风优良](https://space.bilibili.com/3690974205184051) | 2026-09 | 641,278 | 2,070 | Fan edit | Feng Biao scenes |
+| 10 | [历史中存在武器代差的战役](https://www.bilibili.com/video/BV1bV1MzvEpJ) ⚠ | [杂史漫谈](https://space.bilibili.com/3546977994279573) | 2026-11 | 536,298 | 161 | Fan edit | Feng Biao scenes |
 
-→ Full list (16): [docs/lists/scene-feng-biao.md](docs/lists/scene-feng-biao.md) ｜ [Site](https://richardfans.github.io/huaqiang-china/scene/feng-biao/)
+→ Full list (19): [docs/lists/scene-feng-biao.md](docs/lists/scene-feng-biao.md) ｜ [Site](https://richardfans.github.io/huaqiang-china/scene/feng-biao/)
 
 ## 📅 Chronicle at a glance
 | Year | Works | Forms | Top work |
@@ -118,9 +118,9 @@ Issues welcome: [submit](.github/ISSUE_TEMPLATE/submit_video.yml) ·
 | 2021 | 60 | Fan edit×54 · Guichu×6 | [⚡萨 日 朗！！！⚡](https://www.bilibili.com/video/BV15L411p7M8) |
 | 2022 | 16 | Fan edit×13 · Guichu×3 | [超 级 压 缩 毛 巾](https://www.bilibili.com/video/BV1184y1W79V) |
 | 2023 | 14 | Fan edit×14 | ["只有这样，才知道你比的是厨师比赛"](https://www.bilibili.com/video/BV1kx4y1V78T) |
-| 2024 | 9 | Fan edit×9 | [【梗百科】扣税“国王”是啥梗？听好了！乡巴佬？！！](https://www.bilibili.com/video/BV1fJ4m1e7Gv) |
-| 2025 | 7 | Fan edit×7 | [水果摊的刀竟然沾糖水？](https://www.bilibili.com/video/BV1RyAVecEJA) |
-| 2026 | 152 | Fan edit×132 · Guichu×9 · AI cover×8 · AI (other)×3 | [郝 哥 不 在](https://www.bilibili.com/video/BV1RwdhBmE3M) |
+| 2024 | 10 | Fan edit×10 | [【梗百科】扣税“国王”是啥梗？听好了！乡巴佬？！！](https://www.bilibili.com/video/BV1fJ4m1e7Gv) |
+| 2025 | 8 | Fan edit×8 | [水果摊的刀竟然沾糖水？](https://www.bilibili.com/video/BV1RyAVecEJA) |
+| 2026 | 162 | Fan edit×141 · Guichu×10 · AI cover×8 · AI (other)×3 | [郝 哥 不 在](https://www.bilibili.com/video/BV1RwdhBmE3M) |
 
 > First-hand pubdates already show the **ignition window of 2021-07-16 to 19** (hall-of-fame works clustered within four days); the 2026 sample includes works carrying Bilibili's official “AI-synthesized” label. Staging conclusions await deeper pubdate paging: [chronicle draft](reports/chronicle-draft.md) · [methodology](docs/methodology.md). ⚠ = pending human review ([ADR-0006](docs/decisions/0006-review-gate.md)).
 

@@ -1,0 +1,579 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1JH8Z6uE6T",
+    "aid": 117162513600730,
+    "videos": 1,
+    "tid": 22,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i0.hdslb.com/bfs/archive/a16d0c60fb54889bc81eaba1658231ec869a356a.jpg",
+    "title": "迪瓜奥特曼",
+    "pubdate": 1787758365,
+    "ctime": 1787758365,
+    "desc": "",
+    "desc_v2": null,
+    "state": 0,
+    "duration": 151,
+    "mission_id": 4067773,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 509811874,
+      "name": "斯隆隆",
+      "face": "https://i1.hdslb.com/bfs/face/6a88f161d5020229b536831e45d23e8c05928a09.jpg"
+    },
+    "stat": {
+      "aid": 117162513600730,
+      "view": 37984,
+      "danmaku": 75,
+      "reply": 77,
+      "favorite": 582,
+      "coin": 84,
+      "share": 118,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 1316,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "含AI生成内容",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 41438151201,
+    "dimension": {
+      "width": 3840,
+      "height": 2160,
+      "rotate": 0
+    },
+    "season_id": 8972849,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 41438151201,
+        "page": 1,
+        "from": "vupload",
+        "part": "8月29日(1)",
+        "duration": 151,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 3840,
+          "height": 2160,
+          "rotate": 0
+        },
+        "first_frame": "http://i1.hdslb.com/bfs/storyff/_00002uq35mr7o0q272wnagcqgdz4crb_firsti.jpg",
+        "ctime": 1788105255,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 8972849,
+      "title": "华强宇宙",
+      "cover": "https://i0.hdslb.com/bfs/templar/york-static/viedeo_material_default.png",
+      "mid": 509811874,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 8972849,
+        "view": 192371,
+        "danmaku": 613,
+        "reply": 377,
+        "fav": 2778,
+        "coin": 1090,
+        "share": 816,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 11904,
+        "vt": 0,
+        "vv": 192371
+      },
+      "ep_count": 4,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 8972849,
+          "id": 10010473,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 8972849,
+              "section_id": 10010473,
+              "id": 219633787,
+              "aid": 117162513600730,
+              "cid": 41438151201,
+              "title": "我踏马加入胜利队了是吧！",
+              "attribute": 0,
+              "arc": {
+                "aid": 117162513600730,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/a16d0c60fb54889bc81eaba1658231ec869a356a.jpg",
+                "title": "我踏马加入胜利队了是吧！",
+                "pubdate": 1787758365,
+                "ctime": 1787758365,
+                "desc": "",
+                "state": 0,
+                "duration": 151,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 509811874,
+                  "name": "斯隆隆",
+                  "face": "https://i1.hdslb.com/bfs/face/6a88f161d5020229b536831e45d23e8c05928a09.jpg"
+                },
+                "stat": {
+                  "aid": 117162513600730,
+                  "view": 37984,
+                  "danmaku": 75,
+                  "reply": 77,
+                  "fav": 582,
+                  "coin": 84,
+                  "share": 118,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1316,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 37984
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 41438151201,
+                "page": 1,
+                "from": "vupload",
+                "part": "8月29日(1)",
+                "duration": 151,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3840,
+                  "height": 2160,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1JH8Z6uE6T",
+              "pages": [
+                {
+                  "cid": 41438151201,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "8月29日(1)",
+                  "duration": 151,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3840,
+                    "height": 2160,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8972849,
+              "section_id": 10010473,
+              "id": 219633788,
+              "aid": 985092260,
+              "cid": 818284005,
+              "title": "这是我弟弟...周瑜",
+              "attribute": 0,
+              "arc": {
+                "aid": 985092260,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/a49e1a805dc09a0d1a10e06cfc33326621589fcf.jpg",
+                "title": "这是我弟弟...周瑜",
+                "pubdate": 1661774712,
+                "ctime": 1661774712,
+                "desc": "",
+                "state": 0,
+                "duration": 113,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 509811874,
+                  "name": "斯隆隆",
+                  "face": "https://i1.hdslb.com/bfs/face/6a88f161d5020229b536831e45d23e8c05928a09.jpg"
+                },
+                "stat": {
+                  "aid": 985092260,
+                  "view": 19237,
+                  "danmaku": 96,
+                  "reply": 26,
+                  "fav": 175,
+                  "coin": 40,
+                  "share": 21,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1264,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 19237
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 818284005,
+                "page": 1,
+                "from": "vupload",
+                "part": "这是我弟弟...周瑜",
+                "duration": 113,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1Tt4y1J7Q6",
+              "pages": [
+                {
+                  "cid": 818284005,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "这是我弟弟...周瑜",
+                  "duration": 113,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8972849,
+              "section_id": 10010473,
+              "id": 219633850,
+              "aid": 849174006,
+              "cid": 442999525,
+              "title": "【阳间向】八十岁的郝哥还在卖瓜.....",
+              "attribute": 0,
+              "arc": {
+                "aid": 849174006,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/f1d5aaca1f2a4f1e0727f35b84a62913aa261238.jpg",
+                "title": "【阳间向】八十岁的郝哥还在卖瓜.....",
+                "pubdate": 1636988283,
+                "ctime": 1636988283,
+                "desc": "",
+                "state": 0,
+                "duration": 139,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 509811874,
+                  "name": "斯隆隆",
+                  "face": "https://i1.hdslb.com/bfs/face/6a88f161d5020229b536831e45d23e8c05928a09.jpg"
+                },
+                "stat": {
+                  "aid": 849174006,
+                  "view": 129028,
+                  "danmaku": 431,
+                  "reply": 270,
+                  "fav": 2001,
+                  "coin": 958,
+                  "share": 674,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 9255,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 129028
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 442999525,
+                "page": 1,
+                "from": "vupload",
+                "part": "老年郝哥",
+                "duration": 139,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1iL4y1v7nx",
+              "pages": [
+                {
+                  "cid": 442999525,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "老年郝哥",
+                  "duration": 139,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8972849,
+              "section_id": 10010473,
+              "id": 222422146,
+              "aid": 117273410999859,
+              "cid": 41936490100,
+              "title": "一往无前虎山行",
+              "attribute": 0,
+              "arc": {
+                "aid": 117273410999859,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/a22c6def323e0468722db77d9de5bdec6b1c49e0.jpg",
+                "title": "一往无前虎山行",
+                "pubdate": 1789450306,
+                "ctime": 1789450306,
+                "desc": "",
+                "state": 0,
+                "duration": 147,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 509811874,
+                  "name": "斯隆隆",
+                  "face": "https://i1.hdslb.com/bfs/face/6a88f161d5020229b536831e45d23e8c05928a09.jpg"
+                },
+                "stat": {
+                  "aid": 117273410999859,
+                  "view": 6122,
+                  "danmaku": 11,
+                  "reply": 4,
+                  "fav": 20,
+                  "coin": 8,
+                  "share": 3,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 69,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 6122
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 41936490100,
+                "page": 1,
+                "from": "vupload",
+                "part": "hsx",
+                "duration": 147,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 3780,
+                  "height": 2160,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1KXeE6JEMs",
+              "pages": [
+                {
+                  "cid": 41936490100,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "hsx",
+                  "duration": 147,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 3780,
+                    "height": 2160,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

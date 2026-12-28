@@ -1,0 +1,52 @@
+{
+  "bvid": "BV1Lt3h6yEp9",
+  "aid": 117010042193007,
+  "title": "有一个百万富翁前来买瓜",
+  "owner": {
+    "mid": 375234220,
+    "name": "梨柚皮"
+  },
+  "pubdate": "2026-07-30T17:14:58Z",
+  "duration_s": 131,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua",
+    "zhengfu-other"
+  ],
+  "scene_evidence": "标题显式命中桥段词（maigua）；检索词『征服 鬼畜』补全",
+  "scene_status": "confirmed",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 121,702 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i1.hdslb.com/bfs/archive/72b0bd29601d4117f5e60191da23ae4cc20e5ec4.jpg",
+  "cover_evidence": "mined: api-view@2026-12-28",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "征服 鬼畜",
+    "order": "click",
+    "captured_at": "2026-12-28T00:55:29.934170Z"
+  },
+  "first_seen": "2026-12-28T00:55:29.934170Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-28T00:55:29.934170Z",
+      "endpoint": "api-view",
+      "view": 121702,
+      "like": 4664,
+      "coin": 199,
+      "favorite": 1393,
+      "share": 263,
+      "danmaku": 195,
+      "reply": 133
+    }
+  ],
+  "notes": ""
+}
