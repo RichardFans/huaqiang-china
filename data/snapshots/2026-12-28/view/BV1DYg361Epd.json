@@ -1,0 +1,374 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1DYg361Epd",
+    "aid": 117097032125709,
+    "videos": 1,
+    "tid": 17,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i2.hdslb.com/bfs/archive/7a03407005ba4b83ec500c6e731722ce8528ee94.jpg",
+    "title": "刘 华 强 的 末 路 · 上",
+    "pubdate": 1786759501,
+    "ctime": 1786758926,
+    "desc": "这只是上部分",
+    "desc_v2": [
+      {
+        "raw_text": "这只是上部分",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 299,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 3493091191294241,
+      "name": "Md_瓜",
+      "face": "https://i2.hdslb.com/bfs/face/50571f0cfee490054e2e53af5c56a2297d179fad.jpg"
+    },
+    "stat": {
+      "aid": 117097032125709,
+      "view": 28509,
+      "danmaku": 198,
+      "reply": 39,
+      "favorite": 383,
+      "coin": 89,
+      "share": 33,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 906,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 40923104651,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 8839344,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 40923104651,
+        "page": 1,
+        "from": "vupload",
+        "part": "studio_video_1786758444495",
+        "duration": 299,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i0.hdslb.com/bfs/storyff/_00000o91xwm1y6tuz2u8og8d7ro7vfb_firsti.jpg",
+        "ctime": 1786758926,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 8839344,
+      "title": "这不是很好笑，严肃点",
+      "cover": "https://archive.biliimg.com/bfs/archive/0c5d7f759fcbbef6394d3a658681e0064b186482.jpg",
+      "mid": 3493091191294241,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 8839344,
+        "view": 462678,
+        "danmaku": 1678,
+        "reply": 792,
+        "fav": 11870,
+        "coin": 3005,
+        "share": 1607,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 25806,
+        "vt": 0,
+        "vv": 462678
+      },
+      "ep_count": 2,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 8839344,
+          "id": 9855029,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 8839344,
+              "section_id": 9855029,
+              "id": 216270937,
+              "aid": 117000881834852,
+              "cid": 40392917332,
+              "title": "东  南  苦  行  山",
+              "attribute": 0,
+              "arc": {
+                "aid": 117000881834852,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/909d554f22bf2c049d7458f1c3191e8e39277b03.jpg",
+                "title": "东  南  苦  行  山",
+                "pubdate": 1785292224,
+                "ctime": 1785292224,
+                "desc": "",
+                "state": 0,
+                "duration": 451,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3493091191294241,
+                  "name": "Md_瓜",
+                  "face": "https://i2.hdslb.com/bfs/face/50571f0cfee490054e2e53af5c56a2297d179fad.jpg"
+                },
+                "stat": {
+                  "aid": 117000881834852,
+                  "view": 434169,
+                  "danmaku": 1480,
+                  "reply": 753,
+                  "fav": 11487,
+                  "coin": 2916,
+                  "share": 1574,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 24900,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 434169
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40392917332,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1785291236809",
+                "duration": 451,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1TA3k6hEfx",
+              "pages": [
+                {
+                  "cid": 40392917332,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1785291236809",
+                  "duration": 451,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8839344,
+              "section_id": 9855029,
+              "id": 216270947,
+              "aid": 117097032125709,
+              "cid": 40923104651,
+              "title": "刘 华 强 的 末 路 · 上",
+              "attribute": 2,
+              "arc": {
+                "aid": 117097032125709,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/7a03407005ba4b83ec500c6e731722ce8528ee94.jpg",
+                "title": "刘 华 强 的 末 路 · 上",
+                "pubdate": 1786759501,
+                "ctime": 1786759501,
+                "desc": "",
+                "state": 0,
+                "duration": 299,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 3493091191294241,
+                  "name": "Md_瓜",
+                  "face": "https://i2.hdslb.com/bfs/face/50571f0cfee490054e2e53af5c56a2297d179fad.jpg"
+                },
+                "stat": {
+                  "aid": 117097032125709,
+                  "view": 28509,
+                  "danmaku": 198,
+                  "reply": 39,
+                  "fav": 383,
+                  "coin": 89,
+                  "share": 33,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 906,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 28509
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40923104651,
+                "page": 1,
+                "from": "vupload",
+                "part": "studio_video_1786758444495",
+                "duration": 299,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1DYg361Epd",
+              "pages": [
+                {
+                  "cid": 40923104651,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "studio_video_1786758444495",
+                  "duration": 299,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

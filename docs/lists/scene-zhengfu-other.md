@@ -47,10 +47,13 @@
 - [[音乐改编] 蒋王博士的复仇](https://www.bilibili.com/video/BV18t8b6rExH) ｜ FRAindrop ｜ 2026-08-23 ｜ 播放 238,693 ｜ 新晋 ｜ 剧情剪辑
 - [华强买瓜之咏叹调《萨日朗》 瓜之交响乐团经典曲目](https://www.bilibili.com/video/BV133Vb6vEx2) ｜ 虚拟凯特 ｜ 2026-05-29 ｜ 播放 219,243 ｜ 新晋 ｜ 剧情剪辑
 - [【新三国】朝天意爷捏一把](https://www.bilibili.com/video/BV1uY4H65E3o) ｜ 橙某 ｜ 2026-11-08 ｜ 播放 214,274 ｜ 新晋 ｜ 剧情剪辑
+- [华强买瓜但说一句话就换特效](https://www.bilibili.com/video/BV1QGpF6CErk) ｜ 一个泰坦电视摄影师 ｜ 2026-10-06 ｜ 播放 191,287 ｜ 新晋 ｜ 剧情剪辑
 - [杰哥最猛的一集](https://www.bilibili.com/video/BV16zTz6eEq4) ｜ 改机狂魔Jet裴 ｜ 2026-07-01 ｜ 播放 187,429 ｜ 新晋 ｜ 剧情剪辑
+- [小 品【卖 瓜】](https://www.bilibili.com/video/BV1uau26gEjB) ｜ 大聪明一羞 ｜ 2026-08-09 ｜ 播放 168,486 ｜ 新晋 ｜ 剧情剪辑
 - [“郝 门 的 世 界”](https://www.bilibili.com/video/BV1tYau6WE4k) ｜ 阿毛带你买橘子 ｜ 2026-10-01 ｜ 播放 166,649 ｜ 新晋 ｜ 鬼畜调教
 - [《强氏重工》](https://www.bilibili.com/video/BV1SvbL6vEQp) ｜ 锁定天文阵营Lockin ｜ 2026-09-05 ｜ 播放 149,808 ｜ 新晋 ｜ 剧情剪辑
 - [⚡征服有嘻瓜⚡这曲保好听吗？](https://www.bilibili.com/video/BV1ngjZ6zETc) ｜ 韩历飞羽666 ｜ 2026-06-24 ｜ 播放 137,778 ｜ 新晋 ｜ 剧情剪辑
 - [华强买瓜，但所有的东西都会自爆](https://www.bilibili.com/video/BV1iUu66NEbn) ｜ 威廉不败 ｜ 2026-08-12 ｜ 播放 125,287 ｜ 新晋 ｜ 剧情剪辑
+- [有一个百万富翁前来买瓜](https://www.bilibili.com/video/BV1Lt3h6yEp9) ｜ 梨柚皮 ｜ 2026-07-30 ｜ 播放 121,702 ｜ 新晋 ｜ 剧情剪辑
 - [华强买瓜，但是恶意剪辑](https://www.bilibili.com/video/BV1mFJv6ZEP7) ｜ LuminaSymph ｜ 2026-10-17 ｜ 播放 118,724 ｜ 新晋 ｜ 剧情剪辑
 - [【能畜没】⚡️忘情牛肉面争夺战⚡️](https://www.bilibili.com/video/BV11W8C66EgF) ｜ -郊区图鉴- ｜ 2026-08-22 ｜ 播放 114,751 ｜ 新晋 ｜ 剧情剪辑

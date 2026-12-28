@@ -1,0 +1,795 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1tBhN66EGt",
+    "aid": 117151222469884,
+    "videos": 1,
+    "tid": 31,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i0.hdslb.com/bfs/archive/2fb59fc1168245becd86c64ba312b63e31052b6d.jpg",
+    "title": "本关考验你听声辨瓜功夫",
+    "pubdate": 1787586081,
+    "ctime": 1787586081,
+    "desc": "新歌有点卡灵感，换换口味",
+    "desc_v2": [
+      {
+        "raw_text": "新歌有点卡灵感，换换口味",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 171,
+    "mission_id": 4067773,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 320911654,
+      "name": "掌控时光之龙",
+      "face": "https://i1.hdslb.com/bfs/face/f867e3cf622cb1313d55f35b6cd156e8c09025b7.jpg"
+    },
+    "stat": {
+      "aid": 117151222469884,
+      "view": 32623,
+      "danmaku": 66,
+      "reply": 43,
+      "favorite": 261,
+      "coin": 89,
+      "share": 49,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 1168,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "含AI生成内容",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 41230206622,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 8086447,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 41230206622,
+        "page": 1,
+        "from": "vupload",
+        "part": "lv_0_20260824232508",
+        "duration": 171,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/_00000ctawcvlmz7yn2444vzi360azlb_firsti.jpg",
+        "ctime": 1787588397,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 8086447,
+      "title": "鬼畜剧场",
+      "cover": "https://archive.biliimg.com/bfs/archive/f3c10b1940ce7376a5e82bd89f5f66f479a3a7d9.jpg",
+      "mid": 320911654,
+      "intro": "鬼畜剧情AI原创作品合集",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 8086447,
+        "view": 721090,
+        "danmaku": 1712,
+        "reply": 877,
+        "fav": 7704,
+        "coin": 1800,
+        "share": 1900,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 25500,
+        "vt": 0,
+        "vv": 721090
+      },
+      "ep_count": 6,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 8086447,
+          "id": 8985446,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 8086447,
+              "section_id": 8985446,
+              "id": 194369069,
+              "aid": 116522714471866,
+              "cid": 38114363258,
+              "title": "沉迷手机，无心卖瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 116522714471866,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/90738b3834a8f18e78da8e4ca7660e0a3953e6fe.jpg",
+                "title": "沉迷手机，无心卖瓜",
+                "pubdate": 1777995727,
+                "ctime": 1777995727,
+                "desc": "",
+                "state": 0,
+                "duration": 170,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 320911654,
+                  "name": "掌控时光之龙",
+                  "face": "https://i1.hdslb.com/bfs/face/f867e3cf622cb1313d55f35b6cd156e8c09025b7.jpg"
+                },
+                "stat": {
+                  "aid": 116522714471866,
+                  "view": 171595,
+                  "danmaku": 173,
+                  "reply": 187,
+                  "fav": 1308,
+                  "coin": 212,
+                  "share": 293,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 5958,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 171595
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38114363258,
+                "page": 1,
+                "from": "vupload",
+                "part": "lv_0_20260505233332",
+                "duration": 170,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV11GRnBTEru",
+              "pages": [
+                {
+                  "cid": 38114363258,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "lv_0_20260505233332",
+                  "duration": 170,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8086447,
+              "section_id": 8985446,
+              "id": 194369084,
+              "aid": 116506574724551,
+              "cid": 38048104754,
+              "title": "华强买瓜，但华强只有三岁",
+              "attribute": 0,
+              "arc": {
+                "aid": 116506574724551,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/8c4ca3a1fd8f5a68a74d28f86c093796da76f4e9.jpg",
+                "title": "华强买瓜，但华强只有三岁",
+                "pubdate": 1777749457,
+                "ctime": 1777749457,
+                "desc": "",
+                "state": 0,
+                "duration": 132,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 320911654,
+                  "name": "掌控时光之龙",
+                  "face": "https://i1.hdslb.com/bfs/face/f867e3cf622cb1313d55f35b6cd156e8c09025b7.jpg"
+                },
+                "stat": {
+                  "aid": 116506574724551,
+                  "view": 180886,
+                  "danmaku": 421,
+                  "reply": 251,
+                  "fav": 1966,
+                  "coin": 217,
+                  "share": 424,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 5450,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 180886
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38048104754,
+                "page": 1,
+                "from": "vupload",
+                "part": "lv_0_20260503030611",
+                "duration": 132,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1ni9RBRENE",
+              "pages": [
+                {
+                  "cid": 38048104754,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "lv_0_20260503030611",
+                  "duration": 132,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8086447,
+              "section_id": 8985446,
+              "id": 195600506,
+              "aid": 116578800702710,
+              "cid": 38357830993,
+              "title": "买瓜事件后续：抢救郝哥",
+              "attribute": 0,
+              "arc": {
+                "aid": 116578800702710,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/68ebf6312f9ed066a49e6bb003ed11e03ae17597.jpg",
+                "title": "买瓜事件后续：抢救郝哥",
+                "pubdate": 1778851589,
+                "ctime": 1778851589,
+                "desc": "",
+                "state": 0,
+                "duration": 127,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 320911654,
+                  "name": "掌控时光之龙",
+                  "face": "https://i1.hdslb.com/bfs/face/f867e3cf622cb1313d55f35b6cd156e8c09025b7.jpg"
+                },
+                "stat": {
+                  "aid": 116578800702710,
+                  "view": 160677,
+                  "danmaku": 378,
+                  "reply": 191,
+                  "fav": 2411,
+                  "coin": 498,
+                  "share": 727,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 7393,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 160677
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38357830993,
+                "page": 1,
+                "from": "vupload",
+                "part": "lv_0_20260515210917",
+                "duration": 127,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1aV5q6FEko",
+              "pages": [
+                {
+                  "cid": 38357830993,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "lv_0_20260515210917",
+                  "duration": 127,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8086447,
+              "section_id": 8985446,
+              "id": 196668640,
+              "aid": 116606835365200,
+              "cid": 38480249934,
+              "title": "华强演唱波澜哥成名曲",
+              "attribute": 0,
+              "arc": {
+                "aid": 116606835365200,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/485a22d14194f91280c86fa975c2acaab8af78cb.jpg",
+                "title": "华强演唱波澜哥成名曲",
+                "pubdate": 1779279200,
+                "ctime": 1779279200,
+                "desc": "",
+                "state": 0,
+                "duration": 175,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 320911654,
+                  "name": "掌控时光之龙",
+                  "face": "https://i1.hdslb.com/bfs/face/f867e3cf622cb1313d55f35b6cd156e8c09025b7.jpg"
+                },
+                "stat": {
+                  "aid": 116606835365200,
+                  "view": 86801,
+                  "danmaku": 547,
+                  "reply": 104,
+                  "fav": 752,
+                  "coin": 633,
+                  "share": 273,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 2602,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 86801
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38480249934,
+                "page": 1,
+                "from": "vupload",
+                "part": "lv_0_20260520193004",
+                "duration": 175,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1L5Lm6AEVB",
+              "pages": [
+                {
+                  "cid": 38480249934,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "lv_0_20260520193004",
+                  "duration": 175,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8086447,
+              "section_id": 8985446,
+              "id": 218553670,
+              "aid": 117151222469884,
+              "cid": 41230206622,
+              "title": "本关考验你听声辨瓜功夫",
+              "attribute": 0,
+              "arc": {
+                "aid": 117151222469884,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/2fb59fc1168245becd86c64ba312b63e31052b6d.jpg",
+                "title": "本关考验你听声辨瓜功夫",
+                "pubdate": 1787586081,
+                "ctime": 1787586081,
+                "desc": "",
+                "state": 0,
+                "duration": 171,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 320911654,
+                  "name": "掌控时光之龙",
+                  "face": "https://i1.hdslb.com/bfs/face/f867e3cf622cb1313d55f35b6cd156e8c09025b7.jpg"
+                },
+                "stat": {
+                  "aid": 117151222469884,
+                  "view": 32623,
+                  "danmaku": 66,
+                  "reply": 43,
+                  "fav": 261,
+                  "coin": 89,
+                  "share": 49,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 1168,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 32623
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 41230206622,
+                "page": 1,
+                "from": "vupload",
+                "part": "lv_0_20260824232508",
+                "duration": 171,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1tBhN66EGt",
+              "pages": [
+                {
+                  "cid": 41230206622,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "lv_0_20260824232508",
+                  "duration": 171,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8086447,
+              "section_id": 8985446,
+              "id": 195661713,
+              "aid": 116580696462417,
+              "cid": 38364774665,
+              "title": "买瓜陷入诡异死亡循环",
+              "attribute": 0,
+              "arc": {
+                "aid": 116580696462417,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/f69215070a8296e9e8a6b50d94b8002f266f34a6.jpg",
+                "title": "买瓜陷入诡异死亡循环",
+                "pubdate": 1778880349,
+                "ctime": 1778880349,
+                "desc": "",
+                "state": 0,
+                "duration": 191,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 320911654,
+                  "name": "掌控时光之龙",
+                  "face": "https://i1.hdslb.com/bfs/face/f867e3cf622cb1313d55f35b6cd156e8c09025b7.jpg"
+                },
+                "stat": {
+                  "aid": 116580696462417,
+                  "view": 88508,
+                  "danmaku": 127,
+                  "reply": 101,
+                  "fav": 1006,
+                  "coin": 151,
+                  "share": 134,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 2929,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 88508
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 38364774665,
+                "page": 1,
+                "from": "vupload",
+                "part": "lv_0_20260516051515",
+                "duration": 191,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1904,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1xX566FEYd",
+              "pages": [
+                {
+                  "cid": 38364774665,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "lv_0_20260516051515",
+                  "duration": 191,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1904,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

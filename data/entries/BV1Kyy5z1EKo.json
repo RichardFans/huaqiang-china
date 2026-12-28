@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1Kyy5z1EKo",
+  "aid": 117660310442400,
+  "title": "优势在我 原版",
+  "owner": {
+    "mid": 3706970164955575,
+    "name": "星奇耀就要"
+  },
+  "pubdate": "2026-11-22T13:39:15Z",
+  "duration_s": 124,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "仅检索词『刘华强』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "rising",
+  "tier_basis": "播放 126,643 ≥ 10万 且发布 ≤180 天（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i1.hdslb.com/bfs/archive/f45ac2adc155a87c96c976eaa51f11684843c5cb.jpg",
+  "cover_evidence": "mined: api-view@2026-12-28",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "刘华强",
+    "order": "click",
+    "captured_at": "2026-12-28T00:55:29.934170Z"
+  },
+  "first_seen": "2026-12-28T00:55:29.934170Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-28T00:55:29.934170Z",
+      "endpoint": "api-view",
+      "view": 126643,
+      "like": 7628,
+      "coin": 609,
+      "favorite": 6451,
+      "share": 2317,
+      "danmaku": 200,
+      "reply": 635
+    }
+  ],
+  "notes": ""
+}

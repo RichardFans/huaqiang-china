@@ -1,0 +1,126 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1YV411K7vS",
+    "aid": 403644671,
+    "videos": 1,
+    "tid": 216,
+    "tid_v2": 2060,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 1,
+    "pic": "http://i1.hdslb.com/bfs/archive/78b2486f312b7aecbb352af82004b2122a365c83.jpg",
+    "title": "你tm变成基地车了是吧",
+    "pubdate": 1689927082,
+    "ctime": 1689927082,
+    "desc": "哈姆？哈姆？哈姆！哈姆的哈的贝哈姆，哈姆的的哈贝贝，哈姆的哈的贝哈姆，哈姆的哈贝贝，哈姆？哈姆！古莫德那德米列洛姆，古莫德那德米列洛玛，古莫德那德米列洛玛，阿珂么德哈马迪",
+    "desc_v2": [
+      {
+        "raw_text": "哈姆？哈姆？哈姆！哈姆的哈的贝哈姆，哈姆的的哈贝贝，哈姆的哈的贝哈姆，哈姆的哈贝贝，哈姆？哈姆！古莫德那德米列洛姆，古莫德那德米列洛玛，古莫德那德米列洛玛，阿珂么德哈马迪",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 64,
+    "mission_id": 1656533,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 1,
+      "no_reprint": 1,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 492014837,
+      "name": "脆皮尘星",
+      "face": "https://i2.hdslb.com/bfs/face/8cdaba4db836c9cce2b0317ed8a1609977063e36.jpg"
+    },
+    "stat": {
+      "aid": 403644671,
+      "view": 346549,
+      "danmaku": 246,
+      "reply": 164,
+      "favorite": 2393,
+      "coin": 985,
+      "share": 1011,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 12274,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "没活了",
+    "cid": 1204593707,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "premiere": null,
+    "teenage_mode": 0,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 1204593707,
+        "page": 1,
+        "from": "vupload",
+        "part": "1689926632616.mp4",
+        "duration": 64,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/n230721qn6cgj3d80515p25p7qt40et8_firsti.jpg",
+        "ctime": 1689927082
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "is_season_display": false,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}

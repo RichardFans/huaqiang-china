@@ -1,0 +1,51 @@
+{
+  "bvid": "BV1uaofBREEW",
+  "aid": 116469245416540,
+  "title": "《健 忘 症》",
+  "owner": {
+    "mid": 388318096,
+    "name": "快乐阿托"
+  },
+  "pubdate": "2026-04-26T05:03:23Z",
+  "duration_s": 165,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "maigua"
+  ],
+  "scene_evidence": "仅检索词『刘华强』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "hot",
+  "tier_basis": "播放 5,479,157 ≥ 100万（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i2.hdslb.com/bfs/archive/14b69e06fc06e1ebb2cb9a2d240095408b62c8c6.jpg",
+  "cover_evidence": "mined: api-view@2026-12-28",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "刘华强",
+    "order": "click",
+    "captured_at": "2026-12-28T00:55:29.934170Z"
+  },
+  "first_seen": "2026-12-28T00:55:29.934170Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-28T00:55:29.934170Z",
+      "endpoint": "api-view",
+      "view": 5479157,
+      "like": 305844,
+      "coin": 70275,
+      "favorite": 109780,
+      "share": 57966,
+      "danmaku": 4715,
+      "reply": 7334
+    }
+  ],
+  "notes": ""
+}

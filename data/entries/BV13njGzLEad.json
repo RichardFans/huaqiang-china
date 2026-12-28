@@ -1,0 +1,51 @@
+{
+  "bvid": "BV13njGzLEad",
+  "aid": 114568722383163,
+  "title": "同样的机会刘华强能把握住吗？",
+  "owner": {
+    "mid": 35656614,
+    "name": "泰裤辣C总"
+  },
+  "pubdate": "2025-05-25T13:34:19Z",
+  "duration_s": 50,
+  "tname": "",
+  "platform": "bilibili",
+  "kind": "derivative",
+  "scenes": [
+    "feng-biao"
+  ],
+  "scene_evidence": "仅检索词『封彪』相关性命中（标题无桥段词），低置信，复核优先",
+  "scene_status": "auto",
+  "form": "clip",
+  "form_status": "auto",
+  "form_evidence": "无明确形态线索，默认 clip（待人工复核）",
+  "tier": "hot",
+  "tier_basis": "播放 1,169,752 ≥ 100万（ADR-0001 v1 门槛）",
+  "review": "pending",
+  "status": "ok",
+  "archive_url": null,
+  "original_bvid": null,
+  "cover": "http://i0.hdslb.com/bfs/archive/042e892260856671172b21badc648a640e9c6570.jpg",
+  "cover_evidence": "mined: api-view@2026-12-28",
+  "discovered_via": {
+    "method": "search-html",
+    "keyword": "封彪",
+    "order": "click",
+    "captured_at": "2026-12-28T00:55:29.934170Z"
+  },
+  "first_seen": "2026-12-28T00:55:29.934170Z",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-28T00:55:29.934170Z",
+      "endpoint": "api-view",
+      "view": 1169752,
+      "like": 46797,
+      "coin": 3532,
+      "favorite": 7489,
+      "share": 5784,
+      "danmaku": 795,
+      "reply": 1049
+    }
+  ],
+  "notes": ""
+}
