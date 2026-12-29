@@ -1,0 +1,480 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1uau26gEjB",
+    "aid": 117065558002098,
+    "videos": 1,
+    "tid": 216,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 3,
+    "pic": "http://i1.hdslb.com/bfs/archive/5dd3b9270d623bf5773ece0ac47cdd5ba26ae656.jpg",
+    "title": "小 品【卖 瓜】",
+    "pubdate": 1786278876,
+    "ctime": 1786278876,
+    "desc": "请问，华强从到瓜摊起，拢共使用了哪些计",
+    "desc_v2": [
+      {
+        "raw_text": "请问，华强从到瓜摊起，拢共使用了哪些计",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 216,
+    "mission_id": 4067773,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 519514228,
+      "name": "大聪明一羞",
+      "face": "https://i1.hdslb.com/bfs/face/f99391d668570ae6593f52cccd14f832ec5874af.jpg"
+    },
+    "stat": {
+      "aid": 117065558002098,
+      "view": 168566,
+      "danmaku": 264,
+      "reply": 137,
+      "favorite": 1436,
+      "coin": 269,
+      "share": 216,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 6116,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "含AI生成内容",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 40751730084,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 5182804,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 40751730084,
+        "page": 1,
+        "from": "vupload",
+        "part": "小 品【卖 瓜】",
+        "duration": 216,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/_00002ze1ab1uza5y12w5jh3b5u577vb_firsti.jpg",
+        "ctime": 1786278876,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 5182804,
+      "title": "AI整活",
+      "cover": "https://archive.biliimg.com/bfs/archive/f616faf0e62da8040c52a299219bc7ef98b7d042.jpg",
+      "mid": 519514228,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 5182804,
+        "view": 1109738,
+        "danmaku": 1309,
+        "reply": 1018,
+        "fav": 10835,
+        "coin": 2474,
+        "share": 3839,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 47792,
+        "vt": 0,
+        "vv": 1109738
+      },
+      "ep_count": 3,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 5182804,
+          "id": 5765757,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 5182804,
+              "section_id": 5765757,
+              "id": 181710870,
+              "aid": 116211010506487,
+              "cid": 36629384026,
+              "title": "肖生克的焖子",
+              "attribute": 0,
+              "arc": {
+                "aid": 116211010506487,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/8515a28aa50e78b6dc2bdb2c5be2bdfdc1e6b95b.jpg",
+                "title": "肖生克的焖子",
+                "pubdate": 1773286200,
+                "ctime": 1773286200,
+                "desc": "",
+                "state": 0,
+                "duration": 96,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 519514228,
+                  "name": "大聪明一羞",
+                  "face": "https://i1.hdslb.com/bfs/face/f99391d668570ae6593f52cccd14f832ec5874af.jpg"
+                },
+                "stat": {
+                  "aid": 116211010506487,
+                  "view": 296372,
+                  "danmaku": 259,
+                  "reply": 404,
+                  "fav": 2259,
+                  "coin": 711,
+                  "share": 2118,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 11522,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 296372
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 36629384026,
+                "page": 1,
+                "from": "vupload",
+                "part": "肖生克的焖子",
+                "duration": 96,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV13zwFzCErY",
+              "pages": [
+                {
+                  "cid": 36629384026,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "肖生克的焖子",
+                  "duration": 96,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 5182804,
+              "section_id": 5765757,
+              "id": 187585225,
+              "aid": 116366854062726,
+              "cid": 37329308399,
+              "title": "最心疼郝哥的一集",
+              "attribute": 0,
+              "arc": {
+                "aid": 116366854062726,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/156d53a09e78cba4836b460ce28e98d42ed1b916.jpg",
+                "title": "最心疼郝哥的一集",
+                "pubdate": 1775617469,
+                "ctime": 1775617469,
+                "desc": "",
+                "state": 0,
+                "duration": 131,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 519514228,
+                  "name": "大聪明一羞",
+                  "face": "https://i1.hdslb.com/bfs/face/f99391d668570ae6593f52cccd14f832ec5874af.jpg"
+                },
+                "stat": {
+                  "aid": 116366854062726,
+                  "view": 644800,
+                  "danmaku": 786,
+                  "reply": 477,
+                  "fav": 7140,
+                  "coin": 1494,
+                  "share": 1505,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 30154,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 644800
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 37329308399,
+                "page": 1,
+                "from": "vupload",
+                "part": "2222222",
+                "duration": 131,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1280,
+                  "height": 720,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV12RDrBWEYe",
+              "pages": [
+                {
+                  "cid": 37329308399,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "2222222",
+                  "duration": 131,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1280,
+                    "height": 720,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 5182804,
+              "section_id": 5765757,
+              "id": 214935123,
+              "aid": 117065558002098,
+              "cid": 40751730084,
+              "title": "小 品【卖 瓜】",
+              "attribute": 0,
+              "arc": {
+                "aid": 117065558002098,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/5dd3b9270d623bf5773ece0ac47cdd5ba26ae656.jpg",
+                "title": "小 品【卖 瓜】",
+                "pubdate": 1786278876,
+                "ctime": 1786278876,
+                "desc": "",
+                "state": 0,
+                "duration": 216,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 519514228,
+                  "name": "大聪明一羞",
+                  "face": "https://i1.hdslb.com/bfs/face/f99391d668570ae6593f52cccd14f832ec5874af.jpg"
+                },
+                "stat": {
+                  "aid": 117065558002098,
+                  "view": 168566,
+                  "danmaku": 264,
+                  "reply": 137,
+                  "fav": 1436,
+                  "coin": 269,
+                  "share": 216,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 6116,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 168566
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40751730084,
+                "page": 1,
+                "from": "vupload",
+                "part": "小 品【卖 瓜】",
+                "duration": 216,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1uau26gEjB",
+              "pages": [
+                {
+                  "cid": 40751730084,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "小 品【卖 瓜】",
+                  "duration": 216,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}
