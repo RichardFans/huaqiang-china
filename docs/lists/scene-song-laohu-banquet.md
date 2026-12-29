@@ -2,68 +2,68 @@
 
 > 自动生成（zfq build），勿手改。
 
-- [胡 言 乱 语](https://www.bilibili.com/video/BV15q4y197TJ) ｜ 小朱佩琪66 ｜ 2021-08-04 ｜ 播放 7,882,075 ｜ 热门 ｜ 剧情剪辑
-- [华强见宋老虎 但是唱跳RAP 【多梦综合征】【AI音乐宇宙】](https://www.bilibili.com/video/BV1Hy4k64Erk) ｜ 多梦综合征 ｜ 2026-08-29 ｜ 播放 7,334,342 ｜ 热门 ｜ 剧情剪辑
-- [多 动 症 4.0（宋老虎番外篇）](https://www.bilibili.com/video/BV1dhyrzME9J) ｜ 岩罗Crv ｜ 2026-12-01 ｜ 播放 6,534,035 ｜ 热门 ｜ 剧情剪辑
-- [【梗百科】控告律师是啥梗？扣税国王的后继梗？](https://www.bilibili.com/video/BV1dA4m1c7XM) ｜ 梗百科 ｜ 2024-04-04 ｜ 播放 6,010,956 ｜ 热门 ｜ 剧情剪辑
-- [这是我弟弟 我的刀盾](https://www.bilibili.com/video/BV1vnftBUErw) ｜ 伊介书生 ｜ 2026-02-25 ｜ 播放 4,506,022 ｜ 热门 ｜ 剧情剪辑
-- [原始人，起洞！](https://www.bilibili.com/video/BV1iu4y1f7SZ) ｜ 黑猫的泪水 ｜ 2023-05-30 ｜ 播放 4,436,750 ｜ 热门 ｜ 剧情剪辑
-- [这是我弟弟吴京](https://www.bilibili.com/video/BV1QWaCzBE5Q) ｜ 伊介书生 ｜ 2025-09-03 ｜ 播放 4,164,456 ｜ 热门 ｜ 剧情剪辑
-- [贾斯汀 · 比瓜](https://www.bilibili.com/video/BV1tv41137Th) ｜ 潮汕好男人 ｜ 2021-09-25 ｜ 播放 4,123,223 ｜ 热门 ｜ 剧情剪辑
-- [不是武峰不给面子](https://www.bilibili.com/video/BV1iQCszdEWV) ｜ 二哥他怕痒 ｜ 2026-12-11 ｜ 播放 3,932,140 ｜ 热门 ｜ 剧情剪辑
-- [“还是会想你，还是想登你”](https://www.bilibili.com/video/BV1x3pJe2ELJ) ｜ 无事可做乐子人 ｜ 2024-09-09 ｜ 播放 3,750,584 ｜ 热门 ｜ 剧情剪辑
-- [买瓜剧组的日常](https://www.bilibili.com/video/BV1czkzzMEip) ｜ 猫屎花生 ｜ 2026-12-03 ｜ 播放 3,496,990 ｜ 热门 ｜ 剧情剪辑
-- [【梗百科】私人音效是啥梗？](https://www.bilibili.com/video/BV1cw4m1m7uZ) ｜ 梗百科 ｜ 2024-04-22 ｜ 播放 3,396,496 ｜ 热门 ｜ 剧情剪辑
-- [华强等了宋老虎30年](https://www.bilibili.com/video/BV1SFyDznEAZ) ｜ 新世纪咖啡战士v ｜ 2026-11-23 ｜ 播放 2,989,033 ｜ 新晋 ｜ 剧情剪辑
-- [强子刚来啊，等你二十年了【AI MV大赛】](https://www.bilibili.com/video/BV1LcxE61Euj) ｜ Raymondsese ｜ 2026-10-28 ｜ 播放 2,718,820 ｜ 热门 ｜ AI其他
-- [郝 哥 面 馆](https://www.bilibili.com/video/BV1RMGP6iE6E) ｜ 乌贼酱 ｜ 2026-07-31 ｜ 播放 2,691,871 ｜ 热门 ｜ 剧情剪辑
-- [这 是 我 妹 妹 程 女 士](https://www.bilibili.com/video/BV1ge411L72f) ｜ 白熊ONEヽ ｜ 2022-10-13 ｜ 播放 2,439,133 ｜ 热门 ｜ 剧情剪辑
-- [这干什么太能擦了吧](https://www.bilibili.com/video/BV1684y1t7Tc) ｜ 罪恶岛市 ｜ 2022-12-12 ｜ 播放 2,439,071 ｜ 热门 ｜ 剧情剪辑
-- [服务员，切歌【AI MV大赛】](https://www.bilibili.com/video/BV1eq4n6QEiP) ｜ Raymondsese ｜ 2026-11-07 ｜ 播放 2,387,113 ｜ 热门 ｜ AI翻唱/语音克隆
-- [化  学  课](https://www.bilibili.com/video/BV1UP4y1h7jv) ｜ 金渐层烤猪 ｜ 2021-09-23 ｜ 播放 2,367,433 ｜ 热门 ｜ 剧情剪辑
-- [【SUNO  V5】年轻人不要太R&B-黑人R&B版](https://www.bilibili.com/video/BV17arPBGEnV) ｜ 阿德托昆博带件衣服 ｜ 2026-01-09 ｜ 播放 2,333,936 ｜ 热门 ｜ 剧情剪辑
-- [信 息 量 过 大](https://www.bilibili.com/video/BV1qf4y1J7PG) ｜ 你的硬币是我dio哒 ｜ 2021-09-05 ｜ 播放 2,314,148 ｜ 热门 ｜ 剧情剪辑
-- [扮猪吃老虎](https://www.bilibili.com/video/BV1XY4y1D7Ks) ｜ 罪恶岛市 ｜ 2023-03-23 ｜ 播放 2,215,489 ｜ 热门 ｜ 剧情剪辑
-- [强子，你甚至不愿意叫我一声教父](https://www.bilibili.com/video/BV16LGW6YE11) ｜ 蔚蓝丶羽翼 ｜ 2026-05-25 ｜ 播放 2,126,699 ｜ 热门 ｜ 剧情剪辑
-- [这是我弟弟大香蕉](https://www.bilibili.com/video/BV1dK421a7gS) ｜ 晴朗宇宙星 ｜ 2024-03-30 ｜ 播放 2,113,484 ｜ 热门 ｜ 剧情剪辑
-- [强子！这间屋子有鬼](https://www.bilibili.com/video/BV1mv411u7PM) ｜ 西海八爪鱼 ｜ 2021-10-29 ｜ 播放 2,112,873 ｜ 热门 ｜ 剧情剪辑
-- [这我弟弟董明珠](https://www.bilibili.com/video/BV1Cz4y1a7xU) ｜ 罪恶岛市 ｜ 2023-04-25 ｜ 播放 2,057,709 ｜ 热门 ｜ 剧情剪辑
-- [华强三天没吃饭，就为了宋老虎这顿！](https://www.bilibili.com/video/BV15NojBVEsq) ｜ 她们都叫我滚 ｜ 2026-04-24 ｜ 播放 1,976,070 ｜ 热门 ｜ 剧情剪辑
-- [「误导向」感人短片 《下 岗 工 人 刘 华 强》](https://www.bilibili.com/video/BV1VX4y1F7Vw) ｜ -胡莱克修斯- ｜ 2021-08-06 ｜ 播放 1,966,457 ｜ 热门 ｜ 剧情剪辑
-- [这是我弟弟干呕男孩](https://www.bilibili.com/video/BV1PZ421t7xw) ｜ 伊介书生 ｜ 2024-03-23 ｜ 播放 1,942,849 ｜ 热门 ｜ 剧情剪辑
-- [⚡这 是 我 管 家⚡就被管家活活打断了双腿！](https://www.bilibili.com/video/BV1xHb8zQE6a) ｜ 快乐阿依 ｜ 2025-08-13 ｜ 播放 1,878,732 ｜ 热门 ｜ 剧情剪辑
-- [追 逐 战](https://www.bilibili.com/video/BV1W3411z74p) ｜ 释明空先辈 ｜ 2021-08-07 ｜ 播放 1,813,053 ｜ 热门 ｜ 剧情剪辑
-- [跟我超人强拼，你有这个实力吗](https://www.bilibili.com/video/BV1yL411a7De) ｜ 解题方案 ｜ 2023-05-06 ｜ 播放 1,710,920 ｜ 热门 ｜ 剧情剪辑
-- [刘华强“年轻人不要太气盛”谷歌翻译11次配音：我是银河奥特曼。现在即将入职成为精英干员。](https://www.bilibili.com/video/BV1Su4y1W7Pv) ｜ 中楠先生胡言乱语 ｜ 2023-10-13 ｜ 播放 1,679,471 ｜ 热门 ｜ 剧情剪辑
-- [这是我弟弟萝卜纸巾猫](https://www.bilibili.com/video/BV12RvkBEETH) ｜ 快乐阿托 ｜ 2025-12-28 ｜ 播放 1,660,856 ｜ 热门 ｜ 剧情剪辑
-- [这 是 我 弟 弟 癫 佬](https://www.bilibili.com/video/BV1Kh411T75J) ｜ 快乐阿依 ｜ 2023-06-12 ｜ 播放 1,490,976 ｜ 热门 ｜ 剧情剪辑
-- [《郝哥台词稿拿错了》](https://www.bilibili.com/video/BV1Nwo6BYE4W) ｜ 魈宝好美啊 ｜ 2026-04-27 ｜ 播放 1,381,385 ｜ 热门 ｜ 剧情剪辑
-- [偷西瓜的狐狸爸爸](https://www.bilibili.com/video/BV1Mtjd6JEiB) ｜ Raymondsese ｜ 2026-06-24 ｜ 播放 1,269,624 ｜ 热门 ｜ 剧情剪辑
-- [狠 活 弟 弟](https://www.bilibili.com/video/BV19M4y14796) ｜ 快乐阿依 ｜ 2023-05-13 ｜ 播放 1,262,976 ｜ 热门 ｜ 剧情剪辑
-- [老虎点了最便宜的套餐](https://www.bilibili.com/video/BV1SQ5Y62ELf) ｜ 伊介书生 ｜ 2026-05-15 ｜ 播放 1,248,540 ｜ 热门 ｜ 剧情剪辑
-- [这是我弟弟，刚满18岁](https://www.bilibili.com/video/BV1Mw411n7e7) ｜ 放纵的荷尔蒙 ｜ 2023-11-23 ｜ 播放 1,234,859 ｜ 热门 ｜ 剧情剪辑
-- [服务员华强](https://www.bilibili.com/video/BV1oya266EAg) ｜ 神威-狗剩 ｜ 2026-10-02 ｜ 播放 1,174,988 ｜ 热门 ｜ 剧情剪辑
-- [年轻人不要太气盛！](https://www.bilibili.com/video/BV1ZGc7zwEUp) ｜ 伊介书生 ｜ 2026-02-13 ｜ 播放 1,099,748 ｜ 热门 ｜ 剧情剪辑
-- [老虎请客，但死神来了](https://www.bilibili.com/video/BV1QA4a6yEQb) ｜ 伊介书生 ｜ 2026-11-06 ｜ 播放 1,082,977 ｜ 新晋 ｜ 剧情剪辑
-- [华强见宋老虎，但是一直在随份子钱](https://www.bilibili.com/video/BV1h5Hj6WE8H) ｜ 兰斯的画室LanceStudio ｜ 2026-10-04 ｜ 播放 1,037,989 ｜ 新晋 ｜ 剧情剪辑
-- [音乐剧《华强买瓜》](https://www.bilibili.com/video/BV1ZseE6qESr) ｜ 核动力路灯 ｜ 2026-09-15 ｜ 播放 1,003,646 ｜ 新晋 ｜ 剧情剪辑
-- [带着豆包去吃饭](https://www.bilibili.com/video/BV1A4xN6nETw) ｜ 阿游Kidding ｜ 2026-10-29 ｜ 播放 722,014 ｜ 新晋 ｜ AI其他
-- [停职调离！河南滑县学生盛2碗米饭遭三名老师当众围堵质问，被批重大违纪？](https://www.bilibili.com/video/BV1ydCqzrEvq) ｜ 达芬奇矩阵 ｜ 2026-12-09 ｜ 播放 718,737 ｜ 新晋 ｜ 剧情剪辑
-- [霸道穷鬼宋老虎【AI MV大赛】](https://www.bilibili.com/video/BV13Fsb6AEyU) ｜ Raymondsese ｜ 2026-11-19 ｜ 播放 614,023 ｜ 新晋 ｜ AI翻唱/语音克隆
-- [无能的宋老虎](https://www.bilibili.com/video/BV1bBWt6WEn3) ｜ 神威-狗剩 ｜ 2026-11-09 ｜ 播放 534,200 ｜ 新晋 ｜ 剧情剪辑
-- [巴巴强强2.0【AI MV大赛】](https://www.bilibili.com/video/BV1bgWm65Eum) ｜ Raymondsese ｜ 2026-11-11 ｜ 播放 499,114 ｜ 新晋 ｜ AI翻唱/语音克隆
-- [《灭霸的爸爸叫灭建国》  灭霸演唱会](https://www.bilibili.com/video/BV1SJWQ69E8y) ｜ 神威-狗剩 ｜ 2026-11-12 ｜ 播放 483,869 ｜ 新晋 ｜ 剧情剪辑
-- [强子太客气了，都送自己兄弟【AI MV大赛】](https://www.bilibili.com/video/BV1gc486uEmG) ｜ Raymondsese ｜ 2026-11-05 ｜ 播放 483,778 ｜ 新晋 ｜ AI翻唱/语音克隆
-- [📱扎 啤 手 机📱](https://www.bilibili.com/video/BV1xakrzDEYT) ｜ 爱吃笋的小竹 ｜ 2026-12-03 ｜ 播放 357,215 ｜ 新晋 ｜ 剧情剪辑
-- [强子找工作啊，我是你们的面试官宋老虎【AI MV大赛】](https://www.bilibili.com/video/BV1k8sG6qETw) ｜ Raymondsese ｜ 2026-11-14 ｜ 播放 356,372 ｜ 新晋 ｜ AI翻唱/语音克隆
-- [“你甚至不愿意叫我一声黑土！”](https://www.bilibili.com/video/BV19Z4b6gE5Q) ｜ 核动力路灯 ｜ 2026-11-05 ｜ 播放 335,394 ｜ 新晋 ｜ 剧情剪辑
-- [【大明嘻哈王朝1566】钱从哪来](https://www.bilibili.com/video/BV16n14zkE9S) ｜ 非桥段 ｜ 2026-11-27 ｜ 播放 333,997 ｜ 新晋 ｜ 剧情剪辑
-- [华强见宋老虎唱跳RAP 但是伴奏 【多梦综合征】](https://www.bilibili.com/video/BV1qMt26hE6G) ｜ 多梦综合征 ｜ 2026-09-05 ｜ 播放 239,448 ｜ 新晋 ｜ 剧情剪辑
-- [每说一个”瓜“字，华强萝莉化10%](https://www.bilibili.com/video/BV1rqaA64EMB) ｜ 士多啤梨摄像机 ｜ 2026-09-24 ｜ 播放 235,830 ｜ 新晋 ｜ 剧情剪辑
-- [【年度爽片】“感受下瓜摊最快神枪手的魅力”](https://www.bilibili.com/video/BV1bbWd6PEcH) ｜ 鲲局长 ｜ 2026-11-12 ｜ 播放 218,574 ｜ 新晋 ｜ 剧情剪辑
-- [郝哥：起来，你给我起来 《睡服》起床战争·倒反天罡](https://www.bilibili.com/video/BV1Uv1uzuEcA) ｜ 柠小檬Max ｜ 2026-11-28 ｜ 播放 193,125 ｜ 新晋 ｜ 剧情剪辑
-- [【大肉嘎】一起看：华强见宋老虎 但是唱跳RAP 【多梦综合征】【AI音乐宇宙】（多梦综合征）](https://www.bilibili.com/video/BV1y7Yt6gERs) ｜ 疯狂矿泉水 ｜ 2026-09-09 ｜ 播放 181,183 ｜ 新晋 ｜ AI翻唱/语音克隆
-- [⚡只劈你有感觉⚡](https://www.bilibili.com/video/BV1bibi6xEwS) ｜ 掌控时光之龙 ｜ 2026-08-17 ｜ 播放 165,744 ｜ 新晋 ｜ 剧情剪辑
-- [世界线错乱  修修修修复](https://www.bilibili.com/video/BV1XLYw61EiA) ｜ 维森weisen ｜ 2026-10-01 ｜ 播放 156,562 ｜ 新晋 ｜ 剧情剪辑
-- [同样是求人办事，为什么周国权面子大于宋老虎](https://www.bilibili.com/video/BV15kyezmELC) ｜ 懂十点人情世故 ｜ 2026-11-21 ｜ 播放 144,426 ｜ 新晋 ｜ 剧情剪辑
-- [振 涛 的 复 仇](https://www.bilibili.com/video/BV1Zuhd6aE8W) ｜ 小鸟游呆毛 ｜ 2026-09-26 ｜ 播放 133,881 ｜ 新晋 ｜ 鬼畜调教
+- [胡 言 乱 语](https://www.bilibili.com/video/BV15q4y197TJ) ｜ 小朱佩琪66 ｜ 2021-08-04 ｜ 播放 7,885,480 ｜ 热门 ｜ 剧情剪辑
+- [华强见宋老虎 但是唱跳RAP 【多梦综合征】【AI音乐宇宙】](https://www.bilibili.com/video/BV1Hy4k64Erk) ｜ 多梦综合征 ｜ 2026-08-29 ｜ 播放 7,339,590 ｜ 热门 ｜ 剧情剪辑
+- [多 动 症 4.0（宋老虎番外篇）](https://www.bilibili.com/video/BV1dhyrzME9J) ｜ 岩罗Crv ｜ 2026-12-01 ｜ 播放 6,588,439 ｜ 热门 ｜ 剧情剪辑
+- [【梗百科】控告律师是啥梗？扣税国王的后继梗？](https://www.bilibili.com/video/BV1dA4m1c7XM) ｜ 梗百科 ｜ 2024-04-04 ｜ 播放 6,010,982 ｜ 热门 ｜ 剧情剪辑
+- [这是我弟弟 我的刀盾](https://www.bilibili.com/video/BV1vnftBUErw) ｜ 伊介书生 ｜ 2026-02-25 ｜ 播放 4,506,101 ｜ 热门 ｜ 剧情剪辑
+- [原始人，起洞！](https://www.bilibili.com/video/BV1iu4y1f7SZ) ｜ 黑猫的泪水 ｜ 2023-05-30 ｜ 播放 4,436,800 ｜ 热门 ｜ 剧情剪辑
+- [这是我弟弟吴京](https://www.bilibili.com/video/BV1QWaCzBE5Q) ｜ 伊介书生 ｜ 2025-09-03 ｜ 播放 4,164,520 ｜ 热门 ｜ 剧情剪辑
+- [贾斯汀 · 比瓜](https://www.bilibili.com/video/BV1tv41137Th) ｜ 潮汕好男人 ｜ 2021-09-25 ｜ 播放 4,123,282 ｜ 热门 ｜ 剧情剪辑
+- [不是武峰不给面子](https://www.bilibili.com/video/BV1iQCszdEWV) ｜ 二哥他怕痒 ｜ 2026-12-11 ｜ 播放 3,959,843 ｜ 热门 ｜ 剧情剪辑
+- [“还是会想你，还是想登你”](https://www.bilibili.com/video/BV1x3pJe2ELJ) ｜ 无事可做乐子人 ｜ 2024-09-09 ｜ 播放 3,750,873 ｜ 热门 ｜ 剧情剪辑
+- [买瓜剧组的日常](https://www.bilibili.com/video/BV1czkzzMEip) ｜ 猫屎花生 ｜ 2026-12-03 ｜ 播放 3,515,976 ｜ 热门 ｜ 剧情剪辑
+- [【梗百科】私人音效是啥梗？](https://www.bilibili.com/video/BV1cw4m1m7uZ) ｜ 梗百科 ｜ 2024-04-22 ｜ 播放 3,396,507 ｜ 热门 ｜ 剧情剪辑
+- [华强等了宋老虎30年](https://www.bilibili.com/video/BV1SFyDznEAZ) ｜ 新世纪咖啡战士v ｜ 2026-11-23 ｜ 播放 2,994,536 ｜ 新晋 ｜ 剧情剪辑
+- [强子刚来啊，等你二十年了【AI MV大赛】](https://www.bilibili.com/video/BV1LcxE61Euj) ｜ Raymondsese ｜ 2026-10-28 ｜ 播放 2,722,776 ｜ 热门 ｜ AI其他
+- [郝 哥 面 馆](https://www.bilibili.com/video/BV1RMGP6iE6E) ｜ 乌贼酱 ｜ 2026-07-31 ｜ 播放 2,693,354 ｜ 热门 ｜ 剧情剪辑
+- [这 是 我 妹 妹 程 女 士](https://www.bilibili.com/video/BV1ge411L72f) ｜ 白熊ONEヽ ｜ 2022-10-13 ｜ 播放 2,439,139 ｜ 热门 ｜ 剧情剪辑
+- [这干什么太能擦了吧](https://www.bilibili.com/video/BV1684y1t7Tc) ｜ 罪恶岛市 ｜ 2022-12-12 ｜ 播放 2,439,084 ｜ 热门 ｜ 剧情剪辑
+- [服务员，切歌【AI MV大赛】](https://www.bilibili.com/video/BV1eq4n6QEiP) ｜ Raymondsese ｜ 2026-11-07 ｜ 播放 2,393,730 ｜ 热门 ｜ AI翻唱/语音克隆
+- [化  学  课](https://www.bilibili.com/video/BV1UP4y1h7jv) ｜ 金渐层烤猪 ｜ 2021-09-23 ｜ 播放 2,367,663 ｜ 热门 ｜ 剧情剪辑
+- [【SUNO  V5】年轻人不要太R&B-黑人R&B版](https://www.bilibili.com/video/BV17arPBGEnV) ｜ 阿德托昆博带件衣服 ｜ 2026-01-09 ｜ 播放 2,334,127 ｜ 热门 ｜ 剧情剪辑
+- [信 息 量 过 大](https://www.bilibili.com/video/BV1qf4y1J7PG) ｜ 你的硬币是我dio哒 ｜ 2021-09-05 ｜ 播放 2,314,391 ｜ 热门 ｜ 剧情剪辑
+- [扮猪吃老虎](https://www.bilibili.com/video/BV1XY4y1D7Ks) ｜ 罪恶岛市 ｜ 2023-03-23 ｜ 播放 2,215,513 ｜ 热门 ｜ 剧情剪辑
+- [强子，你甚至不愿意叫我一声教父](https://www.bilibili.com/video/BV16LGW6YE11) ｜ 蔚蓝丶羽翼 ｜ 2026-05-25 ｜ 播放 2,126,982 ｜ 热门 ｜ 剧情剪辑
+- [这是我弟弟大香蕉](https://www.bilibili.com/video/BV1dK421a7gS) ｜ 晴朗宇宙星 ｜ 2024-03-30 ｜ 播放 2,113,490 ｜ 热门 ｜ 剧情剪辑
+- [强子！这间屋子有鬼](https://www.bilibili.com/video/BV1mv411u7PM) ｜ 西海八爪鱼 ｜ 2021-10-29 ｜ 播放 2,113,209 ｜ 热门 ｜ 剧情剪辑
+- [这我弟弟董明珠](https://www.bilibili.com/video/BV1Cz4y1a7xU) ｜ 罪恶岛市 ｜ 2023-04-25 ｜ 播放 2,057,731 ｜ 热门 ｜ 剧情剪辑
+- [华强三天没吃饭，就为了宋老虎这顿！](https://www.bilibili.com/video/BV15NojBVEsq) ｜ 她们都叫我滚 ｜ 2026-04-24 ｜ 播放 1,978,744 ｜ 热门 ｜ 剧情剪辑
+- [「误导向」感人短片 《下 岗 工 人 刘 华 强》](https://www.bilibili.com/video/BV1VX4y1F7Vw) ｜ -胡莱克修斯- ｜ 2021-08-06 ｜ 播放 1,966,460 ｜ 热门 ｜ 剧情剪辑
+- [这是我弟弟干呕男孩](https://www.bilibili.com/video/BV1PZ421t7xw) ｜ 伊介书生 ｜ 2024-03-23 ｜ 播放 1,942,901 ｜ 热门 ｜ 剧情剪辑
+- [⚡这 是 我 管 家⚡就被管家活活打断了双腿！](https://www.bilibili.com/video/BV1xHb8zQE6a) ｜ 快乐阿依 ｜ 2025-08-13 ｜ 播放 1,878,752 ｜ 热门 ｜ 剧情剪辑
+- [追 逐 战](https://www.bilibili.com/video/BV1W3411z74p) ｜ 释明空先辈 ｜ 2021-08-07 ｜ 播放 1,813,088 ｜ 热门 ｜ 剧情剪辑
+- [跟我超人强拼，你有这个实力吗](https://www.bilibili.com/video/BV1yL411a7De) ｜ 解题方案 ｜ 2023-05-06 ｜ 播放 1,710,921 ｜ 热门 ｜ 剧情剪辑
+- [刘华强“年轻人不要太气盛”谷歌翻译11次配音：我是银河奥特曼。现在即将入职成为精英干员。](https://www.bilibili.com/video/BV1Su4y1W7Pv) ｜ 中楠先生胡言乱语 ｜ 2023-10-13 ｜ 播放 1,679,632 ｜ 热门 ｜ 剧情剪辑
+- [这是我弟弟萝卜纸巾猫](https://www.bilibili.com/video/BV12RvkBEETH) ｜ 快乐阿托 ｜ 2025-12-28 ｜ 播放 1,660,884 ｜ 热门 ｜ 剧情剪辑
+- [这 是 我 弟 弟 癫 佬](https://www.bilibili.com/video/BV1Kh411T75J) ｜ 快乐阿依 ｜ 2023-06-12 ｜ 播放 1,490,993 ｜ 热门 ｜ 剧情剪辑
+- [《郝哥台词稿拿错了》](https://www.bilibili.com/video/BV1Nwo6BYE4W) ｜ 魈宝好美啊 ｜ 2026-04-27 ｜ 播放 1,381,761 ｜ 热门 ｜ 剧情剪辑
+- [偷西瓜的狐狸爸爸](https://www.bilibili.com/video/BV1Mtjd6JEiB) ｜ Raymondsese ｜ 2026-06-24 ｜ 播放 1,269,687 ｜ 热门 ｜ 剧情剪辑
+- [狠 活 弟 弟](https://www.bilibili.com/video/BV19M4y14796) ｜ 快乐阿依 ｜ 2023-05-13 ｜ 播放 1,262,981 ｜ 热门 ｜ 剧情剪辑
+- [老虎点了最便宜的套餐](https://www.bilibili.com/video/BV1SQ5Y62ELf) ｜ 伊介书生 ｜ 2026-05-15 ｜ 播放 1,249,761 ｜ 热门 ｜ 剧情剪辑
+- [这是我弟弟，刚满18岁](https://www.bilibili.com/video/BV1Mw411n7e7) ｜ 放纵的荷尔蒙 ｜ 2023-11-23 ｜ 播放 1,234,866 ｜ 热门 ｜ 剧情剪辑
+- [服务员华强](https://www.bilibili.com/video/BV1oya266EAg) ｜ 神威-狗剩 ｜ 2026-10-02 ｜ 播放 1,176,338 ｜ 热门 ｜ 剧情剪辑
+- [年轻人不要太气盛！](https://www.bilibili.com/video/BV1ZGc7zwEUp) ｜ 伊介书生 ｜ 2026-02-13 ｜ 播放 1,099,963 ｜ 热门 ｜ 剧情剪辑
+- [老虎请客，但死神来了](https://www.bilibili.com/video/BV1QA4a6yEQb) ｜ 伊介书生 ｜ 2026-11-06 ｜ 播放 1,085,043 ｜ 新晋 ｜ 剧情剪辑
+- [华强见宋老虎，但是一直在随份子钱](https://www.bilibili.com/video/BV1h5Hj6WE8H) ｜ 兰斯的画室LanceStudio ｜ 2026-10-04 ｜ 播放 1,038,995 ｜ 新晋 ｜ 剧情剪辑
+- [音乐剧《华强买瓜》](https://www.bilibili.com/video/BV1ZseE6qESr) ｜ 核动力路灯 ｜ 2026-09-15 ｜ 播放 1,004,387 ｜ 新晋 ｜ 剧情剪辑
+- [带着豆包去吃饭](https://www.bilibili.com/video/BV1A4xN6nETw) ｜ 阿游Kidding ｜ 2026-10-29 ｜ 播放 723,207 ｜ 新晋 ｜ AI其他
+- [停职调离！河南滑县学生盛2碗米饭遭三名老师当众围堵质问，被批重大违纪？](https://www.bilibili.com/video/BV1ydCqzrEvq) ｜ 达芬奇矩阵 ｜ 2026-12-09 ｜ 播放 720,051 ｜ 新晋 ｜ 剧情剪辑
+- [霸道穷鬼宋老虎【AI MV大赛】](https://www.bilibili.com/video/BV13Fsb6AEyU) ｜ Raymondsese ｜ 2026-11-19 ｜ 播放 615,753 ｜ 新晋 ｜ AI翻唱/语音克隆
+- [无能的宋老虎](https://www.bilibili.com/video/BV1bBWt6WEn3) ｜ 神威-狗剩 ｜ 2026-11-09 ｜ 播放 535,458 ｜ 新晋 ｜ 剧情剪辑
+- [巴巴强强2.0【AI MV大赛】](https://www.bilibili.com/video/BV1bgWm65Eum) ｜ Raymondsese ｜ 2026-11-11 ｜ 播放 500,474 ｜ 新晋 ｜ AI翻唱/语音克隆
+- [强子太客气了，都送自己兄弟【AI MV大赛】](https://www.bilibili.com/video/BV1gc486uEmG) ｜ Raymondsese ｜ 2026-11-05 ｜ 播放 485,887 ｜ 新晋 ｜ AI翻唱/语音克隆
+- [《灭霸的爸爸叫灭建国》  灭霸演唱会](https://www.bilibili.com/video/BV1SJWQ69E8y) ｜ 神威-狗剩 ｜ 2026-11-12 ｜ 播放 484,418 ｜ 新晋 ｜ 剧情剪辑
+- [📱扎 啤 手 机📱](https://www.bilibili.com/video/BV1xakrzDEYT) ｜ 爱吃笋的小竹 ｜ 2026-12-03 ｜ 播放 362,304 ｜ 新晋 ｜ 剧情剪辑
+- [强子找工作啊，我是你们的面试官宋老虎【AI MV大赛】](https://www.bilibili.com/video/BV1k8sG6qETw) ｜ Raymondsese ｜ 2026-11-14 ｜ 播放 358,120 ｜ 新晋 ｜ AI翻唱/语音克隆
+- [“你甚至不愿意叫我一声黑土！”](https://www.bilibili.com/video/BV19Z4b6gE5Q) ｜ 核动力路灯 ｜ 2026-11-05 ｜ 播放 336,098 ｜ 新晋 ｜ 剧情剪辑
+- [【大明嘻哈王朝1566】钱从哪来](https://www.bilibili.com/video/BV16n14zkE9S) ｜ 非桥段 ｜ 2026-11-27 ｜ 播放 335,895 ｜ 新晋 ｜ 剧情剪辑
+- [华强见宋老虎唱跳RAP 但是伴奏 【多梦综合征】](https://www.bilibili.com/video/BV1qMt26hE6G) ｜ 多梦综合征 ｜ 2026-09-05 ｜ 播放 239,609 ｜ 新晋 ｜ 剧情剪辑
+- [每说一个”瓜“字，华强萝莉化10%](https://www.bilibili.com/video/BV1rqaA64EMB) ｜ 士多啤梨摄像机 ｜ 2026-09-24 ｜ 播放 236,307 ｜ 新晋 ｜ 剧情剪辑
+- [【年度爽片】“感受下瓜摊最快神枪手的魅力”](https://www.bilibili.com/video/BV1bbWd6PEcH) ｜ 鲲局长 ｜ 2026-11-12 ｜ 播放 218,899 ｜ 新晋 ｜ 剧情剪辑
+- [郝哥：起来，你给我起来 《睡服》起床战争·倒反天罡](https://www.bilibili.com/video/BV1Uv1uzuEcA) ｜ 柠小檬Max ｜ 2026-11-28 ｜ 播放 194,434 ｜ 新晋 ｜ 剧情剪辑
+- [【大肉嘎】一起看：华强见宋老虎 但是唱跳RAP 【多梦综合征】【AI音乐宇宙】（多梦综合征）](https://www.bilibili.com/video/BV1y7Yt6gERs) ｜ 疯狂矿泉水 ｜ 2026-09-09 ｜ 播放 181,443 ｜ 新晋 ｜ AI翻唱/语音克隆
+- [⚡只劈你有感觉⚡](https://www.bilibili.com/video/BV1bibi6xEwS) ｜ 掌控时光之龙 ｜ 2026-08-17 ｜ 播放 165,919 ｜ 新晋 ｜ 剧情剪辑
+- [世界线错乱  修修修修复](https://www.bilibili.com/video/BV1XLYw61EiA) ｜ 维森weisen ｜ 2026-10-01 ｜ 播放 157,158 ｜ 新晋 ｜ 剧情剪辑
+- [同样是求人办事，为什么周国权面子大于宋老虎](https://www.bilibili.com/video/BV15kyezmELC) ｜ 懂十点人情世故 ｜ 2026-11-21 ｜ 播放 144,881 ｜ 新晋 ｜ 剧情剪辑
+- [振 涛 的 复 仇](https://www.bilibili.com/video/BV1Zuhd6aE8W) ｜ 小鸟游呆毛 ｜ 2026-09-26 ｜ 播放 134,660 ｜ 新晋 ｜ 鬼畜调教
