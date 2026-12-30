@@ -1,0 +1,480 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1Lt3h6yEp9",
+    "aid": 117010042193007,
+    "videos": 1,
+    "tid": 138,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 3,
+    "pic": "http://i1.hdslb.com/bfs/archive/72b0bd29601d4117f5e60191da23ae4cc20e5ec4.jpg",
+    "title": "有一个百万富翁前来买瓜",
+    "pubdate": 1785431698,
+    "ctime": 1785431698,
+    "desc": "行为古怪的百万富翁",
+    "desc_v2": [
+      {
+        "raw_text": "行为古怪的百万富翁",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 131,
+    "mission_id": 4067376,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 375234220,
+      "name": "梨柚皮",
+      "face": "https://i1.hdslb.com/bfs/face/52f632f4cfab01008a6f584568fa28546a829181.jpg"
+    },
+    "stat": {
+      "aid": 117010042193007,
+      "view": 121844,
+      "danmaku": 195,
+      "reply": 133,
+      "favorite": 1394,
+      "coin": 199,
+      "share": 263,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 4671,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "含AI生成内容",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 40451444569,
+    "dimension": {
+      "width": 1920,
+      "height": 1080,
+      "rotate": 0
+    },
+    "season_id": 8626142,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 40451444569,
+        "page": 1,
+        "from": "vupload",
+        "part": "有一个百万富翁前来买瓜",
+        "duration": 131,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 1920,
+          "height": 1080,
+          "rotate": 0
+        },
+        "first_frame": "http://i0.hdslb.com/bfs/storyff/_00002sp24qqkntbqr2t4mrtaiaq2zyb_firsti.jpg",
+        "ctime": 1785431698,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 8626142,
+      "title": "百万英镑",
+      "cover": "https://archive.biliimg.com/bfs/archive/7bf5db36171fc7a3ac0b956fee37e6eda8f0d749.jpg",
+      "mid": 375234220,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 8626142,
+        "view": 2261584,
+        "danmaku": 2856,
+        "reply": 4762,
+        "fav": 59808,
+        "coin": 17783,
+        "share": 23040,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 186537,
+        "vt": 0,
+        "vv": 2261584
+      },
+      "ep_count": 3,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 8626142,
+          "id": 9609716,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 8626142,
+              "section_id": 9609716,
+              "id": 210314525,
+              "aid": 116956623539106,
+              "cid": 40155546848,
+              "title": "\"你特么劈我牛排是吧\"",
+              "attribute": 0,
+              "arc": {
+                "aid": 116956623539106,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i0.hdslb.com/bfs/archive/badaa2c43ae8eefd7a556d3fcb097f649438f921.jpg",
+                "title": "\"你特么劈我牛排是吧\"",
+                "pubdate": 1784617092,
+                "ctime": 1784617092,
+                "desc": "",
+                "state": 0,
+                "duration": 167,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 375234220,
+                  "name": "梨柚皮",
+                  "face": "https://i1.hdslb.com/bfs/face/52f632f4cfab01008a6f584568fa28546a829181.jpg"
+                },
+                "stat": {
+                  "aid": 116956623539106,
+                  "view": 196115,
+                  "danmaku": 359,
+                  "reply": 198,
+                  "fav": 2840,
+                  "coin": 414,
+                  "share": 677,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 9132,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 196115
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40155546848,
+                "page": 1,
+                "from": "vupload",
+                "part": "\"你特么劈我牛排是吧\"",
+                "duration": 167,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1hQKb6QEx6",
+              "pages": [
+                {
+                  "cid": 40155546848,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "\"你特么劈我牛排是吧\"",
+                  "duration": 167,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8626142,
+              "section_id": 9609716,
+              "id": 212637457,
+              "aid": 117010042193007,
+              "cid": 40451444569,
+              "title": "有一个百万富翁前来买瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 117010042193007,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/72b0bd29601d4117f5e60191da23ae4cc20e5ec4.jpg",
+                "title": "有一个百万富翁前来买瓜",
+                "pubdate": 1785431698,
+                "ctime": 1785431698,
+                "desc": "",
+                "state": 0,
+                "duration": 131,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 375234220,
+                  "name": "梨柚皮",
+                  "face": "https://i1.hdslb.com/bfs/face/52f632f4cfab01008a6f584568fa28546a829181.jpg"
+                },
+                "stat": {
+                  "aid": 117010042193007,
+                  "view": 121844,
+                  "danmaku": 195,
+                  "reply": 133,
+                  "fav": 1394,
+                  "coin": 199,
+                  "share": 263,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 4671,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 121844
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40451444569,
+                "page": 1,
+                "from": "vupload",
+                "part": "有一个百万富翁前来买瓜",
+                "duration": 131,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1Lt3h6yEp9",
+              "pages": [
+                {
+                  "cid": 40451444569,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "有一个百万富翁前来买瓜",
+                  "duration": 131,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8626142,
+              "section_id": 9609716,
+              "id": 212637774,
+              "aid": 116923035552563,
+              "cid": 39971196166,
+              "title": "百万英镑，但是过于嚣张",
+              "attribute": 2,
+              "arc": {
+                "aid": 116923035552563,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/8b7c06a1b9a86e0c56ad27de70bf0654eac5581f.jpg",
+                "title": "百万英镑，但是过于嚣张",
+                "pubdate": 1784106232,
+                "ctime": 1784106232,
+                "desc": "",
+                "state": 0,
+                "duration": 159,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 375234220,
+                  "name": "梨柚皮",
+                  "face": "https://i1.hdslb.com/bfs/face/52f632f4cfab01008a6f584568fa28546a829181.jpg"
+                },
+                "stat": {
+                  "aid": 116923035552563,
+                  "view": 1943625,
+                  "danmaku": 2302,
+                  "reply": 4431,
+                  "fav": 55574,
+                  "coin": 17170,
+                  "share": 22100,
+                  "now_rank": 0,
+                  "his_rank": 26,
+                  "like": 172734,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 1943625
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 39971196166,
+                "page": 1,
+                "from": "vupload",
+                "part": "百万英镑，但是过于嚣张",
+                "duration": 159,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 1920,
+                  "height": 1080,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1RhNq65EEj",
+              "pages": [
+                {
+                  "cid": 39971196166,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "百万英镑，但是过于嚣张",
+                  "duration": 159,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 1920,
+                    "height": 1080,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}
