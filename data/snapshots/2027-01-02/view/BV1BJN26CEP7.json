@@ -1,0 +1,480 @@
+{
+  "code": 0,
+  "message": "OK",
+  "ttl": 1,
+  "data": {
+    "bvid": "BV1BJN26CEP7",
+    "aid": 116913287990550,
+    "videos": 1,
+    "tid": 22,
+    "tid_v2": 2063,
+    "tname": "",
+    "tname_v2": "",
+    "copyright": 3,
+    "pic": "http://i1.hdslb.com/bfs/archive/7e44c536a8c1cf9a0ffce09a5cec08d6d27da7d4.jpg",
+    "title": "华强买瓜～抗日篇",
+    "pubdate": 1783955238,
+    "ctime": 1783955238,
+    "desc": "-",
+    "desc_v2": [
+      {
+        "raw_text": "-",
+        "type": 1,
+        "biz_id": 0
+      }
+    ],
+    "state": 0,
+    "duration": 103,
+    "mission_id": 4066926,
+    "rights": {
+      "bp": 0,
+      "elec": 0,
+      "download": 1,
+      "movie": 0,
+      "pay": 0,
+      "hd5": 0,
+      "no_reprint": 0,
+      "autoplay": 1,
+      "ugc_pay": 0,
+      "is_cooperation": 0,
+      "ugc_pay_preview": 0,
+      "no_background": 0,
+      "clean_mode": 0,
+      "is_stein_gate": 0,
+      "is_360": 0,
+      "no_share": 0,
+      "arc_pay": 0,
+      "free_watch": 0
+    },
+    "owner": {
+      "mid": 477479100,
+      "name": "守恒的拉菲",
+      "face": "https://i0.hdslb.com/bfs/face/0039d3d6555feafabcd7fbb75d1a2fe2f3acce92.jpg"
+    },
+    "stat": {
+      "aid": 116913287990550,
+      "view": 174359,
+      "danmaku": 399,
+      "reply": 209,
+      "favorite": 2119,
+      "coin": 174,
+      "share": 270,
+      "now_rank": 0,
+      "his_rank": 0,
+      "like": 4972,
+      "dislike": 0,
+      "evaluation": "",
+      "vt": 0
+    },
+    "argue_info": {
+      "argue_msg": "含AI生成内容",
+      "argue_type": 0,
+      "argue_link": ""
+    },
+    "dynamic": "",
+    "cid": 39919683620,
+    "dimension": {
+      "width": 960,
+      "height": 448,
+      "rotate": 0
+    },
+    "season_id": 8568191,
+    "premiere": null,
+    "teenage_mode": 1,
+    "is_chargeable_season": false,
+    "is_story": false,
+    "is_upower_exclusive": false,
+    "is_upower_play": false,
+    "is_upower_preview": false,
+    "enable_vt": 0,
+    "vt_display": "",
+    "is_upower_exclusive_with_qa": false,
+    "is_hua_sheng": false,
+    "no_cache": false,
+    "pages": [
+      {
+        "cid": 39919683620,
+        "page": 1,
+        "from": "vupload",
+        "part": "华强买瓜，但抗日英雄",
+        "duration": 103,
+        "vid": "",
+        "weblink": "",
+        "dimension": {
+          "width": 960,
+          "height": 448,
+          "rotate": 0
+        },
+        "first_frame": "http://i2.hdslb.com/bfs/storyff/_00001qvllhdkkxfg42mazp18608450b_firsti.jpg",
+        "ctime": 1783955238,
+        "asr_language": "cmn"
+      }
+    ],
+    "subtitle": {
+      "allow_submit": false,
+      "list": []
+    },
+    "ugc_season": {
+      "id": 8568191,
+      "title": "买瓜宇宙",
+      "cover": "https://i0.hdslb.com/bfs/templar/york-static/viedeo_material_default.png",
+      "mid": 477479100,
+      "intro": "",
+      "sign_state": 0,
+      "attribute": 140,
+      "stat": {
+        "season_id": 8568191,
+        "view": 203779,
+        "danmaku": 426,
+        "reply": 226,
+        "fav": 2234,
+        "coin": 208,
+        "share": 279,
+        "now_rank": 0,
+        "his_rank": 0,
+        "like": 5326,
+        "vt": 0,
+        "vv": 203779
+      },
+      "ep_count": 3,
+      "season_type": 1,
+      "is_pay_season": false,
+      "enable_vt": 0,
+      "sections": [
+        {
+          "season_id": 8568191,
+          "id": 9544248,
+          "title": "正片",
+          "type": 1,
+          "episodes": [
+            {
+              "season_id": 8568191,
+              "section_id": 9544248,
+              "id": 208535575,
+              "aid": 116913287990550,
+              "cid": 39919683620,
+              "title": "华强买瓜，但抗日英雄",
+              "attribute": 0,
+              "arc": {
+                "aid": 116913287990550,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i1.hdslb.com/bfs/archive/7e44c536a8c1cf9a0ffce09a5cec08d6d27da7d4.jpg",
+                "title": "华强买瓜，但抗日英雄",
+                "pubdate": 1783955238,
+                "ctime": 1783955238,
+                "desc": "",
+                "state": 0,
+                "duration": 103,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 477479100,
+                  "name": "守恒的拉菲",
+                  "face": "https://i0.hdslb.com/bfs/face/0039d3d6555feafabcd7fbb75d1a2fe2f3acce92.jpg"
+                },
+                "stat": {
+                  "aid": 116913287990550,
+                  "view": 174359,
+                  "danmaku": 399,
+                  "reply": 209,
+                  "fav": 2119,
+                  "coin": 174,
+                  "share": 270,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 4972,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 174359
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 39919683620,
+                "page": 1,
+                "from": "vupload",
+                "part": "华强买瓜，但抗日英雄",
+                "duration": 103,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 960,
+                  "height": 448,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1BJN26CEP7",
+              "pages": [
+                {
+                  "cid": 39919683620,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "华强买瓜，但抗日英雄",
+                  "duration": 103,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 960,
+                    "height": 448,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8568191,
+              "section_id": 9544248,
+              "id": 209600365,
+              "aid": 116939561110137,
+              "cid": 40063863221,
+              "title": "瓜摊争夺战",
+              "attribute": 0,
+              "arc": {
+                "aid": 116939561110137,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/a5679c1cdce888119b1f0b22586d80b7f4741b72.jpg",
+                "title": "瓜摊争夺战",
+                "pubdate": 1784356234,
+                "ctime": 1784356234,
+                "desc": "",
+                "state": 0,
+                "duration": 127,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 477479100,
+                  "name": "守恒的拉菲",
+                  "face": "https://i0.hdslb.com/bfs/face/0039d3d6555feafabcd7fbb75d1a2fe2f3acce92.jpg"
+                },
+                "stat": {
+                  "aid": 116939561110137,
+                  "view": 23850,
+                  "danmaku": 23,
+                  "reply": 7,
+                  "fav": 89,
+                  "coin": 19,
+                  "share": 8,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 242,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 23850
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40063863221,
+                "page": 1,
+                "from": "vupload",
+                "part": "瓜摊争夺战",
+                "duration": 127,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2276,
+                  "height": 1280,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1MSKw6uEGv",
+              "pages": [
+                {
+                  "cid": 40063863221,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "瓜摊争夺战",
+                  "duration": 127,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2276,
+                    "height": 1280,
+                    "rotate": 0
+                  }
+                }
+              ]
+            },
+            {
+              "season_id": 8568191,
+              "section_id": 9544248,
+              "id": 210309210,
+              "aid": 116956522940886,
+              "cid": 40154760178,
+              "title": "全宇宙最爽的一口瓜",
+              "attribute": 0,
+              "arc": {
+                "aid": 116956522940886,
+                "videos": 0,
+                "type_id": 0,
+                "type_name": "",
+                "copyright": 0,
+                "pic": "http://i2.hdslb.com/bfs/archive/fd9e52ae98060db2e5c0ccc381086781d9fb9221.jpg",
+                "title": "全宇宙最爽的一口瓜",
+                "pubdate": 1784615170,
+                "ctime": 1784615170,
+                "desc": "",
+                "state": 0,
+                "duration": 57,
+                "rights": {
+                  "bp": 0,
+                  "elec": 0,
+                  "download": 0,
+                  "movie": 0,
+                  "pay": 0,
+                  "hd5": 0,
+                  "no_reprint": 0,
+                  "autoplay": 0,
+                  "ugc_pay": 0,
+                  "is_cooperation": 0,
+                  "ugc_pay_preview": 0,
+                  "arc_pay": 0,
+                  "free_watch": 0
+                },
+                "author": {
+                  "mid": 477479100,
+                  "name": "守恒的拉菲",
+                  "face": "https://i0.hdslb.com/bfs/face/0039d3d6555feafabcd7fbb75d1a2fe2f3acce92.jpg"
+                },
+                "stat": {
+                  "aid": 116956522940886,
+                  "view": 5570,
+                  "danmaku": 4,
+                  "reply": 10,
+                  "fav": 26,
+                  "coin": 15,
+                  "share": 1,
+                  "now_rank": 0,
+                  "his_rank": 0,
+                  "like": 112,
+                  "dislike": 0,
+                  "evaluation": "",
+                  "argue_msg": "",
+                  "vt": 0,
+                  "vv": 5570
+                },
+                "dynamic": "",
+                "dimension": {
+                  "width": 0,
+                  "height": 0,
+                  "rotate": 0
+                },
+                "desc_v2": null,
+                "is_chargeable_season": false,
+                "is_blooper": false,
+                "enable_vt": 0,
+                "vt_display": "",
+                "type_id_v2": 0,
+                "type_name_v2": "",
+                "is_lesson_video": 0
+              },
+              "page": {
+                "cid": 40154760178,
+                "page": 1,
+                "from": "vupload",
+                "part": "全宇宙最爽的一口瓜",
+                "duration": 57,
+                "vid": "",
+                "weblink": "",
+                "dimension": {
+                  "width": 2560,
+                  "height": 1440,
+                  "rotate": 0
+                }
+              },
+              "bvid": "BV1SRKb6SE7i",
+              "pages": [
+                {
+                  "cid": 40154760178,
+                  "page": 1,
+                  "from": "vupload",
+                  "part": "全宇宙最爽的一口瓜",
+                  "duration": 57,
+                  "vid": "",
+                  "weblink": "",
+                  "dimension": {
+                    "width": 2560,
+                    "height": 1440,
+                    "rotate": 0
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "is_season_display": true,
+    "user_garb": {
+      "url_image_ani_cut": ""
+    },
+    "honor_reply": {},
+    "like_icon": "",
+    "need_jump_bv": false,
+    "disable_show_up_info": false,
+    "is_story_play": 1,
+    "is_view_self": false
+  }
+}
