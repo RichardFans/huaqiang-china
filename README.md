@@ -33,75 +33,75 @@
 [申请下架](.github/ISSUE_TEMPLATE/takedown.yml)。
 
 <!-- zfq:generated:start -->
-**在册 271 条二创**（殿堂 17 · 热门 156 · 新晋 98 · 种子 0）｜ 人工复核 0 · 待复核 271（⚠）｜ 数据快照 2027-01-01（UTC）
+**在册 271 条二创**（殿堂 17 · 热门 156 · 新晋 98 · 种子 0）｜ 人工复核 0 · 待复核 271（⚠）｜ 数据快照 2027-01-02（UTC）
 > 民间口径：人类对华强的开发不足 0.1%。本档案想算一个可复算的版本，结果撞上天花板：平台检索每个关键词最多只给看 1,000 条（10 个关键词实测封顶）。分母不可知，账面已入册 271 条，照记不误（[ADR-0009](docs/decisions/0009-development-metric.md)）
 
 ## 🏆 殿堂级总榜（播放 ≥ 1000 万，共 17 条）
 | # | 作品 | UP主 | 发布 | 播放 | 硬币 | 形态 | 桥段 |
 |---|---|---|---|---|---|---|---|
-| 1 | [⚡萨 日 朗！！！⚡](https://www.bilibili.com/video/BV15L411p7M8) ⚠ | [夜雨星繁y](https://space.bilibili.com/39422678) | 2021-07 | 51,279,275 | 1,318,473 | 剧情剪辑 | 华强买瓜 |
-| 2 | [无 伤 反 杀 刘 华 强](https://www.bilibili.com/video/BV1qb4y1z7ve) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-08 | 24,055,888 | 593,902 | 剧情剪辑 | 华强买瓜 |
-| 3 | [买 瓜 大 队](https://www.bilibili.com/video/BV1CU4y137FJ) ⚠ | [小猪要吃好果子](https://space.bilibili.com/445423006) | 2021-07 | 22,992,918 | 244,516 | 剧情剪辑 | 华强买瓜 |
-| 4 | [郝 哥 不 在](https://www.bilibili.com/video/BV1RwdhBmE3M) ⚠ | [岩罗Crv](https://space.bilibili.com/438256074) | 2026-04 | 16,878,875 | 426,773 | 剧情剪辑 | 华强买瓜 |
-| 5 | [《内 向 顾 客》](https://www.bilibili.com/video/BV1Wv411n7FK) ⚠ | [无牙人](https://space.bilibili.com/509993026) | 2021-07 | 15,980,765 | 216,860 | 剧情剪辑 | 华强买瓜 |
-| 6 | [你 真 敢 开 枪 啊 ？](https://www.bilibili.com/video/BV17w411R7Eb) ⚠ | [干物快乐宅](https://space.bilibili.com/2074416895) | 2021-07 | 15,383,142 | 74,675 | 剧情剪辑 | 华强买瓜 |
-| 7 | [超 级 压 缩 毛 巾](https://www.bilibili.com/video/BV1184y1W79V) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2022-12 | 15,038,528 | 175,482 | 剧情剪辑 | 华强买瓜 |
-| 8 | [《无实物表演》](https://www.bilibili.com/video/BV1NhRMBiEcy) ⚠ | [酸奶煎个蛋](https://space.bilibili.com/50391034) | 2026-05 | 14,233,776 | 65,042 | 剧情剪辑 | 华强买瓜 |
-| 9 | [哥 谭 厨 师](https://www.bilibili.com/video/BV1Sf4y1T78M) ⚠ | [一大筐会飞的草莓](https://space.bilibili.com/36438715) | 2021-11 | 14,199,310 | 130,009 | 剧情剪辑 | 华强买瓜 |
-| 10 | [特效炸裂！年度之战！特效小哥大战建模小哥4](https://www.bilibili.com/video/BV1k34y1z7Y6) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-12 | 13,545,887 | 2,254,028 | 剧情剪辑 | 华强买瓜 |
-| 11 | [这个玩具也太会扭了吧！根本停不下来~哈哈哈哈](https://www.bilibili.com/video/BV1vv411P7CJ) ⚠ | [机智的Kason](https://space.bilibili.com/8549577) | 2021-09 | 12,638,006 | 158,806 | 剧情剪辑 | 华强买瓜 |
-| 12 | ["只有这样，才知道你比的是厨师比赛"](https://www.bilibili.com/video/BV1kx4y1V78T) ⚠ | [一大筐会飞的草莓](https://space.bilibili.com/36438715) | 2023-02 | 12,193,552 | 263,721 | 剧情剪辑 | 华强买瓜 |
-| 13 | [水果摊的刀竟然沾糖水？](https://www.bilibili.com/video/BV1RyAVecEJA) ⚠ | [周小闹是周小闹](https://space.bilibili.com/3546640096954436) | 2025-02 | 11,787,894 | 2,068 | 剧情剪辑 | 华强买瓜 |
-| 14 | [《无能的郝哥》](https://www.bilibili.com/video/BV1kLRXBsE84) ⚠ | [增殖的发呆](https://space.bilibili.com/13641305) | 2026-05 | 11,595,113 | 109,147 | 剧情剪辑 | 华强买瓜 |
-| 15 | [《梗王之王》多少梗，快来快来数一数，24678...](https://www.bilibili.com/video/BV1Ku411B7XR) ⚠ | [谭乔](https://space.bilibili.com/330415548) | 2022-03 | 11,255,609 | 215,995 | 剧情剪辑 | 华强买瓜 |
-| 16 | [没 经 费 了](https://www.bilibili.com/video/BV1sP4y1W7Yt) ⚠ | [康师傅红烧甜不辣](https://space.bilibili.com/32837037) | 2021-08 | 10,730,625 | 290,062 | 剧情剪辑 | 华强买瓜 |
-| 17 | [【互动视频】选择角色，结局由你来定！](https://www.bilibili.com/video/BV1vb4y1r7cg) ⚠ | [Captive柠檬](https://space.bilibili.com/398622703) | 2021-08 | 10,277,485 | 234,540 | 剧情剪辑 | 华强买瓜 |
+| 1 | [⚡萨 日 朗！！！⚡](https://www.bilibili.com/video/BV15L411p7M8) ⚠ | [夜雨星繁y](https://space.bilibili.com/39422678) | 2021-07 | 51,281,223 | 1,318,511 | 剧情剪辑 | 华强买瓜 |
+| 2 | [无 伤 反 杀 刘 华 强](https://www.bilibili.com/video/BV1qb4y1z7ve) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-08 | 24,056,229 | 593,907 | 剧情剪辑 | 华强买瓜 |
+| 3 | [买 瓜 大 队](https://www.bilibili.com/video/BV1CU4y137FJ) ⚠ | [小猪要吃好果子](https://space.bilibili.com/445423006) | 2021-07 | 22,993,524 | 244,516 | 剧情剪辑 | 华强买瓜 |
+| 4 | [郝 哥 不 在](https://www.bilibili.com/video/BV1RwdhBmE3M) ⚠ | [岩罗Crv](https://space.bilibili.com/438256074) | 2026-04 | 16,902,450 | 426,902 | 剧情剪辑 | 华强买瓜 |
+| 5 | [《内 向 顾 客》](https://www.bilibili.com/video/BV1Wv411n7FK) ⚠ | [无牙人](https://space.bilibili.com/509993026) | 2021-07 | 15,981,209 | 216,860 | 剧情剪辑 | 华强买瓜 |
+| 6 | [你 真 敢 开 枪 啊 ？](https://www.bilibili.com/video/BV17w411R7Eb) ⚠ | [干物快乐宅](https://space.bilibili.com/2074416895) | 2021-07 | 15,384,435 | 74,675 | 剧情剪辑 | 华强买瓜 |
+| 7 | [超 级 压 缩 毛 巾](https://www.bilibili.com/video/BV1184y1W79V) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2022-12 | 15,038,878 | 175,490 | 剧情剪辑 | 华强买瓜 |
+| 8 | [《无实物表演》](https://www.bilibili.com/video/BV1NhRMBiEcy) ⚠ | [酸奶煎个蛋](https://space.bilibili.com/50391034) | 2026-05 | 14,235,429 | 65,046 | 剧情剪辑 | 华强买瓜 |
+| 9 | [哥 谭 厨 师](https://www.bilibili.com/video/BV1Sf4y1T78M) ⚠ | [一大筐会飞的草莓](https://space.bilibili.com/36438715) | 2021-11 | 14,199,968 | 130,014 | 剧情剪辑 | 华强买瓜 |
+| 10 | [特效炸裂！年度之战！特效小哥大战建模小哥4](https://www.bilibili.com/video/BV1k34y1z7Y6) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-12 | 13,546,079 | 2,254,031 | 剧情剪辑 | 华强买瓜 |
+| 11 | [这个玩具也太会扭了吧！根本停不下来~哈哈哈哈](https://www.bilibili.com/video/BV1vv411P7CJ) ⚠ | [机智的Kason](https://space.bilibili.com/8549577) | 2021-09 | 12,638,072 | 158,806 | 剧情剪辑 | 华强买瓜 |
+| 12 | ["只有这样，才知道你比的是厨师比赛"](https://www.bilibili.com/video/BV1kx4y1V78T) ⚠ | [一大筐会飞的草莓](https://space.bilibili.com/36438715) | 2023-02 | 12,193,628 | 263,721 | 剧情剪辑 | 华强买瓜 |
+| 13 | [水果摊的刀竟然沾糖水？](https://www.bilibili.com/video/BV1RyAVecEJA) ⚠ | [周小闹是周小闹](https://space.bilibili.com/3546640096954436) | 2025-02 | 11,788,300 | 2,068 | 剧情剪辑 | 华强买瓜 |
+| 14 | [《无能的郝哥》](https://www.bilibili.com/video/BV1kLRXBsE84) ⚠ | [增殖的发呆](https://space.bilibili.com/13641305) | 2026-05 | 11,595,502 | 109,147 | 剧情剪辑 | 华强买瓜 |
+| 15 | [《梗王之王》多少梗，快来快来数一数，24678...](https://www.bilibili.com/video/BV1Ku411B7XR) ⚠ | [谭乔](https://space.bilibili.com/330415548) | 2022-03 | 11,255,685 | 215,995 | 剧情剪辑 | 华强买瓜 |
+| 16 | [没 经 费 了](https://www.bilibili.com/video/BV1sP4y1W7Yt) ⚠ | [康师傅红烧甜不辣](https://space.bilibili.com/32837037) | 2021-08 | 10,730,833 | 290,062 | 剧情剪辑 | 华强买瓜 |
+| 17 | [【互动视频】选择角色，结局由你来定！](https://www.bilibili.com/video/BV1vb4y1r7cg) ⚠ | [Captive柠檬](https://space.bilibili.com/398622703) | 2021-08 | 10,277,916 | 234,544 | 剧情剪辑 | 华强买瓜 |
 
 ## 🍉 华强买瓜 · Top 10
 | # | 作品 | UP主 | 发布 | 播放 | 硬币 | 形态 | 桥段 |
 |---|---|---|---|---|---|---|---|
-| 1 | [⚡萨 日 朗！！！⚡](https://www.bilibili.com/video/BV15L411p7M8) ⚠ | [夜雨星繁y](https://space.bilibili.com/39422678) | 2021-07 | 51,279,275 | 1,318,473 | 剧情剪辑 | 华强买瓜 |
-| 2 | [无 伤 反 杀 刘 华 强](https://www.bilibili.com/video/BV1qb4y1z7ve) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-08 | 24,055,888 | 593,902 | 剧情剪辑 | 华强买瓜 |
-| 3 | [买 瓜 大 队](https://www.bilibili.com/video/BV1CU4y137FJ) ⚠ | [小猪要吃好果子](https://space.bilibili.com/445423006) | 2021-07 | 22,992,918 | 244,516 | 剧情剪辑 | 华强买瓜 |
-| 4 | [郝 哥 不 在](https://www.bilibili.com/video/BV1RwdhBmE3M) ⚠ | [岩罗Crv](https://space.bilibili.com/438256074) | 2026-04 | 16,878,875 | 426,773 | 剧情剪辑 | 华强买瓜 |
-| 5 | [《内 向 顾 客》](https://www.bilibili.com/video/BV1Wv411n7FK) ⚠ | [无牙人](https://space.bilibili.com/509993026) | 2021-07 | 15,980,765 | 216,860 | 剧情剪辑 | 华强买瓜 |
-| 6 | [你 真 敢 开 枪 啊 ？](https://www.bilibili.com/video/BV17w411R7Eb) ⚠ | [干物快乐宅](https://space.bilibili.com/2074416895) | 2021-07 | 15,383,142 | 74,675 | 剧情剪辑 | 华强买瓜 |
-| 7 | [超 级 压 缩 毛 巾](https://www.bilibili.com/video/BV1184y1W79V) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2022-12 | 15,038,528 | 175,482 | 剧情剪辑 | 华强买瓜 |
-| 8 | [《无实物表演》](https://www.bilibili.com/video/BV1NhRMBiEcy) ⚠ | [酸奶煎个蛋](https://space.bilibili.com/50391034) | 2026-05 | 14,233,776 | 65,042 | 剧情剪辑 | 华强买瓜 |
-| 9 | [哥 谭 厨 师](https://www.bilibili.com/video/BV1Sf4y1T78M) ⚠ | [一大筐会飞的草莓](https://space.bilibili.com/36438715) | 2021-11 | 14,199,310 | 130,009 | 剧情剪辑 | 华强买瓜 |
-| 10 | [特效炸裂！年度之战！特效小哥大战建模小哥4](https://www.bilibili.com/video/BV1k34y1z7Y6) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-12 | 13,545,887 | 2,254,028 | 剧情剪辑 | 华强买瓜 |
+| 1 | [⚡萨 日 朗！！！⚡](https://www.bilibili.com/video/BV15L411p7M8) ⚠ | [夜雨星繁y](https://space.bilibili.com/39422678) | 2021-07 | 51,281,223 | 1,318,511 | 剧情剪辑 | 华强买瓜 |
+| 2 | [无 伤 反 杀 刘 华 强](https://www.bilibili.com/video/BV1qb4y1z7ve) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-08 | 24,056,229 | 593,907 | 剧情剪辑 | 华强买瓜 |
+| 3 | [买 瓜 大 队](https://www.bilibili.com/video/BV1CU4y137FJ) ⚠ | [小猪要吃好果子](https://space.bilibili.com/445423006) | 2021-07 | 22,993,524 | 244,516 | 剧情剪辑 | 华强买瓜 |
+| 4 | [郝 哥 不 在](https://www.bilibili.com/video/BV1RwdhBmE3M) ⚠ | [岩罗Crv](https://space.bilibili.com/438256074) | 2026-04 | 16,902,450 | 426,902 | 剧情剪辑 | 华强买瓜 |
+| 5 | [《内 向 顾 客》](https://www.bilibili.com/video/BV1Wv411n7FK) ⚠ | [无牙人](https://space.bilibili.com/509993026) | 2021-07 | 15,981,209 | 216,860 | 剧情剪辑 | 华强买瓜 |
+| 6 | [你 真 敢 开 枪 啊 ？](https://www.bilibili.com/video/BV17w411R7Eb) ⚠ | [干物快乐宅](https://space.bilibili.com/2074416895) | 2021-07 | 15,384,435 | 74,675 | 剧情剪辑 | 华强买瓜 |
+| 7 | [超 级 压 缩 毛 巾](https://www.bilibili.com/video/BV1184y1W79V) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2022-12 | 15,038,878 | 175,490 | 剧情剪辑 | 华强买瓜 |
+| 8 | [《无实物表演》](https://www.bilibili.com/video/BV1NhRMBiEcy) ⚠ | [酸奶煎个蛋](https://space.bilibili.com/50391034) | 2026-05 | 14,235,429 | 65,046 | 剧情剪辑 | 华强买瓜 |
+| 9 | [哥 谭 厨 师](https://www.bilibili.com/video/BV1Sf4y1T78M) ⚠ | [一大筐会飞的草莓](https://space.bilibili.com/36438715) | 2021-11 | 14,199,968 | 130,014 | 剧情剪辑 | 华强买瓜 |
+| 10 | [特效炸裂！年度之战！特效小哥大战建模小哥4](https://www.bilibili.com/video/BV1k34y1z7Y6) ⚠ | [特效小哥studio](https://space.bilibili.com/3066511) | 2021-12 | 13,546,079 | 2,254,031 | 剧情剪辑 | 华强买瓜 |
 
 → 全部 157 条：[docs/lists/scene-maigua.md](docs/lists/scene-maigua.md) ｜ [站点切面](https://richardfans.github.io/huaqiang-china/scene/maigua/)
 
 ## 🍜 宋老虎请客 · Top 10
 | # | 作品 | UP主 | 发布 | 播放 | 硬币 | 形态 | 桥段 |
 |---|---|---|---|---|---|---|---|
-| 1 | [胡 言 乱 语](https://www.bilibili.com/video/BV15q4y197TJ) ⚠ | [小朱佩琪66](https://space.bilibili.com/430362460) | 2021-08 | 7,896,158 | 83,026 | 剧情剪辑 | 宋老虎请客 |
-| 2 | [华强见宋老虎 但是唱跳RAP 【多梦综合征】【AI音乐宇宙】](https://www.bilibili.com/video/BV1Hy4k64Erk) ⚠ | [多梦综合征](https://space.bilibili.com/110071473) | 2026-08 | 7,353,948 | 264,938 | 剧情剪辑 | 宋老虎请客、华强买瓜 |
-| 3 | [多 动 症 4.0（宋老虎番外篇）](https://www.bilibili.com/video/BV1dhyrzME9J) ⚠ | [岩罗Crv](https://space.bilibili.com/438256074) | 2026-12 | 6,627,292 | 64,995 | 剧情剪辑 | 宋老虎请客、华强买瓜 |
-| 4 | [【梗百科】控告律师是啥梗？扣税国王的后继梗？](https://www.bilibili.com/video/BV1dA4m1c7XM) ⚠ | [梗百科](https://space.bilibili.com/1544008396) | 2024-04 | 6,011,074 | 4,603 | 剧情剪辑 | 宋老虎请客 |
-| 5 | [这是我弟弟 我的刀盾](https://www.bilibili.com/video/BV1vnftBUErw) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2026-02 | 4,506,362 | 11,456 | 剧情剪辑 | 宋老虎请客 |
-| 6 | [原始人，起洞！](https://www.bilibili.com/video/BV1iu4y1f7SZ) ⚠ | [黑猫的泪水](https://space.bilibili.com/111161461) | 2023-05 | 4,436,892 | 24,160 | 剧情剪辑 | 宋老虎请客 |
-| 7 | [这是我弟弟吴京](https://www.bilibili.com/video/BV1QWaCzBE5Q) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2025-09 | 4,164,736 | 17,441 | 剧情剪辑 | 宋老虎请客 |
-| 8 | [贾斯汀 · 比瓜](https://www.bilibili.com/video/BV1tv41137Th) ⚠ | [潮汕好男人](https://space.bilibili.com/19071708) | 2021-09 | 4,123,420 | 145,893 | 剧情剪辑 | 宋老虎请客 |
-| 9 | [不是武峰不给面子](https://www.bilibili.com/video/BV1iQCszdEWV) ⚠ | [二哥他怕痒](https://space.bilibili.com/3546717408463187) | 2026-12 | 4,040,932 | 13,539 | 剧情剪辑 | 宋老虎请客 |
-| 10 | [“还是会想你，还是想登你”](https://www.bilibili.com/video/BV1x3pJe2ELJ) ⚠ | [无事可做乐子人](https://space.bilibili.com/1965633476) | 2024-09 | 3,751,649 | 58,355 | 剧情剪辑 | 宋老虎请客 |
+| 1 | [胡 言 乱 语](https://www.bilibili.com/video/BV15q4y197TJ) ⚠ | [小朱佩琪66](https://space.bilibili.com/430362460) | 2021-08 | 7,899,315 | 83,041 | 剧情剪辑 | 宋老虎请客 |
+| 2 | [华强见宋老虎 但是唱跳RAP 【多梦综合征】【AI音乐宇宙】](https://www.bilibili.com/video/BV1Hy4k64Erk) ⚠ | [多梦综合征](https://space.bilibili.com/110071473) | 2026-08 | 7,358,450 | 265,048 | 剧情剪辑 | 宋老虎请客、华强买瓜 |
+| 3 | [多 动 症 4.0（宋老虎番外篇）](https://www.bilibili.com/video/BV1dhyrzME9J) ⚠ | [岩罗Crv](https://space.bilibili.com/438256074) | 2026-12 | 6,650,145 | 65,291 | 剧情剪辑 | 宋老虎请客、华强买瓜 |
+| 4 | [【梗百科】控告律师是啥梗？扣税国王的后继梗？](https://www.bilibili.com/video/BV1dA4m1c7XM) ⚠ | [梗百科](https://space.bilibili.com/1544008396) | 2024-04 | 6,011,102 | 4,603 | 剧情剪辑 | 宋老虎请客 |
+| 5 | [这是我弟弟 我的刀盾](https://www.bilibili.com/video/BV1vnftBUErw) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2026-02 | 4,506,582 | 11,456 | 剧情剪辑 | 宋老虎请客 |
+| 6 | [原始人，起洞！](https://www.bilibili.com/video/BV1iu4y1f7SZ) ⚠ | [黑猫的泪水](https://space.bilibili.com/111161461) | 2023-05 | 4,436,922 | 24,160 | 剧情剪辑 | 宋老虎请客 |
+| 7 | [这是我弟弟吴京](https://www.bilibili.com/video/BV1QWaCzBE5Q) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2025-09 | 4,164,832 | 17,441 | 剧情剪辑 | 宋老虎请客 |
+| 8 | [贾斯汀 · 比瓜](https://www.bilibili.com/video/BV1tv41137Th) ⚠ | [潮汕好男人](https://space.bilibili.com/19071708) | 2021-09 | 4,123,465 | 145,893 | 剧情剪辑 | 宋老虎请客 |
+| 9 | [不是武峰不给面子](https://www.bilibili.com/video/BV1iQCszdEWV) ⚠ | [二哥他怕痒](https://space.bilibili.com/3546717408463187) | 2026-12 | 4,069,988 | 13,635 | 剧情剪辑 | 宋老虎请客 |
+| 10 | [“还是会想你，还是想登你”](https://www.bilibili.com/video/BV1x3pJe2ELJ) ⚠ | [无事可做乐子人](https://space.bilibili.com/1965633476) | 2024-09 | 3,751,931 | 58,357 | 剧情剪辑 | 宋老虎请客 |
 
 → 全部 65 条：[docs/lists/scene-song-laohu-banquet.md](docs/lists/scene-song-laohu-banquet.md) ｜ [站点切面](https://richardfans.github.io/huaqiang-china/scene/song-laohu-banquet/)
 
 ## 🔪 封彪桥段 · Top 10
 | # | 作品 | UP主 | 发布 | 播放 | 硬币 | 形态 | 桥段 |
 |---|---|---|---|---|---|---|---|
-| 1 | [韩剧  朴华强买瓜](https://www.bilibili.com/video/BV1Fq9uBtEYh) ⚠ | [神威-狗剩](https://space.bilibili.com/5432766) | 2026-04 | 3,404,085 | 19,318 | 剧情剪辑 | 华强买瓜、封彪桥段 |
-| 2 | [快点吃，一会儿华强该来了](https://www.bilibili.com/video/BV1iA411F7N5) ⚠ | [烹鲤鱼](https://space.bilibili.com/2045439) | 2021-09 | 3,256,113 | 2,433 | 剧情剪辑 | 封彪桥段 |
-| 3 | [电视剧《征服》中那些黑老大们的原型，封彪真的下跪叫爷爷了吗？](https://www.bilibili.com/video/BV1Af4y1d7fv) ⚠ | [胆子不小的郑吉祥](https://space.bilibili.com/405036467) | 2020-07 | 2,907,608 | 15,929 | 剧情剪辑 | 封彪桥段 |
-| 4 | [奥德修斯，跟我牛来拼你有这个实力吗？！](https://www.bilibili.com/video/BV1ZE8H6eE5W) ⚠ | [阿游Kidding](https://space.bilibili.com/1650750) | 2026-08 | 2,636,991 | 16,031 | 剧情剪辑 | 封彪桥段 |
-| 5 | [同样的机会刘华强能把握住吗？](https://www.bilibili.com/video/BV13njGzLEad) ⚠ | [泰裤辣C总](https://space.bilibili.com/35656614) | 2025-05 | 1,169,880 | 3,532 | 剧情剪辑 | 封彪桥段 |
-| 6 | [爷料定不中用](https://www.bilibili.com/video/BV1d6421c7uT) ⚠ | [关节拉伤](https://space.bilibili.com/1324510) | 2024-03 | 1,122,284 | 5,726 | 剧情剪辑 | 封彪桥段 |
-| 7 | [听说你这段时间一直在找我！](https://www.bilibili.com/video/BV1rxbAzPEWy) ⚠ | [GK影视Cut](https://space.bilibili.com/1700797777) | 2025-08 | 1,091,556 | 341 | 剧情剪辑 | 封彪桥段 |
-| 8 | [这鹅腿你自己吞进去啊！](https://www.bilibili.com/video/BV1ffE66fEK2) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2026-06 | 823,971 | 2,962 | 剧情剪辑 | 封彪桥段 |
+| 1 | [韩剧  朴华强买瓜](https://www.bilibili.com/video/BV1Fq9uBtEYh) ⚠ | [神威-狗剩](https://space.bilibili.com/5432766) | 2026-04 | 3,404,326 | 19,318 | 剧情剪辑 | 华强买瓜、封彪桥段 |
+| 2 | [快点吃，一会儿华强该来了](https://www.bilibili.com/video/BV1iA411F7N5) ⚠ | [烹鲤鱼](https://space.bilibili.com/2045439) | 2021-09 | 3,257,015 | 2,433 | 剧情剪辑 | 封彪桥段 |
+| 3 | [电视剧《征服》中那些黑老大们的原型，封彪真的下跪叫爷爷了吗？](https://www.bilibili.com/video/BV1Af4y1d7fv) ⚠ | [胆子不小的郑吉祥](https://space.bilibili.com/405036467) | 2020-07 | 2,907,933 | 15,929 | 剧情剪辑 | 封彪桥段 |
+| 4 | [奥德修斯，跟我牛来拼你有这个实力吗？！](https://www.bilibili.com/video/BV1ZE8H6eE5W) ⚠ | [阿游Kidding](https://space.bilibili.com/1650750) | 2026-08 | 2,637,121 | 16,031 | 剧情剪辑 | 封彪桥段 |
+| 5 | [同样的机会刘华强能把握住吗？](https://www.bilibili.com/video/BV13njGzLEad) ⚠ | [泰裤辣C总](https://space.bilibili.com/35656614) | 2025-05 | 1,169,923 | 3,532 | 剧情剪辑 | 封彪桥段 |
+| 6 | [爷料定不中用](https://www.bilibili.com/video/BV1d6421c7uT) ⚠ | [关节拉伤](https://space.bilibili.com/1324510) | 2024-03 | 1,122,291 | 5,726 | 剧情剪辑 | 封彪桥段 |
+| 7 | [听说你这段时间一直在找我！](https://www.bilibili.com/video/BV1rxbAzPEWy) ⚠ | [GK影视Cut](https://space.bilibili.com/1700797777) | 2025-08 | 1,091,628 | 341 | 剧情剪辑 | 封彪桥段 |
+| 8 | [这鹅腿你自己吞进去啊！](https://www.bilibili.com/video/BV1ffE66fEK2) ⚠ | [伊介书生](https://space.bilibili.com/91790758) | 2026-06 | 824,047 | 2,962 | 剧情剪辑 | 封彪桥段 |
 | 9 | [「一场为期三年的严打」1996全国第二次严打！重拳出击一锅端（严打期间侦破的世纪大案）](https://www.bilibili.com/video/BV1nkt26MEjL) ⚠ | [能打胜仗-作风优良](https://space.bilibili.com/3690974205184051) | 2026-09 | 641,278 | 2,070 | 剧情剪辑 | 封彪桥段 |
-| 10 | [历史中存在武器代差的战役](https://www.bilibili.com/video/BV1bV1MzvEpJ) ⚠ | [杂史漫谈](https://space.bilibili.com/3546977994279573) | 2026-11 | 541,959 | 163 | 剧情剪辑 | 封彪桥段 |
+| 10 | [历史中存在武器代差的战役](https://www.bilibili.com/video/BV1bV1MzvEpJ) ⚠ | [杂史漫谈](https://space.bilibili.com/3546977994279573) | 2026-11 | 543,111 | 163 | 剧情剪辑 | 封彪桥段 |
 
 → 全部 19 条：[docs/lists/scene-feng-biao.md](docs/lists/scene-feng-biao.md) ｜ [站点切面](https://richardfans.github.io/huaqiang-china/scene/feng-biao/)
 
